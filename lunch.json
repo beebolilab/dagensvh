@@ -1,1 +1,61 @@
-{"updated":null,"restaurants":[]}
+{
+ "updated": "2026-12-06T19:14:49.702795+00:00",
+ "restaurants": [
+  {
+   "name": "MiaMarias",
+   "src": "miamarias",
+   "url": "https://miamarias.nu/lunch",
+   "days": {},
+   "note": "Couldn't read this site automatically."
+  },
+  {
+   "name": "Ubåtshallen",
+   "src": "ubatshallen",
+   "url": "https://www.ubatshallen.se/",
+   "days": {},
+   "note": "Couldn't read this site automatically."
+  },
+  {
+   "name": "Spill",
+   "src": "spill",
+   "url": "https://www.restaurangspill.se/",
+   "days": {},
+   "note": "Couldn't read this site automatically."
+  },
+  {
+   "name": "Lokal 12",
+   "src": "lokal12",
+   "url": "https://lokal12.se/",
+   "days": {},
+   "note": "Couldn't read this site automatically."
+  },
+  {
+   "name": "FreDa49",
+   "src": "freda49",
+   "url": "https://freda49.se/lunch-malmo",
+   "days": {},
+   "note": "Couldn't read this site automatically."
+  },
+  {
+   "name": "Taste by Nordrest",
+   "src": "nordrest",
+   "url": "https://www.nordrest.se/restaurang/taste-by-nordrest-malmo/",
+   "days": {},
+   "note": "Couldn't read this site automatically."
+  },
+  {
+   "name": "Maxi ICA Västra Hamnen",
+   "src": "maxi",
+   "url": "https://www.ica.se/butiker/maxi/malmo/maxi-ica-stormarknad-vastra-hamnen-1003569/tjanster/dagens-lunch/",
+   "days": {},
+   "note": "Couldn't read this site automatically."
+  },
+  {
+   "name": "Gustav Adolf",
+   "src": "gustavadolf",
+   "url": "https://gustavadolf.se/",
+   "days": {},
+   "note": "Couldn't read this site automatically."
+  }
+ ]
+}
