@@ -3,7 +3,7 @@ from urllib.parse import urljoin
 import time, requests
 from bs4 import BeautifulSoup
 
-MODEL = os.getenv("MODEL", "gemini-2.5-flash")
+MODELS = os.getenv("MODEL", "gemini-3.8-flash,gemini-3.6-flash,gemini-3.5-flash-lite").split(",")
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/124 Safari/537.36"}
 STANDING = ("Standing dishes are served every weekday: include them for each weekday of this week. "
             "Set note to 'Daily husmanskost is posted on their Facebook page.'")
@@ -51,14 +51,16 @@ def fetch(s):
     return h, [{"inlineData": {"mimeType": ct, "data": data}}]
 
 def gemini(parts):
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
     body = {"systemInstruction": {"parts": [{"text": SYSTEM}]},
             "contents": [{"role": "user", "parts": parts}],
             "generationConfig": {"responseMimeType": "application/json"}}
-    for wait in (0, 30, 60):
-        time.sleep(wait)
-        r = requests.post(url, json=body, headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]}, timeout=120)
-        if r.status_code != 429: break
+    for model in MODELS:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        for wait in (0, 30, 60):
+            time.sleep(wait)
+            r = requests.post(url, json=body, headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]}, timeout=120)
+            if r.status_code != 429: break
+        if r.status_code != 404: break
     r.raise_for_status()
     return r.json()["candidates"][0]["content"]["parts"][0]["text"]
 
