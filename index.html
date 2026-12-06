@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lunch today</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7f8;--ink:#1d2330;--mute:#6b7380;--line:#dfe3e8;--acc:#0e7c86;--card:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#12161c;--ink:#e8ebef;--mute:#98a1ad;--line:#2a313b;--acc:#4fc3cc;--card:#171c23}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif}
+main{max-width:680px;margin:0 auto;padding:48px 20px 72px}
+h1{font-size:clamp(1.9rem,6vw,2.6rem);line-height:1.1;margin:0 0 4px;letter-spacing:-.02em}
+h2{font-size:1.05rem;margin:0}
+.sub,.none,.rest,footer{color:var(--mute)}
+.sub{margin:0 0 32px}
+section{margin-top:32px}
+.head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:6px}
+.head a,.rest,footer{font-size:.85rem}
+a{color:var(--mute)}
+.dish{display:flex;gap:10px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line)}
+.dish p{margin:0;flex:1}
+.pr{color:var(--mute);font-size:.85rem;white-space:nowrap;padding-top:2px}
+.star{background:none;border:0;cursor:pointer;font-size:1.3rem;line-height:1;color:var(--mute);padding:0 4px;border-radius:6px}
+.star[aria-pressed=true]{color:var(--acc)}
+.star:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.picks{background:var(--card);border-left:4px solid var(--acc);border-radius:0 8px 8px 0;padding:0 16px;margin-top:8px}
+.dish:last-child{border-bottom:0}
+.none{margin:0;padding:12px 0}
+footer{margin-top:48px}
+</style></head>
+<body><main>
+<h1 id="date"></h1><p class="sub" id="when"></p>
+<div id="picks"></div><div id="list"></div>
+<footer id="upd"></footer>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const key=d=>d.name.toLowerCase().trim();
+const STOP=new Set(["serveras","serverad","hembakat","bröd","potatis","sallad","pommes","kokt","rostad","rostade"]);
+let stars={},DATA=null,idx={};
+try{stars=JSON.parse(localStorage.getItem("stars")||"{}")}catch{}
+const save=()=>{try{localStorage.setItem("stars",JSON.stringify(stars))}catch{}};
+
+const day=new Date(),dow=day.getDay();
+if(dow===6)day.setDate(day.getDate()+2);
+if(dow===0)day.setDate(day.getDate()+1);
+const iso=day.toLocaleDateString("sv-SE");
+$("#date").textContent=day.toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long"});
+$("#when").textContent=(dow===0||dow===6)?"Next lunch day":"Today's lunch";
+
+const words=d=>[...new Set((d.name.toLowerCase().match(/[a-zåäö]{4,}/g)||[]).filter(w=>!STOP.has(w)).concat((d.tags||[]).map(t=>"#"+t)))];
+function picks(items){
+  const w={};
+  Object.values(stars).forEach(s=>{
+    words(s).forEach(x=>w[x]=(w[x]||0)+(x[0]==="#"?.5:1));
+    w["@"+s.r]=(w["@"+s.r]||0)+.5;
+  });
+  return items.filter(i=>!stars[key(i.d)])
+    .map(i=>({...i,s:words(i.d).reduce((a,x)=>a+(w[x]||0),0)+(w["@"+i.r]||0)}))
+    .filter(i=>i.s>0).sort((a,b)=>b.s-a.s).slice(0,3);
+}
+function row(i,showRest){
+  const d=i.d,on=!!stars[key(d)];
+  return `<div class="dish"><button class="star" aria-pressed="${on}" aria-label="Star ${esc(d.name)}" data-k="${esc(key(d))}">${on?"★":"☆"}</button><p>${esc(d.name)}${showRest?`<br><span class="rest">${esc(i.r)}</span>`:""}</p>${d.price?`<span class="pr">${d.price} kr</span>`:""}</div>`;
+}
+function render(data){
+  const items=[];idx={};
+  const list=(data.restaurants||[]).map(r=>{
+    const ds=(r.days||{})[iso]||[];
+    ds.forEach(d=>{items.push({d,r:r.name});idx[key(d)]={name:d.name,tags:d.tags||[],r:r.name}});
+    return `<section><div class="head"><h2>${esc(r.name)}</h2><a href="${esc(r.url)}">Full menu</a></div>`+
+      (ds.length?ds.map(d=>row({d,r:r.name})).join(""):`<p class="none">${esc(r.note||"No menu posted for this day.")}</p>`)+
+      (ds.length&&r.note?`<p class="rest">${esc(r.note)}</p>`:"")+`</section>`;
+  }).join("");
+  const p=picks(items);
+  $("#picks").innerHTML=p.length?`<section><h2>Picked for you</h2><div class="picks">${p.map(i=>row(i,true)).join("")}</div></section>`
+    :(Object.keys(stars).length?"":`<p class="none">Star dishes you like and your top three picks will appear here.</p>`);
+  $("#list").innerHTML=list||`<p class="none">No menus yet. Run the "Update lunch menus" workflow once on GitHub.</p>`;
+  $("#upd").textContent=data.updated?"Menus updated "+new Date(data.updated).toLocaleString("en-GB",{weekday:"short",hour:"2-digit",minute:"2-digit"}):"";
+}
+document.addEventListener("click",e=>{
+  const b=e.target.closest(".star");if(!b||!DATA)return;
+  const k=b.dataset.k;
+  if(stars[k])delete stars[k];else if(idx[k])stars[k]=idx[k];
+  save();render(DATA);
+});
+fetch("lunch.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{DATA=d;render(d)})
+  .catch(()=>{$("#list").innerHTML=`<p class="none">Couldn't load lunch.json.</p>`});
+</script></body></html>

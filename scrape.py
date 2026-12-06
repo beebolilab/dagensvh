@@ -1,0 +1,80 @@
+import os, re, json, html, hashlib, base64, datetime as dt
+from urllib.parse import urljoin
+import requests, anthropic
+from bs4 import BeautifulSoup
+
+MODEL = os.getenv("MODEL", "claude-sonnet-5-5")
+UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/124 Safari/537.36"}
+STANDING = ("Standing dishes are served every weekday: include them for each weekday of this week. "
+            "Set note to 'Daily husmanskost is posted on their Facebook page.'")
+
+SOURCES = [
+    dict(id="miamarias", name="MiaMarias", url="https://miamarias.nu/lunch"),
+    dict(id="ubatshallen", name="Ubåtshallen", url="https://www.ubatshallen.se/"),
+    dict(id="spill", name="Spill", url="https://www.restaurangspill.se/",
+         hint="Two locations: return one restaurant each, named 'Spill Dockan' and 'Spill Hyllie'. Meat and vegetarian options are separate dishes."),
+    dict(id="lokal12", name="Lokal 12", url="https://lokal12.se/", mode="pdf",
+         find=r'https?://[^"\s)]*lunchmeny[^"\s)]*\.pdf'),
+    dict(id="freda49", name="FreDa49", url="https://freda49.se/lunch-malmo", mode="image",
+         find=r'https?://[^"\s)\']*onewebmedia/meny[^"\s)\']*'),
+    dict(id="nordrest", name="Taste by Nordrest", url="https://www.nordrest.se/restaurang/taste-by-nordrest-malmo/"),
+    dict(id="maxi", name="Maxi ICA Västra Hamnen",
+         url="https://www.ica.se/butiker/maxi/malmo/maxi-ica-stormarknad-vastra-hamnen-1003569/tjanster/dagens-lunch/"),
+    dict(id="gustavadolf", name="Gustav Adolf", url="https://gustavadolf.se/", hint=STANDING),
+]
+
+SYSTEM = """Extract lunch menus from the given restaurant page, image or PDF.
+Return ONLY JSON: {"restaurants":[{"name":str,"days":{"YYYY-MM-DD":[{"name":str,"tags":[str],"price":int|null}]},"note":str|null}]}
+Keep dish names in Swedish, one dish per entry, with side dishes inside the name. Tags come from:
+veg, vegan, fish, meat, chicken, pork, beef, soup, pasta, salad.
+Work out each date from the week number or weekday names on the page, using today's date I give you.
+Leave days empty if the page shows no current menu, and explain briefly in note (for example a holiday break)."""
+
+def fetch(s):
+    r = requests.get(s["url"], headers=UA, timeout=30); r.raise_for_status()
+    mode = s.get("mode", "text")
+    if mode == "text":
+        soup = BeautifulSoup(r.text, "html.parser")
+        for t in soup(["script", "style", "nav", "footer", "svg"]): t.decompose()
+        text = re.sub(r"\n\s*\n+", "\n", soup.get_text("\n", strip=True))[:30000]
+        return hashlib.md5(text.encode()).hexdigest(), [{"type": "text", "text": text}]
+    m = re.search(s["find"], r.text)
+    if not m: raise ValueError("menu file link not found")
+    link = html.unescape(m.group(0))
+    if mode == "image": link = re.sub(r"&(resize|extract|quality)=[^&]*", "", link)
+    f = requests.get(urljoin(s["url"], link), headers=UA, timeout=60); f.raise_for_status()
+    data = base64.b64encode(f.content).decode()
+    h = hashlib.md5(f.content).hexdigest()
+    if mode == "pdf":
+        return h, [{"type": "document", "source": {"type": "base64", "media_type": "application/pdf", "data": data}}]
+    ct = f.headers.get("content-type", "image/jpeg").split(";")[0]
+    return h, [{"type": "image", "source": {"type": "base64", "media_type": ct, "data": data}}]
+
+def main():
+    client = anthropic.Anthropic()
+    today = dt.date.today()
+    try: old = json.load(open("lunch.json"))["restaurants"]
+    except Exception: old = []
+    out = []
+    for s in SOURCES:
+        prev = [r for r in old if r.get("src") == s["id"]]
+        try:
+            h, content = fetch(s)
+            if prev and prev[0].get("hash") == h:
+                out += prev; continue
+            ask = f"Today is {today} (ISO week {today.isocalendar()[1]}). {s.get('hint', '')}"
+            resp = client.messages.create(model=MODEL, max_tokens=4000, system=SYSTEM,
+                messages=[{"role": "user", "content": content + [{"type": "text", "text": ask}]}])
+            rs = json.loads(re.search(r"\{.*\}", resp.content[0].text, re.S).group(0))["restaurants"]
+            for r in rs:
+                if len(rs) == 1: r["name"] = s["name"]
+                out.append(dict(r, src=s["id"], url=s["url"], hash=h))
+            print("ok", s["id"])
+        except Exception as e:
+            print("FAILED", s["id"], e)
+            out += prev or [dict(name=s["name"], src=s["id"], url=s["url"], days={},
+                                 note="Couldn't read this site automatically.")]
+    json.dump({"updated": dt.datetime.now(dt.timezone.utc).isoformat(), "restaurants": out},
+              open("lunch.json", "w"), ensure_ascii=False, indent=1)
+
+main()
