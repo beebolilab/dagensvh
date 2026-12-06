@@ -1,9 +1,9 @@
 import os, re, json, html, hashlib, base64, datetime as dt
 from urllib.parse import urljoin
-import requests, anthropic
+import time, requests
 from bs4 import BeautifulSoup
 
-MODEL = os.getenv("MODEL", "claude-sonnet-5-5")
+MODEL = os.getenv("MODEL", "gemini-2.5-flash")
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/124 Safari/537.36"}
 STANDING = ("Standing dishes are served every weekday: include them for each weekday of this week. "
             "Set note to 'Daily husmanskost is posted on their Facebook page.'")
@@ -37,7 +37,7 @@ def fetch(s):
         soup = BeautifulSoup(r.text, "html.parser")
         for t in soup(["script", "style", "nav", "footer", "svg"]): t.decompose()
         text = re.sub(r"\n\s*\n+", "\n", soup.get_text("\n", strip=True))[:30000]
-        return hashlib.md5(text.encode()).hexdigest(), [{"type": "text", "text": text}]
+        return hashlib.md5(text.encode()).hexdigest(), [{"text": text}]
     m = re.search(s["find"], r.text)
     if not m: raise ValueError("menu file link not found")
     link = html.unescape(m.group(0))
@@ -46,12 +46,23 @@ def fetch(s):
     data = base64.b64encode(f.content).decode()
     h = hashlib.md5(f.content).hexdigest()
     if mode == "pdf":
-        return h, [{"type": "document", "source": {"type": "base64", "media_type": "application/pdf", "data": data}}]
+        return h, [{"inlineData": {"mimeType": "application/pdf", "data": data}}]
     ct = f.headers.get("content-type", "image/jpeg").split(";")[0]
-    return h, [{"type": "image", "source": {"type": "base64", "media_type": ct, "data": data}}]
+    return h, [{"inlineData": {"mimeType": ct, "data": data}}]
+
+def gemini(parts):
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
+    body = {"systemInstruction": {"parts": [{"text": SYSTEM}]},
+            "contents": [{"role": "user", "parts": parts}],
+            "generationConfig": {"responseMimeType": "application/json"}}
+    for wait in (0, 30, 60):
+        time.sleep(wait)
+        r = requests.post(url, json=body, headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]}, timeout=120)
+        if r.status_code != 429: break
+    r.raise_for_status()
+    return r.json()["candidates"][0]["content"]["parts"][0]["text"]
 
 def main():
-    client = anthropic.Anthropic()
     today = dt.date.today()
     try: old = json.load(open("lunch.json"))["restaurants"]
     except Exception: old = []
@@ -63,9 +74,8 @@ def main():
             if prev and prev[0].get("hash") == h:
                 out += prev; continue
             ask = f"Today is {today} (ISO week {today.isocalendar()[1]}). {s.get('hint', '')}"
-            resp = client.messages.create(model=MODEL, max_tokens=4000, system=SYSTEM,
-                messages=[{"role": "user", "content": content + [{"type": "text", "text": ask}]}])
-            rs = json.loads(re.search(r"\{.*\}", resp.content[0].text, re.S).group(0))["restaurants"]
+            rs = json.loads(gemini(content + [{"text": ask}]))["restaurants"]
+            time.sleep(5)
             for r in rs:
                 if len(rs) == 1: r["name"] = s["name"]
                 out.append(dict(r, src=s["id"], url=s["url"], hash=h))
