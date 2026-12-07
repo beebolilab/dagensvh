@@ -4,7 +4,8 @@ import time, requests
 from bs4 import BeautifulSoup
 
 MODELS = os.getenv("MODEL", "gemini-3.6-flash,gemini-3.8-flash,gemini-3.5-flash-lite").split(",")
-UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/124 Safari/537.36"}
+UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/124 Safari/537.36",
+      "Cache-Control": "no-cache"}
 STANDING = ("Standing dishes are served every weekday: include them for each weekday of this week. "
             "Set note to 'Daily husmanskost is posted on their Facebook page.'")
 
@@ -19,9 +20,9 @@ SCHEMA = 2  # bump to force every page to be read again
 
 SOURCES = [
     dict(id="miamarias", name="MiaMarias", url="https://miamarias.nu/lunch"),
-    dict(id="ubatshallen", name="Ubåtshallen", url="https://www.ubatshallen.se/",
+    dict(id="ubatshallen", name="Ubåtshallen", url="https://www.ubatshallen.se/", bust=True,
          hint="The menu is under 'Veckans Meny': a week number and date range, then Måndag to Fredag, each with three dishes (Det gröna = vegetarian, Husman, Internationell). Dagens lunch costs 135 kr unless stated, so use 135 as the price. Also add 'Veckans Sallad' as a dish on every weekday at 135 kr."),
-    dict(id="spill", name="Spill", url="https://www.restaurangspill.se/",
+    dict(id="spill", name="Spill Dockan", url="https://www.restaurangspill.se/", skip=["Hyllie"],
          hint="Two locations: return one restaurant each, named 'Spill Dockan' and 'Spill Hyllie'. Meat and vegetarian options are separate dishes."),
     dict(id="lokal12", name="Lokal 12", url="https://lokal12.se/", mode="pdf",
          find=r'https?://[^"\s)]*lunchmeny[^"\s)]*\.pdf'),
@@ -29,6 +30,8 @@ SOURCES = [
          find=r'(?i)[^"\'\s)(<>=]*onewebmedia/(?!logo|linkedin|lunch_prv|dagens)[^"\'<>)]*?\.(?:jpe?g|png|webp)(?:\?[^"\'\s)<>]*)?',
          base="https://impro.usercontent.one/appid/oneComWsb/domain/freda49.se/media/freda49.se/",
          guess=FREDA_GUESS),
+    dict(id="niagara", name="Niagara", url="https://restaurangniagara.se/lunch/",
+         hint="Each weekday lists four categories (Green, Local, World wide, Asia) with a price like 'Green 115:-'. Each dish has a Swedish line followed by an English line: use the English line as en. Remove allergen codes like (L), (G), (G/L) from the names. Green dishes get the veg tag. Put 'Vegan option available every day' in note."),
     dict(id="nordrest", name="Taste by Nordrest", url="https://www.nordrest.se/restaurang/taste-by-nordrest-malmo/"),
     dict(id="maxi", name="Maxi ICA Västra Hamnen",
          url="https://www.ica.se/butiker/maxi/malmo/maxi-ica-stormarknad-vastra-hamnen-1003569/tjanster/dagens-lunch/"),
@@ -63,12 +66,13 @@ def fetch(s):
             print("  guess", u, f.status_code, ct, flush=True)
             if f.status_code == 200 and ct.startswith("image/"):
                 return hashlib.md5(f.content).hexdigest(), [{"inlineData": {"mimeType": ct, "data": base64.b64encode(f.content).decode()}}]
-    r = get(s["url"], 30)
+    r = get(s["url"] + (f"?nocache={int(time.time())}" if s.get("bust") else ""), 30)
     mode = s.get("mode", "text")
     if mode == "text":
         soup = BeautifulSoup(r.text, "html.parser")
         for t in soup(["script", "style", "nav", "footer", "svg"]): t.decompose()
         text = re.sub(r"\n\s*\n+", "\n", soup.get_text("\n", strip=True))[:30000]
+        print("  page says:", re.findall(r"[Vv]ecka\s*\d+[^\n]{0,30}", text)[:3], flush=True)
         return hashlib.md5(text.encode()).hexdigest(), [{"text": text}]
     page = html.unescape(r.text.replace("\\/", "/"))
     m = re.search(s["find"], page)
@@ -111,40 +115,55 @@ def gemini(parts):
             if r.status_code not in (429, 500, 503, 504): break
     raise err
 
+def skipped(s, r):
+    return any(w.lower() in r.get("name", "").lower() for w in s.get("skip", []))
+
+def read(s, prev, today):
+    print("checking", s["id"], flush=True)
+    h, content = fetch(s)
+    if prev and prev[0].get("hash") == h and prev[0].get("v") == SCHEMA:
+        print("unchanged", s["id"], flush=True)
+        return prev
+    ask = (f"Today is {today} (ISO week {today.isocalendar()[1]}). "
+           f"Pages often leave out the year: use {today.year}. {s.get('hint', '')}")
+    rs = json.loads(gemini(content + [{"text": ask}]))["restaurants"]
+    time.sleep(5)
+    rs = [r for r in rs if not skipped(s, r)]
+    if not rs: raise ValueError("no restaurants returned")
+    if len(rs) == 1: rs[0]["name"] = s["name"]
+    dates = sorted(k for r in rs for k, v in (r.get("days") or {}).items() if v)
+    print("ok", s["id"], len(dates), "days with dishes",
+          (dates[0] + " to " + dates[-1]) if dates else "| note: " + str(rs[0].get("note")), flush=True)
+    return [dict(r, src=s["id"], url=s["url"], hash=h, v=SCHEMA) for r in rs]
+
 def main():
     today = dt.date.today()
     try: old = json.load(open("lunch.json"))["restaurants"]
     except Exception: old = []
-    out = []
+    results = {s["id"]: [r for r in old if r.get("src") == s["id"] and not skipped(s, r)] for s in SOURCES}
 
-    def save(i):
-        later = {x["id"] for x in SOURCES[i + 1:]}
-        rest = [r for r in old if r.get("src") in later]
-        json.dump({"updated": dt.datetime.now(dt.timezone.utc).isoformat(), "restaurants": out + rest},
+    def save():
+        out = [r for s in SOURCES for r in results[s["id"]]]
+        json.dump({"updated": dt.datetime.now(dt.timezone.utc).isoformat(), "restaurants": out},
                   open("lunch.json", "w"), ensure_ascii=False, indent=1)
 
-    for i, s in enumerate(SOURCES):
-        prev = [r for r in old if r.get("src") == s["id"]]
+    def attempt(s):
         try:
-            print("checking", s["id"], flush=True)
-            h, content = fetch(s)
-            if prev and prev[0].get("hash") == h and prev[0].get("v") == SCHEMA:
-                out += prev
-                print("unchanged", s["id"], flush=True)
-            else:
-                ask = f"Today is {today} (ISO week {today.isocalendar()[1]}). Pages often leave out the year: use {today.year}. {s.get('hint', '')}"
-                rs = json.loads(gemini(content + [{"text": ask}]))["restaurants"]
-                time.sleep(5)
-                for r in rs:
-                    if len(rs) == 1: r["name"] = s["name"]
-                    out.append(dict(r, src=s["id"], url=s["url"], hash=h, v=SCHEMA))
-                dates = sorted(k for r in rs for k, v in (r.get("days") or {}).items() if v)
-                print("ok", s["id"], len(dates), "days with dishes",
-                      (dates[0] + " to " + dates[-1]) if dates else "| note: " + str(rs[0].get("note") if rs else None), flush=True)
+            results[s["id"]] = read(s, results[s["id"]], today)
+            return True
         except Exception as e:
             print("FAILED", s["id"], e, flush=True)
-            out += prev or [dict(name=s["name"], src=s["id"], url=s["url"], days={},
-                                 note="Couldn't read this site automatically.")]
-        save(i)
+            if not results[s["id"]]:
+                results[s["id"]] = [dict(name=s["name"], src=s["id"], url=s["url"], days={},
+                                         note="Couldn't read this site automatically.")]
+            return False
+        finally:
+            save()
+
+    failed = [s for s in SOURCES if not attempt(s)]
+    if failed:
+        print("retrying", [s["id"] for s in failed], "in 90 seconds", flush=True)
+        time.sleep(90)
+        for s in failed: attempt(s)
 
 main()
