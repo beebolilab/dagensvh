@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:25:40.119305+00:00",
+ "updated": "2026-12-07T18:29:41.890555+00:00",
  "restaurants": [
   {
    "name": "MiaMarias",
@@ -1324,16 +1324,411 @@
   {
    "name": "Gustav Adolf",
    "days": {
-    "2026-12-07": [],
-    "2026-12-08": [],
-    "2026-12-09": [],
-    "2026-12-10": [],
-    "2026-12-11": []
+    "2026-12-07": [
+     {
+      "name": "Pasta Penne med grillad Kyckling",
+      "en": "Pasta penne with grilled chicken",
+      "label": "Pasta",
+      "tags": [
+       "pasta",
+       "chicken"
+      ],
+      "price": null
+     },
+     {
+      "name": "Grillad Halloumi med krispiga pommes",
+      "en": "Grilled halloumi with crispy french fries",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg"
+      ],
+      "price": null
+     },
+     {
+      "name": "Fish & Chips",
+      "en": "Fish and chips",
+      "label": "Fisk",
+      "tags": [
+       "fish"
+      ],
+      "price": null
+     },
+     {
+      "name": "Caesarsallad på Gustav´s Vis",
+      "en": "Caesar salad Gustav's style",
+      "label": "Sallad",
+      "tags": [
+       "salad"
+      ],
+      "price": null
+     },
+     {
+      "name": "Schnitzel",
+      "en": "Schnitzel",
+      "label": "Kött",
+      "tags": [
+       "meat",
+       "pork"
+      ],
+      "price": null
+     },
+     {
+      "name": "Räksallad med handskalde räkor",
+      "en": "Shrimp salad with hand-peeled prawns",
+      "label": "Sallad",
+      "tags": [
+       "salad",
+       "fish"
+      ],
+      "price": null
+     },
+     {
+      "name": "Kolgrillad Novillo Ryggbiff",
+      "en": "Charcoal grilled Novillo sirloin steak",
+      "label": "Kött",
+      "tags": [
+       "meat",
+       "beef"
+      ],
+      "price": null
+     },
+     {
+      "name": "Sten Bromans Köttbullar",
+      "en": "Sten Broman's meatballs",
+      "label": "Husman",
+      "tags": [
+       "meat",
+       "pork",
+       "beef"
+      ],
+      "price": null
+     }
+    ],
+    "2026-12-08": [
+     {
+      "name": "Pasta Penne med grillad Kyckling",
+      "en": "Pasta penne with grilled chicken",
+      "label": "Pasta",
+      "tags": [
+       "pasta",
+       "chicken"
+      ],
+      "price": null
+     },
+     {
+      "name": "Grillad Halloumi med krispiga pommes",
+      "en": "Grilled halloumi with crispy french fries",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg"
+      ],
+      "price": null
+     },
+     {
+      "name": "Fish & Chips",
+      "en": "Fish and chips",
+      "label": "Fisk",
+      "tags": [
+       "fish"
+      ],
+      "price": null
+     },
+     {
+      "name": "Caesarsallad på Gustav´s Vis",
+      "en": "Caesar salad Gustav's style",
+      "label": "Sallad",
+      "tags": [
+       "salad"
+      ],
+      "price": null
+     },
+     {
+      "name": "Schnitzel",
+      "en": "Schnitzel",
+      "label": "Kött",
+      "tags": [
+       "meat",
+       "pork"
+      ],
+      "price": null
+     },
+     {
+      "name": "Räksallad med handskalde räkor",
+      "en": "Shrimp salad with hand-peeled prawns",
+      "label": "Sallad",
+      "tags": [
+       "salad",
+       "fish"
+      ],
+      "price": null
+     },
+     {
+      "name": "Kolgrillad Novillo Ryggbiff",
+      "en": "Charcoal grilled Novillo sirloin steak",
+      "label": "Kött",
+      "tags": [
+       "meat",
+       "beef"
+      ],
+      "price": null
+     },
+     {
+      "name": "Sten Bromans Köttbullar",
+      "en": "Sten Broman's meatballs",
+      "label": "Husman",
+      "tags": [
+       "meat",
+       "pork",
+       "beef"
+      ],
+      "price": null
+     }
+    ],
+    "2026-12-09": [
+     {
+      "name": "Pasta Penne med grillad Kyckling",
+      "en": "Pasta penne with grilled chicken",
+      "label": "Pasta",
+      "tags": [
+       "pasta",
+       "chicken"
+      ],
+      "price": null
+     },
+     {
+      "name": "Grillad Halloumi med krispiga pommes",
+      "en": "Grilled halloumi with crispy french fries",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg"
+      ],
+      "price": null
+     },
+     {
+      "name": "Fish & Chips",
+      "en": "Fish and chips",
+      "label": "Fisk",
+      "tags": [
+       "fish"
+      ],
+      "price": null
+     },
+     {
+      "name": "Caesarsallad på Gustav´s Vis",
+      "en": "Caesar salad Gustav's style",
+      "label": "Sallad",
+      "tags": [
+       "salad"
+      ],
+      "price": null
+     },
+     {
+      "name": "Schnitzel",
+      "en": "Schnitzel",
+      "label": "Kött",
+      "tags": [
+       "meat",
+       "pork"
+      ],
+      "price": null
+     },
+     {
+      "name": "Räksallad med handskalde räkor",
+      "en": "Shrimp salad with hand-peeled prawns",
+      "label": "Sallad",
+      "tags": [
+       "salad",
+       "fish"
+      ],
+      "price": null
+     },
+     {
+      "name": "Kolgrillad Novillo Ryggbiff",
+      "en": "Charcoal grilled Novillo sirloin steak",
+      "label": "Kött",
+      "tags": [
+       "meat",
+       "beef"
+      ],
+      "price": null
+     },
+     {
+      "name": "Sten Bromans Köttbullar",
+      "en": "Sten Broman's meatballs",
+      "label": "Husman",
+      "tags": [
+       "meat",
+       "pork",
+       "beef"
+      ],
+      "price": null
+     }
+    ],
+    "2026-12-10": [
+     {
+      "name": "Pasta Penne med grillad Kyckling",
+      "en": "Pasta penne with grilled chicken",
+      "label": "Pasta",
+      "tags": [
+       "pasta",
+       "chicken"
+      ],
+      "price": null
+     },
+     {
+      "name": "Grillad Halloumi med krispiga pommes",
+      "en": "Grilled halloumi with crispy french fries",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg"
+      ],
+      "price": null
+     },
+     {
+      "name": "Fish & Chips",
+      "en": "Fish and chips",
+      "label": "Fisk",
+      "tags": [
+       "fish"
+      ],
+      "price": null
+     },
+     {
+      "name": "Caesarsallad på Gustav´s Vis",
+      "en": "Caesar salad Gustav's style",
+      "label": "Sallad",
+      "tags": [
+       "salad"
+      ],
+      "price": null
+     },
+     {
+      "name": "Schnitzel",
+      "en": "Schnitzel",
+      "label": "Kött",
+      "tags": [
+       "meat",
+       "pork"
+      ],
+      "price": null
+     },
+     {
+      "name": "Räksallad med handskalde räkor",
+      "en": "Shrimp salad with hand-peeled prawns",
+      "label": "Sallad",
+      "tags": [
+       "salad",
+       "fish"
+      ],
+      "price": null
+     },
+     {
+      "name": "Kolgrillad Novillo Ryggbiff",
+      "en": "Charcoal grilled Novillo sirloin steak",
+      "label": "Kött",
+      "tags": [
+       "meat",
+       "beef"
+      ],
+      "price": null
+     },
+     {
+      "name": "Sten Bromans Köttbullar",
+      "en": "Sten Broman's meatballs",
+      "label": "Husman",
+      "tags": [
+       "meat",
+       "pork",
+       "beef"
+      ],
+      "price": null
+     }
+    ],
+    "2026-12-11": [
+     {
+      "name": "Pasta Penne med grillad Kyckling",
+      "en": "Pasta penne with grilled chicken",
+      "label": "Pasta",
+      "tags": [
+       "pasta",
+       "chicken"
+      ],
+      "price": null
+     },
+     {
+      "name": "Grillad Halloumi med krispiga pommes",
+      "en": "Grilled halloumi with crispy french fries",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg"
+      ],
+      "price": null
+     },
+     {
+      "name": "Fish & Chips",
+      "en": "Fish and chips",
+      "label": "Fisk",
+      "tags": [
+       "fish"
+      ],
+      "price": null
+     },
+     {
+      "name": "Caesarsallad på Gustav´s Vis",
+      "en": "Caesar salad Gustav's style",
+      "label": "Sallad",
+      "tags": [
+       "salad"
+      ],
+      "price": null
+     },
+     {
+      "name": "Schnitzel",
+      "en": "Schnitzel",
+      "label": "Kött",
+      "tags": [
+       "meat",
+       "pork"
+      ],
+      "price": null
+     },
+     {
+      "name": "Räksallad med handskalde räkor",
+      "en": "Shrimp salad with hand-peeled prawns",
+      "label": "Sallad",
+      "tags": [
+       "salad",
+       "fish"
+      ],
+      "price": null
+     },
+     {
+      "name": "Kolgrillad Novillo Ryggbiff",
+      "en": "Charcoal grilled Novillo sirloin steak",
+      "label": "Kött",
+      "tags": [
+       "meat",
+       "beef"
+      ],
+      "price": null
+     },
+     {
+      "name": "Sten Bromans Köttbullar",
+      "en": "Sten Broman's meatballs",
+      "label": "Husman",
+      "tags": [
+       "meat",
+       "pork",
+       "beef"
+      ],
+      "price": null
+     }
+    ]
    },
    "note": "Daily husmanskost is posted on their Facebook page.",
    "src": "gustavadolf",
    "url": "https://gustavadolf.se/",
-   "hash": "d41d8cd98f00b204e9800998ecf8427e",
+   "hash": "bbbc0352697d9bd7ab7a521aa861b1ed",
    "v": 3
   }
  ]
