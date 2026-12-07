@@ -2,6 +2,7 @@ name: Update lunch menus
 on:
   schedule:
     - cron: "30 7 * * 1-5"   # weekdays, about 08:30-09:30 Swedish time
+    - cron: "30 9 * * 1"     # Mondays again, once the new weekly menus are posted
   workflow_dispatch:
 permissions:
   contents: write
