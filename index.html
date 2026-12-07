@@ -5,8 +5,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f6f7f8;--ink:#1d2330;--mute:#6b7380;--line:#dfe3e8;--acc:#0e7c86;--card:#fff}
-@media(prefers-color-scheme:dark){:root{--bg:#12161c;--ink:#e8ebef;--mute:#98a1ad;--line:#2a313b;--acc:#4fc3cc;--card:#171c23}}
+:root{--bg:#f6f7f8;--ink:#1d2330;--mute:#6b7380;--line:#dfe3e8;--acc:#0e7c86;--card:#fff;--navy:#1a2f6b}
+@media(prefers-color-scheme:dark){:root{--bg:#12161c;--ink:#e8ebef;--mute:#98a1ad;--line:#2a313b;--acc:#4fc3cc;--card:#171c23;--navy:#8fa8ff}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif}
 main{max-width:680px;margin:0 auto;padding:48px 20px 72px}
@@ -20,6 +20,8 @@ section{margin-top:32px}
 a{color:var(--mute)}
 .dish{display:flex;gap:10px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line)}
 .dish p{margin:0;flex:1}
+.en,.rest{display:block}
+.en{font-style:italic;font-size:.85rem;color:var(--navy)}
 .pr{color:var(--mute);font-size:.85rem;white-space:nowrap;padding-top:2px}
 .star{background:none;border:0;cursor:pointer;font-size:1.3rem;line-height:1;color:var(--mute);padding:0 4px;border-radius:6px}
 .star[aria-pressed=true]{color:var(--acc)}
@@ -63,14 +65,14 @@ function picks(items){
 }
 function row(i,showRest){
   const d=i.d,on=!!stars[key(d)];
-  return `<div class="dish"><button class="star" aria-pressed="${on}" aria-label="Star ${esc(d.name)}" data-k="${esc(key(d))}">${on?"★":"☆"}</button><p>${esc(d.name)}${showRest?`<br><span class="rest">${esc(i.r)}</span>`:""}</p>${d.price?`<span class="pr">${d.price} kr</span>`:""}</div>`;
+  return `<div class="dish"><button class="star" aria-pressed="${on}" aria-label="Star ${esc(d.name)}" data-k="${esc(key(d))}">${on?"★":"☆"}</button><p>${esc(d.name)}${d.en?`<span class="en">${esc(d.en)}</span>`:""}${showRest?`<span class="rest">${esc(i.r)}</span>`:""}</p>${d.price?`<span class="pr">${d.price} kr</span>`:""}</div>`;
 }
 function render(data){
   const items=[];idx={};
   const list=(data.restaurants||[]).map(r=>{
     const ds=(r.days||{})[iso]||[];
     ds.forEach(d=>{items.push({d,r:r.name});idx[key(d)]={name:d.name,tags:d.tags||[],r:r.name}});
-    return `<section><div class="head"><h2>${esc(r.name)}</h2><a href="${esc(r.url)}">Full menu</a></div>`+
+    return `<section><div class="head"><h2>${esc(r.name)}</h2><a href="${esc(r.url)}" target="_blank" rel="noopener">Full menu</a></div>`+
       (ds.length?ds.map(d=>row({d,r:r.name})).join(""):`<p class="none">${esc(r.note||"No menu posted for this day.")}</p>`)+
       (ds.length&&r.note?`<p class="rest">${esc(r.note)}</p>`:"")+`</section>`;
   }).join("");
