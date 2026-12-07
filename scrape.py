@@ -16,7 +16,8 @@ SOURCES = [
     dict(id="lokal12", name="Lokal 12", url="https://lokal12.se/", mode="pdf",
          find=r'https?://[^"\s)]*lunchmeny[^"\s)]*\.pdf'),
     dict(id="freda49", name="FreDa49", url="https://freda49.se/lunch-malmo", mode="image",
-         find=r'https?://[^"\s)\']*onewebmedia/meny[^"\s)\']*'),
+         find=r'[^"\'\s)(<>=]*onewebmedia/meny[^"\'<>)]*?\.(?:jpe?g|png|webp)(?:\?[^"\'\s)<>]*)?',
+         base="https://impro.usercontent.one/appid/oneComWsb/domain/freda49.se/media/freda49.se/"),
     dict(id="nordrest", name="Taste by Nordrest", url="https://www.nordrest.se/restaurang/taste-by-nordrest-malmo/"),
     dict(id="maxi", name="Maxi ICA Västra Hamnen",
          url="https://www.ica.se/butiker/maxi/malmo/maxi-ica-stormarknad-vastra-hamnen-1003569/tjanster/dagens-lunch/"),
@@ -46,9 +47,14 @@ def fetch(s):
         for t in soup(["script", "style", "nav", "footer", "svg"]): t.decompose()
         text = re.sub(r"\n\s*\n+", "\n", soup.get_text("\n", strip=True))[:30000]
         return hashlib.md5(text.encode()).hexdigest(), [{"text": text}]
-    m = re.search(s["find"], r.text)
-    if not m: raise ValueError("menu file link not found")
-    link = html.unescape(m.group(0))
+    page = html.unescape(r.text.replace("\\/", "/"))
+    m = re.search(s["find"], page)
+    if not m:
+        print("  page length", len(page), "| media refs:", re.findall(r"onewebmedia/[^\"'<>]{0,80}", page)[:6], flush=True)
+        raise ValueError("menu file link not found")
+    link = m.group(0)
+    if s.get("base") and "usercontent.one" not in link:
+        link = s["base"] + link[link.index("onewebmedia/"):]
     if mode == "image": link = re.sub(r"&(resize|extract|quality)=[^&]*", "", link)
     f = get(urljoin(s["url"], link), 60)
     data = base64.b64encode(f.content).decode()
