@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:49:09.397938+00:00",
+ "updated": "2026-12-07T12:00:33.683039+00:00",
  "restaurants": [
   {
    "name": "MiaMarias",
@@ -139,10 +139,173 @@
   },
   {
    "name": "Ubåtshallen",
+   "days": {
+    "2026-11-30": [
+     {
+      "name": "Fetaostbakad rödbeta med honungsglace, rosépeppar, gröna blad och örtig bulgur",
+      "tags": [
+       "veg"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Köttfärslimpa med gräddig trepepparsås, rostad potatis, brynta champinjoner och saltgurka",
+      "tags": [
+       "meat"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Rottisserad Chorizo med creamy corn, bakad tomat, ajvar och rostad potatis",
+      "tags": [
+       "pork",
+       "meat"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Caesarsallad med kyckling, romansallad, baconcrisp, grana padano och krutonger",
+      "tags": [
+       "salad",
+       "chicken",
+       "pork"
+      ],
+      "price": 135
+     }
+    ],
+    "2026-12-01": [
+     {
+      "name": "Citronbakad blomkål med basmatiris, örtcrème och gröna blad",
+      "tags": [
+       "veg"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Krämig kycklinggryta med basmatiris, palsternacka, dragon, senap och citron",
+      "tags": [
+       "chicken"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Fish and chips, tempurabakad filet med pommes, mushy peastartar, citron och sås",
+      "tags": [
+       "fish"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Caesarsallad med kyckling, romansallad, baconcrisp, grana padano och krutonger",
+      "tags": [
+       "salad",
+       "chicken",
+       "pork"
+      ],
+      "price": 135
+     }
+    ],
+    "2026-12-02": [
+     {
+      "name": "Bibimbap – kryddig sojafärs, japanskt ris, sesammarinerad gurka, böngroddar, gröna blad, salladslök, chilimajonnäs och stekt ägg",
+      "tags": [
+       "veg"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Smörstekta raggmunkar med stekt fläsk och rårörda lingon och råkost",
+      "tags": [
+       "pork"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Bibimbap – kryddig nötfärs, japanskt ris, sesammarinerad gurka, böngroddar, gröna blad, salladslök, chilimajonnäs och stekt ägg",
+      "tags": [
+       "beef"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Caesarsallad med kyckling, romansallad, baconcrisp, grana padano och krutonger",
+      "tags": [
+       "salad",
+       "chicken",
+       "pork"
+      ],
+      "price": 135
+     }
+    ],
+    "2026-12-03": [
+     {
+      "name": "Okonomiyaki – japansk vitkålspannkaka toppad med salladslök, syrliga grönsaker, majonnäs och okonomiyakisås",
+      "tags": [
+       "veg"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Wallenbergare med potatispuré, brynt smör, rårörda lingon och gröna ärtor",
+      "tags": [
+       "meat"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Teriyakibrässerad fläsksida med grönsaksnudlar, soyamajo och chiliolja",
+      "tags": [
+       "pork"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Caesarsallad med kyckling, romansallad, baconcrisp, grana padano och krutonger",
+      "tags": [
+       "salad",
+       "chicken",
+       "pork"
+      ],
+      "price": 135
+     }
+    ],
+    "2026-12-04": [
+     {
+      "name": "Halloumi – Stroganoff med ris, champinjoner, saltgurka och Creme Fraiche",
+      "tags": [
+       "veg"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Viltfärsbiffar med potatis, rostade rotfrukter, skogssvampsås och rårörda blåbär",
+      "tags": [
+       "meat"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Chiligryta på högrev med choklad, bönor, paprika och lök yoghurt, serveras med basmatiris",
+      "tags": [
+       "beef"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Caesarsallad med kyckling, romansallad, baconcrisp, grana padano och krutonger",
+      "tags": [
+       "salad",
+       "chicken",
+       "pork"
+      ],
+      "price": 135
+     }
+    ]
+   },
+   "note": null,
    "src": "ubatshallen",
    "url": "https://www.ubatshallen.se/",
-   "days": {},
-   "note": "Couldn't read this site automatically."
+   "hash": "44ad71bff1ac8a0bab7657200b0b4c01"
   },
   {
    "name": "Spill Dockan",
