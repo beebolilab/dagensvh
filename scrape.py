@@ -1,3 +1,4 @@
+
 import os, re, json, html, hashlib, base64, datetime as dt
 from urllib.parse import urljoin
 import time, requests
@@ -8,6 +9,13 @@ UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/1
 STANDING = ("Standing dishes are served every weekday: include them for each weekday of this week. "
             "Set note to 'Daily husmanskost is posted on their Facebook page.'")
 
+IMPRO = "https://impro.usercontent.one/appid/oneComWsb/domain/freda49.se/media/freda49.se/onewebmedia/"
+FREDA_GUESS = [IMPRO + "vecka%20{wk}.jpeg",
+               IMPRO + "vecka%20{wk}.jpeg?sourceContentType=image%2Fjpeg&ignoreAspectRatio&quality=85",
+               "https://freda49.se/onewebmedia/vecka%20{wk}.jpeg",
+               IMPRO + "vecka%20{wk}.jpg",
+               IMPRO + "Vecka%20{wk}.jpeg"]
+
 SOURCES = [
     dict(id="miamarias", name="MiaMarias", url="https://miamarias.nu/lunch"),
     dict(id="ubatshallen", name="Ubåtshallen", url="https://www.ubatshallen.se/"),
@@ -16,8 +24,9 @@ SOURCES = [
     dict(id="lokal12", name="Lokal 12", url="https://lokal12.se/", mode="pdf",
          find=r'https?://[^"\s)]*lunchmeny[^"\s)]*\.pdf'),
     dict(id="freda49", name="FreDa49", url="https://freda49.se/lunch-malmo", mode="image",
-         find=r'[^"\'\s)(<>=]*onewebmedia/meny[^"\'<>)]*?\.(?:jpe?g|png|webp)(?:\?[^"\'\s)<>]*)?',
-         base="https://impro.usercontent.one/appid/oneComWsb/domain/freda49.se/media/freda49.se/"),
+         find=r'(?i)[^"\'\s)(<>=]*onewebmedia/(?!logo|linkedin|lunch_prv|dagens)[^"\'<>)]*?\.(?:jpe?g|png|webp)(?:\?[^"\'\s)<>]*)?',
+         base="https://impro.usercontent.one/appid/oneComWsb/domain/freda49.se/media/freda49.se/",
+         guess=FREDA_GUESS),
     dict(id="nordrest", name="Taste by Nordrest", url="https://www.nordrest.se/restaurang/taste-by-nordrest-malmo/"),
     dict(id="maxi", name="Maxi ICA Västra Hamnen",
          url="https://www.ica.se/butiker/maxi/malmo/maxi-ica-stormarknad-vastra-hamnen-1003569/tjanster/dagens-lunch/"),
@@ -40,6 +49,18 @@ def get(url, timeout):
             time.sleep(10)
 
 def fetch(s):
+    if s.get("guess"):  # the menu image is named after the week, so try that name first
+        d = dt.date.today()
+        if d.weekday() >= 5: d += dt.timedelta(days=7 - d.weekday())  # weekend: look at next week
+        wk = d.isocalendar()[1]
+        for u in s["guess"]:
+            u = u.format(wk=wk)
+            try: f = requests.get(u, headers=UA, timeout=60)
+            except requests.RequestException: continue
+            ct = f.headers.get("content-type", "").split(";")[0]
+            print("  guess", u, f.status_code, ct, flush=True)
+            if f.status_code == 200 and ct.startswith("image/"):
+                return hashlib.md5(f.content).hexdigest(), [{"inlineData": {"mimeType": ct, "data": base64.b64encode(f.content).decode()}}]
     r = get(s["url"], 30)
     mode = s.get("mode", "text")
     if mode == "text":
@@ -50,7 +71,7 @@ def fetch(s):
     page = html.unescape(r.text.replace("\\/", "/"))
     m = re.search(s["find"], page)
     if not m:
-        print("  page length", len(page), "| media refs:", re.findall(r"onewebmedia/[^\"'<>]{0,80}", page)[:6], flush=True)
+        print("  page length", len(page), "| images:", sorted(set(re.findall(r"onewebmedia/([^?\"'<>&]{0,60})", page)))[:25], flush=True)
         raise ValueError("menu file link not found")
     link = m.group(0)
     if s.get("base") and "usercontent.one" not in link:
