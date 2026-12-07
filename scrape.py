@@ -3,7 +3,7 @@ from urllib.parse import urljoin
 import time, requests
 from bs4 import BeautifulSoup
 
-MODELS = os.getenv("MODEL", "gemini-3.8-flash,gemini-3.6-flash,gemini-3.5-flash-lite").split(",")
+MODELS = os.getenv("MODEL", "gemini-3.6-flash,gemini-3.8-flash,gemini-3.5-flash-lite").split(",")
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/124 Safari/537.36"}
 STANDING = ("Standing dishes are served every weekday: include them for each weekday of this week. "
             "Set note to 'Daily husmanskost is posted on their Facebook page.'")
@@ -30,8 +30,16 @@ veg, vegan, fish, meat, chicken, pork, beef, soup, pasta, salad.
 Work out each date from the week number or weekday names on the page, using today's date I give you.
 Leave days empty if the page shows no current menu, and explain briefly in note (for example a holiday break)."""
 
+def get(url, timeout):
+    for n in range(3):
+        try:
+            r = requests.get(url, headers=UA, timeout=timeout); r.raise_for_status(); return r
+        except requests.ConnectionError:
+            if n == 2: raise
+            time.sleep(10)
+
 def fetch(s):
-    r = requests.get(s["url"], headers=UA, timeout=30); r.raise_for_status()
+    r = get(s["url"], 30)
     mode = s.get("mode", "text")
     if mode == "text":
         soup = BeautifulSoup(r.text, "html.parser")
@@ -42,7 +50,7 @@ def fetch(s):
     if not m: raise ValueError("menu file link not found")
     link = html.unescape(m.group(0))
     if mode == "image": link = re.sub(r"&(resize|extract|quality)=[^&]*", "", link)
-    f = requests.get(urljoin(s["url"], link), headers=UA, timeout=60); f.raise_for_status()
+    f = get(urljoin(s["url"], link), 60)
     data = base64.b64encode(f.content).decode()
     h = hashlib.md5(f.content).hexdigest()
     if mode == "pdf":
@@ -79,25 +87,33 @@ def main():
     try: old = json.load(open("lunch.json"))["restaurants"]
     except Exception: old = []
     out = []
-    for s in SOURCES:
+
+    def save(i):
+        later = {x["id"] for x in SOURCES[i + 1:]}
+        rest = [r for r in old if r.get("src") in later]
+        json.dump({"updated": dt.datetime.now(dt.timezone.utc).isoformat(), "restaurants": out + rest},
+                  open("lunch.json", "w"), ensure_ascii=False, indent=1)
+
+    for i, s in enumerate(SOURCES):
         prev = [r for r in old if r.get("src") == s["id"]]
         try:
             print("checking", s["id"], flush=True)
             h, content = fetch(s)
             if prev and prev[0].get("hash") == h:
-                out += prev; continue
-            ask = f"Today is {today} (ISO week {today.isocalendar()[1]}). {s.get('hint', '')}"
-            rs = json.loads(gemini(content + [{"text": ask}]))["restaurants"]
-            time.sleep(5)
-            for r in rs:
-                if len(rs) == 1: r["name"] = s["name"]
-                out.append(dict(r, src=s["id"], url=s["url"], hash=h))
-            print("ok", s["id"], flush=True)
+                out += prev
+                print("unchanged", s["id"], flush=True)
+            else:
+                ask = f"Today is {today} (ISO week {today.isocalendar()[1]}). {s.get('hint', '')}"
+                rs = json.loads(gemini(content + [{"text": ask}]))["restaurants"]
+                time.sleep(5)
+                for r in rs:
+                    if len(rs) == 1: r["name"] = s["name"]
+                    out.append(dict(r, src=s["id"], url=s["url"], hash=h))
+                print("ok", s["id"], flush=True)
         except Exception as e:
             print("FAILED", s["id"], e, flush=True)
             out += prev or [dict(name=s["name"], src=s["id"], url=s["url"], days={},
                                  note="Couldn't read this site automatically.")]
-    json.dump({"updated": dt.datetime.now(dt.timezone.utc).isoformat(), "restaurants": out},
-              open("lunch.json", "w"), ensure_ascii=False, indent=1)
+        save(i)
 
 main()
