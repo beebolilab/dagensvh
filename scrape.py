@@ -54,19 +54,23 @@ def gemini(parts):
     body = {"systemInstruction": {"parts": [{"text": SYSTEM}]},
             "contents": [{"role": "user", "parts": parts}],
             "generationConfig": {"responseMimeType": "application/json"}}
-    err = None
+    err, start = None, time.time()
     for model in MODELS:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-        for wait in (0, 20, 45):
+        for wait in (0, 20):
+            if time.time() - start > 300:
+                raise err or RuntimeError("gave up after 5 minutes")
             time.sleep(wait)
+            print("  trying", model, flush=True)
             try:
-                r = requests.post(url, json=body, timeout=180,
+                r = requests.post(url, json=body, timeout=90,
                                   headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]})
             except requests.RequestException as e:
-                err = e; continue
+                err = e; print("  ", type(e).__name__, flush=True); continue
             if r.status_code == 200:
                 return r.json()["candidates"][0]["content"]["parts"][0]["text"]
             err = RuntimeError(f"{model} {r.status_code} {r.text[:200]}")
+            print("  ", model, r.status_code, flush=True)
             if r.status_code not in (429, 500, 503, 504): break
     raise err
 
@@ -78,6 +82,7 @@ def main():
     for s in SOURCES:
         prev = [r for r in old if r.get("src") == s["id"]]
         try:
+            print("checking", s["id"], flush=True)
             h, content = fetch(s)
             if prev and prev[0].get("hash") == h:
                 out += prev; continue
@@ -87,9 +92,9 @@ def main():
             for r in rs:
                 if len(rs) == 1: r["name"] = s["name"]
                 out.append(dict(r, src=s["id"], url=s["url"], hash=h))
-            print("ok", s["id"])
+            print("ok", s["id"], flush=True)
         except Exception as e:
-            print("FAILED", s["id"], e)
+            print("FAILED", s["id"], e, flush=True)
             out += prev or [dict(name=s["name"], src=s["id"], url=s["url"], days={},
                                  note="Couldn't read this site automatically.")]
     json.dump({"updated": dt.datetime.now(dt.timezone.utc).isoformat(), "restaurants": out},
