@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-07T09:05:48.825308+00:00",
+ "updated": "2026-12-07T11:43:36.377790+00:00",
  "restaurants": [
   {
    "name": "MiaMarias",
    "days": {
-    "2026-11-30": [
+    "2026-12-07": [
      {
       "name": "Ugnsbakad torsk med krämig purjolöks- och senapssås, kokt potatis och rostade morötter",
       "tags": [
@@ -15,7 +15,6 @@
      {
       "name": "Krämig kycklinggryta med soltorkade tomater, bacon, spenat och vitlök. Serveras med pasta och Grana",
       "tags": [
-       "meat",
        "chicken",
        "pork",
        "pasta"
@@ -23,47 +22,69 @@
       "price": 130
      },
      {
-      "name": "Marockansk gryta med sötpotatis, kikärtor, tomat, aprikos och harissa, serverad med ris, citronyoghurt och persilja.",
+      "name": "Marockansk gryta med sötpotatis, kikärtor, tomat, aprikos och harissa, serverad med ris, citronyoghurt och persilja",
       "tags": [
        "veg"
       ],
       "price": 130
      }
     ],
-    "2026-12-01": [
+    "2026-12-08": [
      {
-      "name": "Teriyakibakad lax med sesamrostad broccoli, picklad gurka, salladslök, ris och chilimajonnäs.",
+      "name": "Teriyakibakad lax med sesamrostad broccoli, picklad gurka, salladslök, ris och chilimajonnäs",
       "tags": [
        "fish"
       ],
       "price": 130
      },
      {
-      "name": "Ört- och vitlöksmarinerad fläskkarré med potatisgratäng, timjansky och sallad på grönkål, päron och rostade solrosfrön.",
+      "name": "Ört- och vitlöksmarinerad fläskkarré med potatisgratäng, timjansky och sallad på grönkål, päron och rostade solrosfrön",
       "tags": [
-       "meat",
        "pork"
       ],
       "price": 130
      },
      {
-      "name": "Spansk tortilla med potatis, spenat och lagrad ost, serverad med rostad paprika- och tomatsallad samt aioli.",
+      "name": "Spansk tortilla med potatis, spenat och lagrad ost, serverad med rostad paprika- och tomatsallad samt aioli",
       "tags": [
        "veg"
       ],
       "price": 130
      }
     ],
-    "2026-12-02": [
+    "2026-12-09": [
      {
-      "name": "Ugnsbakad kummel med rödbetor, kapris, riven pepparrot, brynt smör och kokt potatis.",
+      "name": "Ugnsbakad kummel med rödbetor, kapris, riven pepparrot, brynt smör och kokt potatis",
       "tags": [
        "fish"
       ],
       "price": 130
      },
      {
-      "name": "Portugisisk högrevsgryta med rökt paprika, vitlök, tomat, röd paprika och vita bönor. Serveras med ris och färsk persilja.",
+      "name": "Portugisisk högrevsgryta med rökt paprika, vitlök, tomat, röd paprika och vita bönor. Serveras med ris och färsk persilja",
+      "tags": [
+       "beef"
+      ],
+      "price": 130
+     },
+     {
+      "name": "Broccoli- och cheddarostbiffar med rostad potatis, örtcrème och sallad på äpple och spetskål",
+      "tags": [
+       "veg"
+      ],
+      "price": 130
+     }
+    ],
+    "2026-12-10": [
+     {
+      "name": "Ugnsbakad fisk med paprikasås, fänkål, purjolök och kokt potatis",
+      "tags": [
+       "fish"
+      ],
+      "price": 130
+     },
+     {
+      "name": "Pannbiff med stekt lök, gräddsås, kokt potatis, pressgurka och rårörda lingon",
       "tags": [
        "meat",
        "beef"
@@ -71,38 +92,14 @@
       "price": 130
      },
      {
-      "name": "Broccoli- och cheddarostbiffar med rostad potatis, örtcrème och sallad på äpple och spetskål.",
-      "tags": [
-       "veg"
-      ],
-      "price": 130
-     }
-    ],
-    "2026-12-03": [
-     {
-      "name": "Ugnsbakad fisk med paprikasås, fänkål, purjolök och kokt potatis.",
-      "tags": [
-       "fish"
-      ],
-      "price": 130
-     },
-     {
-      "name": "Pannbiff med stekt lök, gräddsås, kokt potatis, pressgurka och rårörda lingon.",
-      "tags": [
-       "meat",
-       "beef"
-      ],
-      "price": 130
-     },
-     {
-      "name": "Indisk halloumigryta med tomat, kokosmjölk, gröna bönor och garam masala. Serveras med ris, yoghurt och koriander.",
+      "name": "Indisk halloumigryta med tomat, kokosmjölk, gröna bönor och garam masala. Serveras med ris, yoghurt och koriander",
       "tags": [
        "veg"
       ],
       "price": 130
      },
      {
-      "name": "Torsdagens soppa: Ärtsoppa med eller utan fläsk samt pannkaksbuffé.",
+      "name": "Ärtsoppa med eller utan fläsk samt pannkaksbuffé",
       "tags": [
        "soup",
        "pork"
@@ -110,25 +107,23 @@
       "price": 110
      }
     ],
-    "2026-12-04": [
+    "2026-12-11": [
      {
-      "name": "Kallrökt lax med krämig gnocchigratäng smaksatt med dill, citron och purjolök. Serveras med ruccola- och tomatsallad.",
+      "name": "Kallrökt lax med krämig gnocchigratäng smaksatt med dill, citron och purjolök. Serveras med ruccola- och tomatsallad",
       "tags": [
-       "fish",
-       "pasta"
+       "fish"
       ],
       "price": 130
      },
      {
-      "name": "Schnitzelfredag! Pankopanerad fläskschnitzel med hasselbackspotatis, rödvinssås och honungsrostade morötter med timjan.",
+      "name": "Schnitzelfredag! Pankopanerad fläskschnitzel med hasselbackspotatis, rödvinssås och honungsrostade morötter med timjan",
       "tags": [
-       "meat",
        "pork"
       ],
       "price": 130
      },
      {
-      "name": "Färsk pasta fylld med spenat och ricotta, serverad i en krämig sås med rostad butternutpumpa, brynt salviasmör, Grana Padano och rostade hasselnötter.",
+      "name": "Färsk pasta fylld med spenat och ricotta, serverad i en krämig sås med rostad butternutpumpa, brynt salviasmör, Grana Padano och rostade hasselnötter",
       "tags": [
        "veg",
        "pasta"
@@ -140,7 +135,7 @@
    "note": null,
    "src": "miamarias",
    "url": "https://miamarias.nu/lunch",
-   "hash": "55723f2a1bd2d131f9b8f8dea6fb97f1"
+   "hash": "6b769f208de317d8c1c6f6c2f524c183"
   },
   {
    "name": "Ubåtshallen",
@@ -150,18 +145,217 @@
    "note": "Couldn't read this site automatically."
   },
   {
-   "name": "Spill",
+   "name": "Spill Dockan",
+   "days": {
+    "2026-12-07": [
+     {
+      "name": "Glazed pork! Serveras på ris tillsammans med massa grönsaker & röd currymajonnäs",
+      "tags": [
+       "pork"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Glacerad rotselleri! Serveras på ris tillsammans med massa grönsaker & röd currymajonnäs",
+      "tags": [
+       "veg"
+      ],
+      "price": 135
+     }
+    ]
+   },
+   "note": null,
    "src": "spill",
    "url": "https://www.restaurangspill.se/",
-   "days": {},
-   "note": "Couldn't read this site automatically."
+   "hash": "fc70a865f2e4b73d2df9bbf4d52c35e6"
+  },
+  {
+   "name": "Spill Hyllie",
+   "days": {
+    "2026-12-07": [
+     {
+      "name": "BUTTER CHICKEN! Serveras med ris, pumpa, majs, purjolök & paprika",
+      "tags": [
+       "chicken"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Dhal ( indisk linsgryta ) Serveras med ris, pumpa, majs, purjolök & paprika",
+      "tags": [
+       "veg"
+      ],
+      "price": 135
+     }
+    ]
+   },
+   "note": null,
+   "src": "spill",
+   "url": "https://www.restaurangspill.se/",
+   "hash": "fc70a865f2e4b73d2df9bbf4d52c35e6"
   },
   {
    "name": "Lokal 12",
+   "days": {
+    "2026-12-07": [
+     {
+      "name": "Köttbullar-potatismos-lingon-gurka-gräddsås",
+      "tags": [
+       "meat"
+      ],
+      "price": 145
+     },
+     {
+      "name": "Kikärts bourgogne-kokt potatis",
+      "tags": [
+       "veg"
+      ],
+      "price": 145
+     },
+     {
+      "name": "Halstrad råbiff – rödbetor – picklad silverlök – senapsemulsion – rödvinssås – pommes",
+      "tags": [
+       "beef"
+      ],
+      "price": 185
+     },
+     {
+      "name": "Betråbiff – flädergelé – gulbeta – picklad silverlök – dragonkräm – friterad schalottenlök – lagrad ost",
+      "tags": [
+       "veg"
+      ],
+      "price": 165
+     },
+     {
+      "name": "Råbiff-flädergelé – rödbetor – picklad silverlök – dragonkräm – friterad schalottenlök – kycklingskinn – lagrad ost",
+      "tags": [
+       "beef",
+       "chicken"
+      ],
+      "price": 189
+     }
+    ],
+    "2026-12-08": [
+     {
+      "name": "Kalkon-rödkål-sockerstekt potatis-brysselkål-gräddigsås",
+      "tags": [
+       "chicken"
+      ],
+      "price": 145
+     },
+     {
+      "name": "Kikärts bourgogne-kokt potatis",
+      "tags": [
+       "veg"
+      ],
+      "price": 145
+     },
+     {
+      "name": "Halstrad råbiff – rödbetor – picklad silverlök – senapsemulsion – rödvinssås – pommes",
+      "tags": [
+       "beef"
+      ],
+      "price": 185
+     },
+     {
+      "name": "Betråbiff – flädergelé – gulbeta – picklad silverlök – dragonkräm – friterad schalottenlök – lagrad ost",
+      "tags": [
+       "veg"
+      ],
+      "price": 165
+     },
+     {
+      "name": "Råbiff-flädergelé – rödbetor – picklad silverlök – dragonkräm – friterad schalottenlök – kycklingskinn – lagrad ost",
+      "tags": [
+       "beef",
+       "chicken"
+      ],
+      "price": 189
+     }
+    ],
+    "2026-12-09": [
+     {
+      "name": "Pannbiff-confiterad lök-kokt potatis-skysås",
+      "tags": [
+       "beef",
+       "meat"
+      ],
+      "price": 145
+     },
+     {
+      "name": "Kikärts bourgogne-kokt potatis",
+      "tags": [
+       "veg"
+      ],
+      "price": 145
+     },
+     {
+      "name": "Halstrad råbiff – rödbetor – picklad silverlök – senapsemulsion – rödvinssås – pommes",
+      "tags": [
+       "beef"
+      ],
+      "price": 185
+     },
+     {
+      "name": "Betråbiff – flädergelé – gulbeta – picklad silverlök – dragonkräm – friterad schalottenlök – lagrad ost",
+      "tags": [
+       "veg"
+      ],
+      "price": 165
+     },
+     {
+      "name": "Råbiff-flädergelé – rödbetor – picklad silverlök – dragonkräm – friterad schalottenlök – kycklingskinn – lagrad ost",
+      "tags": [
+       "beef",
+       "chicken"
+      ],
+      "price": 189
+     }
+    ],
+    "2026-12-10": [
+     {
+      "name": "Schnitzel-senapspotatis-bönor-kaprissmör-grillad citron",
+      "tags": [
+       "pork"
+      ],
+      "price": 145
+     },
+     {
+      "name": "Kikärts bourgogne-kokt potatis",
+      "tags": [
+       "veg"
+      ],
+      "price": 145
+     },
+     {
+      "name": "Halstrad råbiff – rödbetor – picklad silverlök – senapsemulsion – rödvinssås – pommes",
+      "tags": [
+       "beef"
+      ],
+      "price": 185
+     },
+     {
+      "name": "Betråbiff – flädergelé – gulbeta – picklad silverlök – dragonkräm – friterad schalottenlök – lagrad ost",
+      "tags": [
+       "veg"
+      ],
+      "price": 165
+     },
+     {
+      "name": "Råbiff-flädergelé – rödbetor – picklad silverlök – dragonkräm – friterad schalottenlök – kycklingskinn – lagrad ost",
+      "tags": [
+       "beef",
+       "chicken"
+      ],
+      "price": 189
+     }
+    ],
+    "2026-12-11": []
+   },
+   "note": "Abonnerat för dagen på fredag.",
    "src": "lokal12",
    "url": "https://lokal12.se/",
-   "days": {},
-   "note": "Couldn't read this site automatically."
+   "hash": "3faf6ce5e6e10e56020ca6e9abba104e"
   },
   {
    "name": "FreDa49",
@@ -172,10 +366,129 @@
   },
   {
    "name": "Taste by Nordrest",
+   "days": {
+    "2026-12-07": [
+     {
+      "name": "Chili sin carne med gräddfil och nachos, serveras med långkornigt ris",
+      "tags": [
+       "veg"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Pocherad fisk med färsk pepparrot och skirat smör, serveras med dillslungad potatis och ärtor",
+      "tags": [
+       "fish"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Pannbiff med stekt lök, serveras med kokt potatis, skysås, lingon och inlagd gurka",
+      "tags": [
+       "meat"
+      ],
+      "price": 135
+     }
+    ],
+    "2026-12-08": [
+     {
+      "name": "Samosa med myntyoghurt, serveras med syrlig morotssallad",
+      "tags": [
+       "veg"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Panerad fisk med kall dillsås, serveras med dillslungad potatis, citron och ärtor",
+      "tags": [
+       "fish"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Kyckling i gul curry med mangochutney, serveras med basmatiris",
+      "tags": [
+       "chicken"
+      ],
+      "price": 135
+     }
+    ],
+    "2026-12-09": [
+     {
+      "name": "Champinjoncrepes, serveras med tomat och löksallad",
+      "tags": [
+       "veg"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Stekt fisk med örtagårdsås, serveras med dillslungad potatis, citron och ärtor",
+      "tags": [
+       "fish"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Mixkorv med potatismos, serveras med gurkmajonnäs, rostad lök och senap",
+      "tags": [
+       "meat",
+       "pork"
+      ],
+      "price": 135
+     }
+    ],
+    "2026-12-10": [
+     {
+      "name": "Tomat och fetaostpaj, serveras ruccolasallad",
+      "tags": [
+       "veg"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Fiskgratäng med dill och citron, serveras med dillslungad potatis och gröna ärtor",
+      "tags": [
+       "fish"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Taste's berömda ärtsoppa, serveras med hemmagjorda pannkakor och hemkokt sylt",
+      "tags": [
+       "soup"
+      ],
+      "price": 135
+     }
+    ],
+    "2026-12-11": [
+     {
+      "name": "Ört och vitlöks rostad blomkål, serveras med chilikräm",
+      "tags": [
+       "veg"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Fisk och skaldjurslasagne, serveras med citron och ärtor",
+      "tags": [
+       "fish",
+       "pasta"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Cajunkryddade drumsticks med BBQ sås, serveras med rostad potatis",
+      "tags": [
+       "chicken"
+      ],
+      "price": 135
+     }
+    ]
+   },
+   "note": null,
    "src": "nordrest",
    "url": "https://www.nordrest.se/restaurang/taste-by-nordrest-malmo/",
-   "days": {},
-   "note": "Couldn't read this site automatically."
+   "hash": "986a9f6b5f2b192410b735023d94878d"
   },
   {
    "name": "Maxi ICA Västra Hamnen",
@@ -186,10 +499,327 @@
   },
   {
    "name": "Gustav Adolf",
+   "days": {
+    "2026-12-14": [
+     {
+      "name": "Pasta Penne med grillad Kyckling",
+      "tags": [
+       "pasta",
+       "chicken"
+      ],
+      "price": null
+     },
+     {
+      "name": "Grillad Halloumi med krispiga pommes",
+      "tags": [
+       "veg"
+      ],
+      "price": null
+     },
+     {
+      "name": "Fish & Chips",
+      "tags": [
+       "fish"
+      ],
+      "price": null
+     },
+     {
+      "name": "Caesarsallad på Gustav´s vis",
+      "tags": [
+       "salad",
+       "chicken"
+      ],
+      "price": null
+     },
+     {
+      "name": "Schnitzel",
+      "tags": [
+       "pork",
+       "meat"
+      ],
+      "price": null
+     },
+     {
+      "name": "Räksallad med handskalde räkor",
+      "tags": [
+       "salad",
+       "fish"
+      ],
+      "price": null
+     },
+     {
+      "name": "Kolgrillad Novillo Ryggbiff",
+      "tags": [
+       "beef",
+       "meat"
+      ],
+      "price": null
+     },
+     {
+      "name": "Sten Bromans Köttbullar",
+      "tags": [
+       "meat"
+      ],
+      "price": null
+     }
+    ],
+    "2026-12-15": [
+     {
+      "name": "Pasta Penne med grillad Kyckling",
+      "tags": [
+       "pasta",
+       "chicken"
+      ],
+      "price": null
+     },
+     {
+      "name": "Grillad Halloumi med krispiga pommes",
+      "tags": [
+       "veg"
+      ],
+      "price": null
+     },
+     {
+      "name": "Fish & Chips",
+      "tags": [
+       "fish"
+      ],
+      "price": null
+     },
+     {
+      "name": "Caesarsallad på Gustav´s vis",
+      "tags": [
+       "salad",
+       "chicken"
+      ],
+      "price": null
+     },
+     {
+      "name": "Schnitzel",
+      "tags": [
+       "pork",
+       "meat"
+      ],
+      "price": null
+     },
+     {
+      "name": "Räksallad med handskalde räkor",
+      "tags": [
+       "salad",
+       "fish"
+      ],
+      "price": null
+     },
+     {
+      "name": "Kolgrillad Novillo Ryggbiff",
+      "tags": [
+       "beef",
+       "meat"
+      ],
+      "price": null
+     },
+     {
+      "name": "Sten Bromans Köttbullar",
+      "tags": [
+       "meat"
+      ],
+      "price": null
+     }
+    ],
+    "2026-12-16": [
+     {
+      "name": "Pasta Penne med grillad Kyckling",
+      "tags": [
+       "pasta",
+       "chicken"
+      ],
+      "price": null
+     },
+     {
+      "name": "Grillad Halloumi med krispiga pommes",
+      "tags": [
+       "veg"
+      ],
+      "price": null
+     },
+     {
+      "name": "Fish & Chips",
+      "tags": [
+       "fish"
+      ],
+      "price": null
+     },
+     {
+      "name": "Caesarsallad på Gustav´s vis",
+      "tags": [
+       "salad",
+       "chicken"
+      ],
+      "price": null
+     },
+     {
+      "name": "Schnitzel",
+      "tags": [
+       "pork",
+       "meat"
+      ],
+      "price": null
+     },
+     {
+      "name": "Räksallad med handskalde räkor",
+      "tags": [
+       "salad",
+       "fish"
+      ],
+      "price": null
+     },
+     {
+      "name": "Kolgrillad Novillo Ryggbiff",
+      "tags": [
+       "beef",
+       "meat"
+      ],
+      "price": null
+     },
+     {
+      "name": "Sten Bromans Köttbullar",
+      "tags": [
+       "meat"
+      ],
+      "price": null
+     }
+    ],
+    "2026-12-17": [
+     {
+      "name": "Pasta Penne med grillad Kyckling",
+      "tags": [
+       "pasta",
+       "chicken"
+      ],
+      "price": null
+     },
+     {
+      "name": "Grillad Halloumi med krispiga pommes",
+      "tags": [
+       "veg"
+      ],
+      "price": null
+     },
+     {
+      "name": "Fish & Chips",
+      "tags": [
+       "fish"
+      ],
+      "price": null
+     },
+     {
+      "name": "Caesarsallad på Gustav´s vis",
+      "tags": [
+       "salad",
+       "chicken"
+      ],
+      "price": null
+     },
+     {
+      "name": "Schnitzel",
+      "tags": [
+       "pork",
+       "meat"
+      ],
+      "price": null
+     },
+     {
+      "name": "Räksallad med handskalde räkor",
+      "tags": [
+       "salad",
+       "fish"
+      ],
+      "price": null
+     },
+     {
+      "name": "Kolgrillad Novillo Ryggbiff",
+      "tags": [
+       "beef",
+       "meat"
+      ],
+      "price": null
+     },
+     {
+      "name": "Sten Bromans Köttbullar",
+      "tags": [
+       "meat"
+      ],
+      "price": null
+     }
+    ],
+    "2026-12-18": [
+     {
+      "name": "Pasta Penne med grillad Kyckling",
+      "tags": [
+       "pasta",
+       "chicken"
+      ],
+      "price": null
+     },
+     {
+      "name": "Grillad Halloumi med krispiga pommes",
+      "tags": [
+       "veg"
+      ],
+      "price": null
+     },
+     {
+      "name": "Fish & Chips",
+      "tags": [
+       "fish"
+      ],
+      "price": null
+     },
+     {
+      "name": "Caesarsallad på Gustav´s vis",
+      "tags": [
+       "salad",
+       "chicken"
+      ],
+      "price": null
+     },
+     {
+      "name": "Schnitzel",
+      "tags": [
+       "pork",
+       "meat"
+      ],
+      "price": null
+     },
+     {
+      "name": "Räksallad med handskalde räkor",
+      "tags": [
+       "salad",
+       "fish"
+      ],
+      "price": null
+     },
+     {
+      "name": "Kolgrillad Novillo Ryggbiff",
+      "tags": [
+       "beef",
+       "meat"
+      ],
+      "price": null
+     },
+     {
+      "name": "Sten Bromans Köttbullar",
+      "tags": [
+       "meat"
+      ],
+      "price": null
+     }
+    ]
+   },
+   "note": "Daily husmanskost is posted on their Facebook page.",
    "src": "gustavadolf",
    "url": "https://gustavadolf.se/",
-   "days": {},
-   "note": "Couldn't read this site automatically."
+   "hash": "bbbc0352697d9bd7ab7a521aa861b1ed"
   }
  ]
 }
