@@ -1,4 +1,3 @@
-
 import os, re, json, html, hashlib, base64, datetime as dt
 from urllib.parse import urljoin
 import time, requests
@@ -16,9 +15,12 @@ FREDA_GUESS = [IMPRO + "vecka%20{wk}.jpeg",
                IMPRO + "vecka%20{wk}.jpg",
                IMPRO + "Vecka%20{wk}.jpeg"]
 
+SCHEMA = 2  # bump to force every page to be read again
+
 SOURCES = [
     dict(id="miamarias", name="MiaMarias", url="https://miamarias.nu/lunch"),
-    dict(id="ubatshallen", name="Ubåtshallen", url="https://www.ubatshallen.se/"),
+    dict(id="ubatshallen", name="Ubåtshallen", url="https://www.ubatshallen.se/",
+         hint="The menu is under 'Veckans Meny': a week number and date range, then Måndag to Fredag, each with three dishes (Det gröna = vegetarian, Husman, Internationell). Dagens lunch costs 135 kr unless stated, so use 135 as the price. Also add 'Veckans Sallad' as a dish on every weekday at 135 kr."),
     dict(id="spill", name="Spill", url="https://www.restaurangspill.se/",
          hint="Two locations: return one restaurant each, named 'Spill Dockan' and 'Spill Hyllie'. Meat and vegetarian options are separate dishes."),
     dict(id="lokal12", name="Lokal 12", url="https://lokal12.se/", mode="pdf",
@@ -34,8 +36,8 @@ SOURCES = [
 ]
 
 SYSTEM = """Extract lunch menus from the given restaurant page, image or PDF.
-Return ONLY JSON: {"restaurants":[{"name":str,"days":{"YYYY-MM-DD":[{"name":str,"tags":[str],"price":int|null}]},"note":str|null}]}
-Keep dish names in Swedish, one dish per entry, with side dishes inside the name. Tags come from:
+Return ONLY JSON: {"restaurants":[{"name":str,"days":{"YYYY-MM-DD":[{"name":str,"en":str,"tags":[str],"price":int|null}]},"note":str|null}]}
+Keep dish names in Swedish, one dish per entry, with side dishes inside the name, and give a short natural English translation in en. Tags come from:
 veg, vegan, fish, meat, chicken, pork, beef, soup, pasta, salad.
 Work out each date from the week number or weekday names on the page, using today's date I give you.
 Leave days empty if the page shows no current menu, and explain briefly in note (for example a holiday break)."""
@@ -126,17 +128,19 @@ def main():
         try:
             print("checking", s["id"], flush=True)
             h, content = fetch(s)
-            if prev and prev[0].get("hash") == h:
+            if prev and prev[0].get("hash") == h and prev[0].get("v") == SCHEMA:
                 out += prev
                 print("unchanged", s["id"], flush=True)
             else:
-                ask = f"Today is {today} (ISO week {today.isocalendar()[1]}). {s.get('hint', '')}"
+                ask = f"Today is {today} (ISO week {today.isocalendar()[1]}). Pages often leave out the year: use {today.year}. {s.get('hint', '')}"
                 rs = json.loads(gemini(content + [{"text": ask}]))["restaurants"]
                 time.sleep(5)
                 for r in rs:
                     if len(rs) == 1: r["name"] = s["name"]
-                    out.append(dict(r, src=s["id"], url=s["url"], hash=h))
-                print("ok", s["id"], flush=True)
+                    out.append(dict(r, src=s["id"], url=s["url"], hash=h, v=SCHEMA))
+                dates = sorted(k for r in rs for k, v in (r.get("days") or {}).items() if v)
+                print("ok", s["id"], len(dates), "days with dishes",
+                      (dates[0] + " to " + dates[-1]) if dates else "| note: " + str(rs[0].get("note") if rs else None), flush=True)
         except Exception as e:
             print("FAILED", s["id"], e, flush=True)
             out += prev or [dict(name=s["name"], src=s["id"], url=s["url"], days={},
