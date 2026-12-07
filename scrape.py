@@ -16,14 +16,15 @@ FREDA_GUESS = [IMPRO + "vecka%20{wk}.jpeg",
                IMPRO + "vecka%20{wk}.jpg",
                IMPRO + "Vecka%20{wk}.jpeg"]
 
-SCHEMA = 2  # bump to force every page to be read again
+SCHEMA = 3  # bump to force every page to be read again
 
 SOURCES = [
-    dict(id="miamarias", name="MiaMarias", url="https://miamarias.nu/lunch"),
+    dict(id="miamarias", name="MiaMarias", url="https://miamarias.nu/lunch",
+         hint="Each day has three dishes. Use their type as the label (for example Fisk, Kött, Vegetarisk), as the page shows it."),
     dict(id="ubatshallen", name="Ubåtshallen", url="https://www.ubatshallen.se/", bust=True,
-         hint="The menu is under 'Veckans Meny': a week number and date range, then Måndag to Fredag, each with three dishes (Det gröna = vegetarian, Husman, Internationell). Dagens lunch costs 135 kr unless stated, so use 135 as the price. Also add 'Veckans Sallad' as a dish on every weekday at 135 kr."),
+         hint="The menu is under 'Veckans Meny': a week number and date range, then Måndag to Fredag, each with three dishes (Det gröna = vegetarian, Husman, Internationell). Dagens lunch costs 135 kr unless stated, so use 135 as the price. Also add 'Veckans Sallad' as a dish on every weekday at 135 kr. Use the three dish types as labels, and 'Sallad' for the salad."),
     dict(id="spill", name="Spill Dockan", url="https://www.restaurangspill.se/", skip=["Hyllie"],
-         hint="Two locations: return one restaurant each, named 'Spill Dockan' and 'Spill Hyllie'. Meat and vegetarian options are separate dishes."),
+         hint="Two locations: return one restaurant each, named 'Spill Dockan' and 'Spill Hyllie'. Meat and vegetarian options are separate dishes. Labels: 'Veckans' for the meat dish, 'Vegetarisk' for the vegetarian one."),
     dict(id="lokal12", name="Lokal 12", url="https://lokal12.se/", mode="pdf",
          find=r'https?://[^"\s)]*lunchmeny[^"\s)]*\.pdf'),
     dict(id="freda49", name="FreDa49", url="https://freda49.se/lunch-malmo", mode="image",
@@ -31,7 +32,7 @@ SOURCES = [
          base="https://impro.usercontent.one/appid/oneComWsb/domain/freda49.se/media/freda49.se/",
          guess=FREDA_GUESS),
     dict(id="niagara", name="Niagara", url="https://restaurangniagara.se/lunch/",
-         hint="Each weekday lists four categories (Green, Local, World wide, Asia) with a price like 'Green 115:-'. Each dish has a Swedish line followed by an English line: use the English line as en. Remove allergen codes like (L), (G), (G/L) from the names. Green dishes get the veg tag. Put 'Vegan option available every day' in note."),
+         hint="Each weekday lists four categories (Green, Local, World wide, Asia) with a price like 'Green 115:-'. Each dish has a Swedish line followed by an English line: use the English line as en. Remove allergen codes like (L), (G), (G/L) from the names. Green dishes get the veg tag. Put 'Vegan option available every day' in note. Use the category (Green, Local, World wide, Asia) as the label."),
     dict(id="nordrest", name="Taste by Nordrest", url="https://www.nordrest.se/restaurang/taste-by-nordrest-malmo/"),
     dict(id="maxi", name="Maxi ICA Västra Hamnen",
          url="https://www.ica.se/butiker/maxi/malmo/maxi-ica-stormarknad-vastra-hamnen-1003569/tjanster/dagens-lunch/"),
@@ -39,8 +40,8 @@ SOURCES = [
 ]
 
 SYSTEM = """Extract lunch menus from the given restaurant page, image or PDF.
-Return ONLY JSON: {"restaurants":[{"name":str,"days":{"YYYY-MM-DD":[{"name":str,"en":str,"tags":[str],"price":int|null}]},"note":str|null}]}
-Keep dish names in Swedish, one dish per entry, with side dishes inside the name, and give a short natural English translation in en. Tags come from:
+Return ONLY JSON: {"restaurants":[{"name":str,"days":{"YYYY-MM-DD":[{"name":str,"en":str,"label":str,"tags":[str],"price":int|null}]},"note":str|null}]}
+Keep dish names in Swedish, one dish per entry, with side dishes inside the name, and give a short natural English translation in en. Give each dish a short label of at most two words: the dish type the restaurant itself uses if it has one (for example Fisk, Kött, Vegetarisk, Det gröna, Husman), otherwise 'Veckans' for the regular dish and 'Vegetarisk' for a vegetarian one. Tags come from:
 veg, vegan, fish, meat, chicken, pork, beef, soup, pasta, salad.
 Work out each date from the week number or weekday names on the page, using today's date I give you.
 Leave days empty if the page shows no current menu, and explain briefly in note (for example a holiday break)."""
