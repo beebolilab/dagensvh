@@ -54,15 +54,21 @@ def gemini(parts):
     body = {"systemInstruction": {"parts": [{"text": SYSTEM}]},
             "contents": [{"role": "user", "parts": parts}],
             "generationConfig": {"responseMimeType": "application/json"}}
+    err = None
     for model in MODELS:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-        for wait in (0, 30, 60):
+        for wait in (0, 20, 45):
             time.sleep(wait)
-            r = requests.post(url, json=body, headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]}, timeout=120)
-            if r.status_code != 429: break
-        if r.status_code != 404: break
-    r.raise_for_status()
-    return r.json()["candidates"][0]["content"]["parts"][0]["text"]
+            try:
+                r = requests.post(url, json=body, timeout=180,
+                                  headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]})
+            except requests.RequestException as e:
+                err = e; continue
+            if r.status_code == 200:
+                return r.json()["candidates"][0]["content"]["parts"][0]["text"]
+            err = RuntimeError(f"{model} {r.status_code} {r.text[:200]}")
+            if r.status_code not in (429, 500, 503, 504): break
+    raise err
 
 def main():
     today = dt.date.today()
