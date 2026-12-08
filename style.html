@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Style</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.4 system-ui,sans-serif;background:#f6f6f4;color:#1c1c1c}
+.wrap{display:grid;grid-template-columns:340px 1fr;gap:24px;max-width:1500px;margin:0 auto;padding:20px;height:100vh}
+@media(max-width:900px){.wrap{grid-template-columns:1fr;height:auto}iframe{height:640px!important}}
+.panel{overflow:auto;padding-right:8px}
+h1{font-size:1.15rem;margin:0 0 4px}
+h2{font-size:.9rem;margin:22px 0 6px;padding-bottom:4px;border-bottom:1px solid #d8d8d2}
+p{margin:0 0 10px;color:#666;font-size:.85rem}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:5px 0}
+input[type=color]{width:44px;height:30px;padding:0;border:1px solid #ccc;border-radius:6px;background:none;cursor:pointer}
+select,input[type=range]{max-width:170px}
+select{font:inherit;padding:4px 6px}
+.seg button,.rs button{font:inherit;padding:6px 14px;border:1px solid #888;background:#fff;cursor:pointer}
+.seg button:first-child{border-radius:999px 0 0 999px}.seg button:last-child{border-radius:0 999px 999px 0;border-left:0}
+.seg button[aria-pressed=true]{background:#1c1c1c;color:#fff;border-color:#1c1c1c}
+.rs button{border-radius:999px;margin:8px 8px 0 0;font-size:.85rem}
+iframe{width:100%;height:100%;border:1px solid #d8d8d2;border-radius:12px;background:#fff}
+a{color:#444}
+</style></head><body>
+<div class="wrap">
+<div class="panel">
+<h1>Style</h1><p>Changes save in this browser as you make them. <a href="index.html">Back to lunch</a></p>
+<div class="seg" id="seg"><button data-t="light" aria-pressed="true">Light</button><button data-t="dark" aria-pressed="false">Dark</button></div>
+<h2>Colors for this mode</h2><div id="colors"></div>
+<h2>Text, all modes</h2><div id="common"></div>
+<div class="rs"><button id="r1">Reset this mode's colors</button><button id="r2">Reset everything</button></div>
+</div>
+<iframe id="pv" src="index.html" title="Preview"></iframe>
+</div>
+<script>
+const D={light:{bg:"#f3dfa2",ink:"#0d1821",mute:"#344966",line:"#bab290",on:"#bb4430",star:"#344966",hl:"#439a86",en:"#344966",bb:"#344966",bf:"#f3dfa2",veg:"#316e64",fish:"#344966",meat:"#bb4430",intl:"#870058"},
+dark:{bg:"#0d1821",ink:"#f3dfa2",mute:"#a9a079",line:"#344966",on:"#cc7352",star:"#939484",hl:"#439a86",en:"#a9a079",bb:"#f3dfa2",bf:"#0d1821",veg:"#439a86",fish:"#939484",meat:"#d07f5b",intl:"#c88684"}};
+const COLORS=[["bg","Page background"],["ink","Text"],["mute","Secondary text"],["line","Dividers"],["en","Translation text"],["on","Starred star"],["star","Unstarred star"],["hl","Starred highlight"],["bb","Selected day button"],["bf","Selected button text"],["veg","Label: vegetarian"],["fish","Label: fish"],["meat","Label: meat and regular"],["intl","Label: international"]];
+const FONTS=["Schibsted Grotesk","Inter","DM Sans","Work Sans","Lora","Merriweather","Playfair Display","Georgia","System default"];
+const W=[[400,"Regular"],[600,"Semibold"],[700,"Bold"]];
+let st={},theme="light";
+try{st=JSON.parse(localStorage.getItem("style")||"{}")}catch{}
+const $=s=>document.querySelector(s),pv=$("#pv");
+const send=m=>pv.contentWindow&&pv.contentWindow.postMessage(m,location.origin);
+function save(){try{localStorage.setItem("style",JSON.stringify(st))}catch{}send({type:"apply"})}
+const val=k=>(st[theme]||{})[k]||D[theme][k];
+function colors(){$("#colors").innerHTML=COLORS.map(([k,l])=>`<label class="row"><span>${l}</span><input type="color" data-k="${k}" value="${val(k)}"></label>`).join("")}
+const g=st.common=st.common||{};
+const wsel=(k,l,d)=>`<label class="row"><span>${l}</span><select data-g="${k}">${W.map(([v,n])=>`<option value="${v}"${(g[k]||d)==v?" selected":""}>${n}</option>`).join("")}</select></label>`;
+function common(){const c=st.common||{};$("#common").innerHTML=
+ `<label class="row"><span>Font</span><select data-g="font">${FONTS.map(f=>`<option${(c.font||FONTS[0])===f?" selected":""}>${f}</option>`).join("")}</select></label>`+
+ `<label class="row"><span>Text size</span><input type="range" min="14" max="20" step="1" data-g="size" value="${c.size||16}"></label>`+
+ wsel("dishW","Dish names",400)+wsel("restW","Restaurant names",700)+wsel("labW","Labels",700)+
+ `<label class="row"><span>Italic translations</span><input type="checkbox" data-g="italic"${c.italic===false?"":" checked"}></label>`}
+$("#colors").addEventListener("input",e=>{const k=e.target.dataset.k;if(!k)return;(st[theme]=st[theme]||{})[k]=e.target.value;save()});
+$("#common").addEventListener("input",e=>{const k=e.target.dataset.g;if(!k)return;(st.common=st.common||{})[k]=e.target.type==="checkbox"?e.target.checked:e.target.value;save()});
+$("#seg").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;theme=b.dataset.t;
+ document.querySelectorAll("#seg button").forEach(x=>x.setAttribute("aria-pressed",x===b));colors();send({type:"theme",theme})});
+$("#r1").onclick=()=>{delete st[theme];colors();save()};
+$("#r2").onclick=()=>{st={};colors();common();save()};
+pv.onload=()=>send({type:"theme",theme});
+colors();common();
+</script></body></html>

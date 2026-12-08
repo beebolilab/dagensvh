@@ -31,6 +31,10 @@ SOURCES = [
          find=r'(?i)[^"\'\s)(<>=]*onewebmedia/(?!logo|linkedin|lunch_prv|dagens)[^"\'<>)]*?\.(?:jpe?g|png|webp)(?:\?[^"\'\s)<>]*)?',
          base="https://impro.usercontent.one/appid/oneComWsb/domain/freda49.se/media/freda49.se/",
          guess=FREDA_GUESS),
+    dict(id="smak", name="Smak", url="https://gastrogate.com/rest_lunchinfo.php?id=6005", link="https://smak.info/lunch/",
+         hint="Each day has meat, fish and vegetarian dishes: use Kött, Fisk and Vegetarisk as labels. Salad, bread and coffee are included, so mention that in note."),
+    dict(id="p2", name="P2", url="https://restaurangp2.se/",
+         hint="Under 'Vår lunchmeny' each weekday has GREEN, LOCAL and WORLD WIDE dishes: use Green, Local and World wide as labels. Price is 132 kr (11:30-13:00; 122 kr at other lunch times), so use 132 and put the 122 kr time in note. Ignore the Happy Friday text."),
     dict(id="niagara", name="Niagara", url="https://restaurangniagara.se/lunch/",
          hint="Each weekday lists four categories (Green, Local, World wide, Asia) with a price like 'Green 115:-'. Each dish has a Swedish line followed by an English line: use the English line as en. Remove allergen codes like (L), (G), (G/L) from the names. Green dishes get the veg tag. Put 'Vegan option available every day' in note. Use the category (Green, Local, World wide, Asia) as the label."),
     dict(id="nordrest", name="Taste by Nordrest", url="https://www.nordrest.se/restaurang/taste-by-nordrest-malmo/"),
@@ -38,6 +42,9 @@ SOURCES = [
          url="https://www.ica.se/butiker/maxi/malmo/maxi-ica-stormarknad-vastra-hamnen-1003569/tjanster/dagens-lunch/"),
     dict(id="gustavadolf", name="Gustav Adolf", url="https://gustavadolf.se/", hint=STANDING),
 ]
+
+ORDER = ["freda49", "miamarias", "ubatshallen", "smak", "p2"]  # shown first, the rest keep their order
+SOURCES.sort(key=lambda s: ORDER.index(s["id"]) if s["id"] in ORDER else len(ORDER))
 
 SYSTEM = """Extract lunch menus from the given restaurant page, image or PDF.
 Return ONLY JSON: {"restaurants":[{"name":str,"days":{"YYYY-MM-DD":[{"name":str,"en":str,"label":str,"tags":[str],"price":int|null}]},"note":str|null}]}
@@ -135,7 +142,7 @@ def read(s, prev, today):
     dates = sorted(k for r in rs for k, v in (r.get("days") or {}).items() if v)
     print("ok", s["id"], len(dates), "days with dishes",
           (dates[0] + " to " + dates[-1]) if dates else "| note: " + str(rs[0].get("note")), flush=True)
-    return [dict(r, src=s["id"], url=s["url"], hash=h, v=SCHEMA) for r in rs]
+    return [dict(r, src=s["id"], url=s.get("link", s["url"]), hash=h, v=SCHEMA) for r in rs]
 
 def main():
     today = dt.date.today()
@@ -155,7 +162,7 @@ def main():
         except Exception as e:
             print("FAILED", s["id"], e, flush=True)
             if not results[s["id"]]:
-                results[s["id"]] = [dict(name=s["name"], src=s["id"], url=s["url"], days={},
+                results[s["id"]] = [dict(name=s["name"], src=s["id"], url=s.get("link", s["url"]), days={},
                                          note="Couldn't read this site automatically.")]
             return False
         finally:
