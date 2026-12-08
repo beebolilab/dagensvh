@@ -121,11 +121,14 @@ function setDay(s){
   if(DATA)render(DATA);
 }
 
+const join=(a,b,re)=>!b?a:!a?b:a+(re.test(b)?" ":", ")+b;
 function row(i,inPot){
-  const d=i.d,on=!!stars[key(d)];
+  const d=i.d,on=!!stars[key(d)],ex=full&&(d.details||d.details_en);
+  const sv=ex?join(d.name,d.details,/^(med|och|&|samt|serveras)\b/i):d.name;
+  const en=ex?join(d.en,d.details_en,/^(with|and|&|served)\b/i):d.en;
   const lab=d.label?`<span class="lab ${kind(d.label)}${inPot?"":" blk"}">${esc(d.label)}</span>`:"";
   const head=inPot?`<span class="rn">${esc(i.r)}</span>${d.label?" – ":""}${lab}<br>`:lab;
-  return `<div class="dish${on&&!inPot?" on":""}"><button class="star" aria-pressed="${on}" aria-label="Star ${esc(d.name)}" data-k="${esc(key(d))}">${on?"★":"☆"}</button><p>${head}${esc(d.name)}${d.en?`<span class="en">${esc(d.en)}</span>`:""}${full&&(d.details||d.details_en)?`<span class="det">${esc(d.details||"")}</span>${d.details_en?`<span class="en">${esc(d.details_en)}</span>`:""}`:""}</p>${d.price?`<span class="pr">${d.price} kr</span>`:""}</div>`;
+  return `<div class="dish${on&&!inPot?" on":""}"><button class="star" aria-pressed="${on}" aria-label="Star ${esc(d.name)}" data-k="${esc(key(d))}">${on?"★":"☆"}</button><p>${head}${esc(sv)}${en?`<span class="en">${esc(en)}</span>`:""}</p>${d.price?`<span class="pr">${d.price} kr</span>`:""}</div>`;
 }
 function render(data){
   const pots=[];idx={};
