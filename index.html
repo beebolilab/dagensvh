@@ -112,10 +112,11 @@ mon.setDate(now.getDate()+(dow===0?1:dow===6?2:1-dow));
 const week=[0,1,2,3,4].map(i=>{const d=new Date(mon);d.setDate(mon.getDate()+i);return d});
 const todayIso=fmt(now),weekend=dow===0||dow===6;
 let sel=weekend?fmt(week[0]):todayIso;
+const wk=d=>{const t=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())),n=t.getUTCDay()||7;t.setUTCDate(t.getUTCDate()+4-n);return Math.ceil(((t-Date.UTC(t.getUTCFullYear(),0,1))/864e5+1)/7)};
 function setDay(s){
   sel=s;
   const d=week.find(x=>fmt(x)===s);
-  $("#date").textContent=d.toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long"});
+  $("#date").textContent=`v. ${wk(d)} | ${d.toLocaleDateString("en-GB",{weekday:"long"})}, ${d.toLocaleDateString("en-GB",{day:"numeric",month:"long"})}`;
   $("#when").textContent=s===todayIso?"Today's lunch":(weekend&&s===fmt(week[0])?"Next lunch day":"Lunch menu");
   $("#days").innerHTML=week.map(x=>`<button class="btn day${fmt(x)===todayIso?" today":""}" data-d="${fmt(x)}" aria-pressed="${fmt(x)===s}">${x.toLocaleDateString("en-GB",{weekday:"long"})}</button>`).join("");
   if(DATA)render(DATA);
