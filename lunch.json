@@ -1,1 +1,1942 @@
-{"updated":null,"restaurants":[]}
+{
+ "updated": "2026-12-08T08:59:54.487941+00:00",
+ "restaurants": [
+  {
+   "name": "FreDa49",
+   "days": {
+    "2026-12-07": [
+     {
+      "name": "Pannbiff med lök, lingon, skysås & mos",
+      "en": "Pan burger with onions, lingonberries, gravy & mashed potatoes",
+      "label": "Veckans",
+      "tags": [
+       "meat",
+       "beef",
+       "pork"
+      ],
+      "price": 136
+     },
+     {
+      "name": "Rostad spetskål, belugalinser, brynt smör, harissayoghurt, rostade fröer & mizunasallad med citrus",
+      "en": "Roasted pointed cabbage, beluga lentils, browned butter, harissa yoghurt, roasted seeds & mizuna salad with citrus",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg"
+      ],
+      "price": 136
+     },
+     {
+      "name": "Aloo gobi-gryta med kokosmjölk, kikärtor, blomkål, yoghurt & mangochutney",
+      "en": "Aloo gobi stew with coconut milk, chickpeas, cauliflower, yoghurt & mango chutney",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg"
+      ],
+      "price": 136
+     },
+     {
+      "name": "Varmrökt lax med quinoa, citron, tomat, gurka & romsås",
+      "en": "Warm-smoked salmon with quinoa, lemon, tomato, cucumber & roe sauce",
+      "label": "Sallad",
+      "tags": [
+       "salad",
+       "fish"
+      ],
+      "price": 136
+     },
+     {
+      "name": "Asiatisk sallad med pankofriterad kycklingfilé, picklat, quinoa, groddar, srirachamajonnäs & ingefära",
+      "en": "Asian salad with panko-fried chicken fillet, pickles, quinoa, sprouts, sriracha mayonnaise & ginger",
+      "label": "Sallad",
+      "tags": [
+       "salad",
+       "chicken"
+      ],
+      "price": 136
+     },
+     {
+      "name": "Tre sorter smörrebröd: julsill, ägg & potatis, julskinka, senap & grönkål, gravad lax & hovmästarsås",
+      "en": "Three types of smørrebrød: Christmas herring, egg & potato; Christmas ham, mustard & kale; cured salmon & mustard sauce",
+      "label": "Smörrebröd",
+      "tags": [
+       "fish",
+       "pork"
+      ],
+      "price": 136
+     }
+    ],
+    "2026-12-08": [
+     {
+      "name": "Biff Rydberg på ryggbiff, lök, potatis, senap, persilja & äggula",
+      "en": "Biff Rydberg with sirloin, onions, potatoes, mustard, parsley & egg yolk",
+      "label": "Veckans",
+      "tags": [
+       "meat",
+       "beef"
+      ],
+      "price": 136
+     },
+     {
+      "name": "Rostad spetskål, belugalinser, brynt smör, harissayoghurt, rostade fröer & mizunasallad med citrus",
+      "en": "Roasted pointed cabbage, beluga lentils, browned butter, harissa yoghurt, roasted seeds & mizuna salad with citrus",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg"
+      ],
+      "price": 136
+     },
+     {
+      "name": "Aloo gobi-gryta med kokosmjölk, kikärtor, blomkål, yoghurt & mangochutney",
+      "en": "Aloo gobi stew with coconut milk, chickpeas, cauliflower, yoghurt & mango chutney",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg"
+      ],
+      "price": 136
+     },
+     {
+      "name": "Varmrökt lax med quinoa, citron, tomat, gurka & romsås",
+      "en": "Warm-smoked salmon with quinoa, lemon, tomato, cucumber & roe sauce",
+      "label": "Sallad",
+      "tags": [
+       "salad",
+       "fish"
+      ],
+      "price": 136
+     },
+     {
+      "name": "Asiatisk sallad med pankofriterad kycklingfilé, picklat, quinoa, groddar, srirachamajonnäs & ingefära",
+      "en": "Asian salad with panko-fried chicken fillet, pickles, quinoa, sprouts, sriracha mayonnaise & ginger",
+      "label": "Sallad",
+      "tags": [
+       "salad",
+       "chicken"
+      ],
+      "price": 136
+     },
+     {
+      "name": "Tre sorter smörrebröd: julsill, ägg & potatis, julskinka, senap & grönkål, gravad lax & hovmästarsås",
+      "en": "Three types of smørrebrød: Christmas herring, egg & potato; Christmas ham, mustard & kale; cured salmon & mustard sauce",
+      "label": "Smörrebröd",
+      "tags": [
+       "fish",
+       "pork"
+      ],
+      "price": 136
+     }
+    ],
+    "2026-12-09": [
+     {
+      "name": "Piccata milanese på kyckling, tomatsås, ruccola & parmesan",
+      "en": "Chicken Piccata Milanese with tomato sauce, arugula & parmesan",
+      "label": "Veckans",
+      "tags": [
+       "meat",
+       "chicken"
+      ],
+      "price": 136
+     },
+     {
+      "name": "Rostad spetskål, belugalinser, brynt smör, harissayoghurt, rostade fröer & mizunasallad med citrus",
+      "en": "Roasted pointed cabbage, beluga lentils, browned butter, harissa yoghurt, roasted seeds & mizuna salad with citrus",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg"
+      ],
+      "price": 136
+     },
+     {
+      "name": "Aloo gobi-gryta med kokosmjölk, kikärtor, blomkål, yoghurt & mangochutney",
+      "en": "Aloo gobi stew with coconut milk, chickpeas, cauliflower, yoghurt & mango chutney",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg"
+      ],
+      "price": 136
+     },
+     {
+      "name": "Varmrökt lax med quinoa, citron, tomat, gurka & romsås",
+      "en": "Warm-smoked salmon with quinoa, lemon, tomato, cucumber & roe sauce",
+      "label": "Sallad",
+      "tags": [
+       "salad",
+       "fish"
+      ],
+      "price": 136
+     },
+     {
+      "name": "Asiatisk sallad med pankofriterad kycklingfilé, picklat, quinoa, groddar, srirachamajonnäs & ingefära",
+      "en": "Asian salad with panko-fried chicken fillet, pickles, quinoa, sprouts, sriracha mayonnaise & ginger",
+      "label": "Sallad",
+      "tags": [
+       "salad",
+       "chicken"
+      ],
+      "price": 136
+     },
+     {
+      "name": "Tre sorter smörrebröd: julsill, ägg & potatis, julskinka, senap & grönkål, gravad lax & hovmästarsås",
+      "en": "Three types of smørrebrød: Christmas herring, egg & potato; Christmas ham, mustard & kale; cured salmon & mustard sauce",
+      "label": "Smörrebröd",
+      "tags": [
+       "fish",
+       "pork"
+      ],
+      "price": 136
+     }
+    ],
+    "2026-12-10": [
+     {
+      "name": "Schnitzel, kryddsmör, skysås, ärtor & rostad potatis",
+      "en": "Schnitzel with herb butter, gravy, peas & roasted potatoes",
+      "label": "Veckans",
+      "tags": [
+       "meat",
+       "pork"
+      ],
+      "price": 136
+     },
+     {
+      "name": "Rostad spetskål, belugalinser, brynt smör, harissayoghurt, rostade fröer & mizunasallad med citrus",
+      "en": "Roasted pointed cabbage, beluga lentils, browned butter, harissa yoghurt, roasted seeds & mizuna salad with citrus",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg"
+      ],
+      "price": 136
+     },
+     {
+      "name": "Aloo gobi-gryta med kokosmjölk, kikärtor, blomkål, yoghurt & mangochutney",
+      "en": "Aloo gobi stew with coconut milk, chickpeas, cauliflower, yoghurt & mango chutney",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg"
+      ],
+      "price": 136
+     },
+     {
+      "name": "Varmrökt lax med quinoa, citron, tomat, gurka & romsås",
+      "en": "Warm-smoked salmon with quinoa, lemon, tomato, cucumber & roe sauce",
+      "label": "Sallad",
+      "tags": [
+       "salad",
+       "fish"
+      ],
+      "price": 136
+     },
+     {
+      "name": "Asiatisk sallad med pankofriterad kycklingfilé, picklat, quinoa, groddar, srirachamajonnäs & ingefära",
+      "en": "Asian salad with panko-fried chicken fillet, pickles, quinoa, sprouts, sriracha mayonnaise & ginger",
+      "label": "Sallad",
+      "tags": [
+       "salad",
+       "chicken"
+      ],
+      "price": 136
+     },
+     {
+      "name": "Tre sorter smörrebröd: julsill, ägg & potatis, julskinka, senap & grönkål, gravad lax & hovmästarsås",
+      "en": "Three types of smørrebrød: Christmas herring, egg & potato; Christmas ham, mustard & kale; cured salmon & mustard sauce",
+      "label": "Smörrebröd",
+      "tags": [
+       "fish",
+       "pork"
+      ],
+      "price": 136
+     }
+    ],
+    "2026-12-11": [
+     {
+      "name": "Wallenbergare på kalv, lingon, skirat smör, ärtor & mos",
+      "en": "Veal Wallenbergare with lingonberries, clarified butter, peas & mashed potatoes",
+      "label": "Veckans",
+      "tags": [
+       "meat",
+       "beef"
+      ],
+      "price": 136
+     },
+     {
+      "name": "Rostad spetskål, belugalinser, brynt smör, harissayoghurt, rostade fröer & mizunasallad med citrus",
+      "en": "Roasted pointed cabbage, beluga lentils, browned butter, harissa yoghurt, roasted seeds & mizuna salad with citrus",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg"
+      ],
+      "price": 136
+     },
+     {
+      "name": "Aloo gobi-gryta med kokosmjölk, kikärtor, blomkål, yoghurt & mangochutney",
+      "en": "Aloo gobi stew with coconut milk, chickpeas, cauliflower, yoghurt & mango chutney",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg"
+      ],
+      "price": 136
+     },
+     {
+      "name": "Varmrökt lax med quinoa, citron, tomat, gurka & romsås",
+      "en": "Warm-smoked salmon with quinoa, lemon, tomato, cucumber & roe sauce",
+      "label": "Sallad",
+      "tags": [
+       "salad",
+       "fish"
+      ],
+      "price": 136
+     },
+     {
+      "name": "Asiatisk sallad med pankofriterad kycklingfilé, picklat, quinoa, groddar, srirachamajonnäs & ingefära",
+      "en": "Asian salad with panko-fried chicken fillet, pickles, quinoa, sprouts, sriracha mayonnaise & ginger",
+      "label": "Sallad",
+      "tags": [
+       "salad",
+       "chicken"
+      ],
+      "price": 136
+     },
+     {
+      "name": "Tre sorter smörrebröd: julsill, ägg & potatis, julskinka, senap & grönkål, gravad lax & hovmästarsås",
+      "en": "Three types of smørrebrød: Christmas herring, egg & potato; Christmas ham, mustard & kale; cured salmon & mustard sauce",
+      "label": "Smörrebröd",
+      "tags": [
+       "fish",
+       "pork"
+      ],
+      "price": 136
+     }
+    ]
+   },
+   "note": null,
+   "src": "freda49",
+   "url": "https://freda49.se/lunch-malmo",
+   "hash": "388d0020ca615cbd9c5e70550d9884ab",
+   "v": 3
+  },
+  {
+   "name": "MiaMarias",
+   "days": {
+    "2026-12-07": [
+     {
+      "name": "Ugnsbakad torsk med krämig purjolöks- och senapssås, kokt potatis och rostade morötter",
+      "en": "Baked cod with creamy leek and mustard sauce, boiled potatoes, and roasted carrots",
+      "label": "Fisk",
+      "tags": [
+       "fish"
+      ],
+      "price": 130
+     },
+     {
+      "name": "Krämig kycklinggryta med soltorkade tomater, bacon, spenat och vitlök. Serveras med pasta och Grana",
+      "en": "Creamy chicken stew with sun-dried tomatoes, bacon, spinach, and garlic, served with pasta and Grana cheese",
+      "label": "Kött",
+      "tags": [
+       "chicken",
+       "pork",
+       "meat",
+       "pasta"
+      ],
+      "price": 130
+     },
+     {
+      "name": "Marockansk gryta med sötpotatis, kikärtor, tomat, aprikos och harissa, serverad med ris, citronyoghurt och persilja",
+      "en": "Moroccan stew with sweet potato, chickpeas, tomato, apricot, and harissa, served with rice, lemon yogurt, and parsley",
+      "label": "Vegetariskt",
+      "tags": [
+       "veg"
+      ],
+      "price": 130
+     }
+    ],
+    "2026-12-08": [
+     {
+      "name": "Teriyakibakad lax med sesamrostad broccoli, picklad gurka, salladslök, ris och chilimajonnäs",
+      "en": "Teriyaki-baked salmon with sesame-roasted broccoli, pickled cucumber, scallions, rice, and chili mayonnaise",
+      "label": "Fisk",
+      "tags": [
+       "fish"
+      ],
+      "price": 130
+     },
+     {
+      "name": "Ört- och vitlöksmarinerad fläskkarré med potatisgratäng, timjansky och sallad på grönkål, päron och rostade solrosfrön",
+      "en": "Herb- and garlic-marinated pork collar with potato gratin, thyme jus, and kale, pear, and roasted sunflower seed salad",
+      "label": "Kött",
+      "tags": [
+       "pork",
+       "meat",
+       "salad"
+      ],
+      "price": 130
+     },
+     {
+      "name": "Spansk tortilla med potatis, spenat och lagrad ost, serverad med rostad paprika- och tomatsallad samt aioli",
+      "en": "Spanish tortilla with potatoes, spinach, and aged cheese, served with roasted pepper and tomato salad and aioli",
+      "label": "Vegetariskt",
+      "tags": [
+       "veg",
+       "salad"
+      ],
+      "price": 130
+     }
+    ],
+    "2026-12-09": [
+     {
+      "name": "Ugnsbakad kummel med rödbetor, kapris, riven pepparrot, brynt smör och kokt potatis",
+      "en": "Baked hake with beets, capers, grated horseradish, browned butter, and boiled potatoes",
+      "label": "Fisk",
+      "tags": [
+       "fish"
+      ],
+      "price": 130
+     },
+     {
+      "name": "Portugisisk högrevsgryta med rökt paprika, vitlök, tomat, röd paprika och vita bönor. Serveras med ris och färsk persilja",
+      "en": "Portuguese chuck beef stew with smoked paprika, garlic, tomato, red pepper, and white beans, served with rice and fresh parsley",
+      "label": "Kött",
+      "tags": [
+       "beef",
+       "meat"
+      ],
+      "price": 130
+     },
+     {
+      "name": "Broccoli- och cheddarostbiffar med rostad potatis, örtcrème och sallad på äpple och spetskål",
+      "en": "Broccoli and cheddar patties with roasted potatoes, herb cream, and apple and pointed cabbage salad",
+      "label": "Vegetariskt",
+      "tags": [
+       "veg",
+       "salad"
+      ],
+      "price": 130
+     }
+    ],
+    "2026-12-10": [
+     {
+      "name": "Ugnsbakad fisk med paprikasås, fänkål, purjolök och kokt potatis",
+      "en": "Baked fish with bell pepper sauce, fennel, leek, and boiled potatoes",
+      "label": "Fisk",
+      "tags": [
+       "fish"
+      ],
+      "price": 130
+     },
+     {
+      "name": "Pannbiff med stekt lök, gräddsås, kokt potatis, pressgurka och rårörda lingon",
+      "en": "Swedish beef patty with fried onions, cream sauce, boiled potatoes, pickled cucumber, and lingonberries",
+      "label": "Kött",
+      "tags": [
+       "beef",
+       "meat"
+      ],
+      "price": 130
+     },
+     {
+      "name": "Indisk halloumigryta med tomat, kokosmjölk, gröna bönor och garam masala. Serveras med ris, yoghurt och koriander",
+      "en": "Indian halloumi curry with tomato, coconut milk, green beans, and garam masala, served with rice, yogurt, and cilantro",
+      "label": "Vegetariskt",
+      "tags": [
+       "veg"
+      ],
+      "price": 130
+     },
+     {
+      "name": "Ärtsoppa med eller utan fläsk samt pannkaksbuffé",
+      "en": "Pea soup with or without pork, plus pancake buffet",
+      "label": "Torsdagens soppa",
+      "tags": [
+       "soup",
+       "pork"
+      ],
+      "price": 110
+     }
+    ],
+    "2026-12-11": [
+     {
+      "name": "Kallrökt lax med krämig gnocchigratäng smaksatt med dill, citron och purjolök. Serveras med ruccola- och tomatsallad",
+      "en": "Cold-smoked salmon with creamy gnocchi gratin flavored with dill, lemon, and leek, served with arugula and tomato salad",
+      "label": "Fisk",
+      "tags": [
+       "fish",
+       "pasta",
+       "salad"
+      ],
+      "price": 130
+     },
+     {
+      "name": "Schnitzelfredag! Pankopanerad fläskschnitzel med hasselbackspotatis, rödvinssås och honungsrostade morötter med timjan",
+      "en": "Schnitzel Friday! Panko-breaded pork schnitzel with Hasselback potatoes, red wine sauce, and honey-roasted carrots with thyme",
+      "label": "Kött",
+      "tags": [
+       "pork",
+       "meat"
+      ],
+      "price": 130
+     },
+     {
+      "name": "Färsk pasta fylld med spenat och ricotta, serverad i en krämig sås med rostad butternutpumpa, brynt salviasmör, Grana Padano och rostade hasselnötter",
+      "en": "Fresh pasta filled with spinach and ricotta, served in a creamy sauce with roasted butternut squash, browned sage butter, Grana Padano, and toasted hazelnuts",
+      "label": "Vegetariskt",
+      "tags": [
+       "veg",
+       "pasta"
+      ],
+      "price": 130
+     }
+    ]
+   },
+   "note": null,
+   "src": "miamarias",
+   "url": "https://miamarias.nu/lunch",
+   "hash": "6b769f208de317d8c1c6f6c2f524c183",
+   "v": 3
+  },
+  {
+   "name": "Ubåtshallen",
+   "days": {
+    "2026-12-07": [
+     {
+      "name": "Pestostekt portatbello med linser i rödvinssås och varma grönsaker",
+      "en": "Pesto-roasted portobello with lentils in red wine sauce and warm vegetables",
+      "label": "Det gröna",
+      "tags": [
+       "veg"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Köttbullar av oxfärs på Ubåtshallens vis med potatismos, gräddsås, pressgurka och rårörda lingon",
+      "en": "Beef meatballs Ubåtshallen style with mashed potatoes, cream sauce, pickled cucumber, and lingonberries",
+      "label": "Husman",
+      "tags": [
+       "meat",
+       "beef"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Spaghetti med rökt fläsk i gräddig sås med äggcréme, Grana padano och svartpeppar",
+      "en": "Spaghetti with smoked pork in creamy sauce with egg cream, Grana Padano, and black pepper",
+      "label": "Internationell",
+      "tags": [
+       "pasta",
+       "pork"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Caesarsallad med kyckling, romansallad, baconcrisp, grana padano och krutonger",
+      "en": "Caesar salad with chicken, romaine lettuce, bacon crisp, Grana Padano, and croutons",
+      "label": "Sallad",
+      "tags": [
+       "salad",
+       "chicken",
+       "pork"
+      ],
+      "price": 135
+     }
+    ],
+    "2026-12-08": [
+     {
+      "name": "Morots- och linsbiffar med rostade rotfrukter, örtkräm och krispig grönkål",
+      "en": "Carrot and lentil patties with roasted root vegetables, herb cream, and crispy kale",
+      "label": "Det gröna",
+      "tags": [
+       "veg"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Panerad spätta med kokt potatis, remoulade, ärtor, citron och broccoli",
+      "en": "Breaded plaice with boiled potatoes, remoulade, peas, lemon, and broccoli",
+      "label": "Husman",
+      "tags": [
+       "fish"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Butter masala chicken med basmatiris, lime- och myntayoghurt och papadums",
+      "en": "Butter masala chicken with basmati rice, lime-mint yogurt, and papadums",
+      "label": "Internationell",
+      "tags": [
+       "chicken"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Caesarsallad med kyckling, romansallad, baconcrisp, grana padano och krutonger",
+      "en": "Caesar salad with chicken, romaine lettuce, bacon crisp, Grana Padano, and croutons",
+      "label": "Sallad",
+      "tags": [
+       "salad",
+       "chicken",
+       "pork"
+      ],
+      "price": 135
+     }
+    ],
+    "2026-12-09": [
+     {
+      "name": "Vitlöksrostad butternutpumpa med grönsakscouscous, tomatsalsa och rostade frön",
+      "en": "Garlic-roasted butternut squash with vegetable couscous, tomato salsa, and roasted seeds",
+      "label": "Det gröna",
+      "tags": [
+       "veg"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Gräddstuvad pytt i panna med rödbetor och stekt ägg",
+      "en": "Creamed pyttipanna with pickled beets and fried egg",
+      "label": "Husman",
+      "tags": [
+       "meat",
+       "pork",
+       "beef"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Panerad schnitzel med rostade rotfrukter, kapris, kryddsmör och rödvinssås",
+      "en": "Breaded schnitzel with roasted root vegetables, capers, spiced butter, and red wine sauce",
+      "label": "Internationell",
+      "tags": [
+       "meat",
+       "pork"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Caesarsallad med kyckling, romansallad, baconcrisp, grana padano och krutonger",
+      "en": "Caesar salad with chicken, romaine lettuce, bacon crisp, Grana Padano, and croutons",
+      "label": "Sallad",
+      "tags": [
+       "salad",
+       "chicken",
+       "pork"
+      ],
+      "price": 135
+     }
+    ],
+    "2026-12-10": [
+     {
+      "name": "Hummusbowl med fetaost, bakade körsbärstomater, soltorkad tomat, broccoli, gröna blad och kikärtscrunch",
+      "en": "Hummus bowl with feta cheese, baked cherry tomatoes, sun-dried tomato, broccoli, leafy greens, and chickpea crunch",
+      "label": "Det gröna",
+      "tags": [
+       "veg",
+       "salad"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Boeuf bourguignon med potatispuré, champinjoner, bacon och syrlig lök",
+      "en": "Boeuf Bourguignon with potato purée, mushrooms, bacon, and pickled onion",
+      "label": "Husman",
+      "tags": [
+       "meat",
+       "beef",
+       "pork"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Pulled pork med guacamole, rostad potatis, picklad rödlök och bbqsås",
+      "en": "Pulled pork with guacamole, roasted potatoes, pickled red onion, and BBQ sauce",
+      "label": "Internationell",
+      "tags": [
+       "meat",
+       "pork"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Caesarsallad med kyckling, romansallad, baconcrisp, grana padano och krutonger",
+      "en": "Caesar salad with chicken, romaine lettuce, bacon crisp, Grana Padano, and croutons",
+      "label": "Sallad",
+      "tags": [
+       "salad",
+       "chicken",
+       "pork"
+      ],
+      "price": 135
+     }
+    ],
+    "2026-12-11": [
+     {
+      "name": "Saltbakad rotselleri med potatisstomp, svampsås och rostade frön",
+      "en": "Salt-baked celeriac with crushed potatoes, mushroom sauce, and roasted seeds",
+      "label": "Det gröna",
+      "tags": [
+       "veg"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Örtbakad kotlett med potatisgratäng, morot, grönkål och örtsky",
+      "en": "Herb-baked pork chop with potato gratin, carrot, kale, and herb gravy",
+      "label": "Husman",
+      "tags": [
+       "meat",
+       "pork"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Tonkatsu chicken - pankopanerad kycklingfilé med jasminris, smashad gurksallad, vårlök, krämig kålsallad och tonkatsusås",
+      "en": "Tonkatsu chicken – panko-breaded chicken fillet with jasmine rice, smashed cucumber salad, spring onion, creamy coleslaw, and tonkatsu sauce",
+      "label": "Internationell",
+      "tags": [
+       "chicken"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Caesarsallad med kyckling, romansallad, baconcrisp, grana padano och krutonger",
+      "en": "Caesar salad with chicken, romaine lettuce, bacon crisp, Grana Padano, and croutons",
+      "label": "Sallad",
+      "tags": [
+       "salad",
+       "chicken",
+       "pork"
+      ],
+      "price": 135
+     }
+    ]
+   },
+   "note": null,
+   "src": "ubatshallen",
+   "url": "https://www.ubatshallen.se/",
+   "hash": "26968e72f0ea209589211b4b99eabef9",
+   "v": 3
+  },
+  {
+   "name": "Smak",
+   "days": {
+    "2026-12-07": [
+     {
+      "name": "Bakad sej med rödcurry, gurka, salladslök, böngroddar, thaibasilika, jordnötter och lime",
+      "en": "Baked saithe with red curry, cucumber, spring onion, bean sprouts, Thai basil, peanuts and lime",
+      "label": "Fisk",
+      "tags": [
+       "fish"
+      ],
+      "price": 169
+     },
+     {
+      "name": "Ankbröst med rotselleripure, sherryvinägersky, grönkål, svamp och mandel",
+      "en": "Duck breast with celeriac puree, sherry vinegar jus, kale, mushrooms and almonds",
+      "label": "Kött",
+      "tags": [
+       "meat"
+      ],
+      "price": 159
+     },
+     {
+      "name": "Vegetarisk chili sin carne med rökt cheddarost, picklad jalapeno, friterad tortillabröd, gräddfil, koriander och avocado",
+      "en": "Vegetarian chili sin carne with smoked cheddar, pickled jalapeño, fried tortilla, sour cream, cilantro and avocado",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg"
+      ],
+      "price": 149
+     }
+    ],
+    "2026-12-08": [
+     {
+      "name": "Regnbågsfile med saffranssås, bakade betor, sallad på savojkål och apelsin samt dill",
+      "en": "Rainbow trout fillet with saffron sauce, baked beets, savoy cabbage and orange salad, and dill",
+      "label": "Fisk",
+      "tags": [
+       "fish"
+      ],
+      "price": 169
+     },
+     {
+      "name": "Ribbenstek med surkål, brysselkålssallad med picklade senapsfrön, äpple och mustig sky",
+      "en": "Pork rib roast with sauerkraut, brussels sprouts salad with pickled mustard seeds, apple and rich gravy",
+      "label": "Kött",
+      "tags": [
+       "meat",
+       "pork"
+      ],
+      "price": 159
+     },
+     {
+      "name": "Helbakad blomkål med quinoa, chilirostad morot, 65 gradigt ägg, chimichurri, frissesallad och solrosfrön",
+      "en": "Whole baked cauliflower with quinoa, chili roasted carrot, 65-degree egg, chimichurri, frisée salad and sunflower seeds",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg"
+      ],
+      "price": 149
+     }
+    ],
+    "2026-12-09": [
+     {
+      "name": "Regnbågsfile med saffranssås, bakade betor, sallad på savojkål och apelsin samt dill",
+      "en": "Rainbow trout fillet with saffron sauce, baked beets, savoy cabbage and orange salad, and dill",
+      "label": "Fisk",
+      "tags": [
+       "fish"
+      ],
+      "price": 169
+     },
+     {
+      "name": "Ribbenstek med surkål, brysselkålssallad med picklade senapsfrön, äpple och mustig sky",
+      "en": "Pork rib roast with sauerkraut, brussels sprouts salad with pickled mustard seeds, apple and rich gravy",
+      "label": "Kött",
+      "tags": [
+       "meat",
+       "pork"
+      ],
+      "price": 159
+     },
+     {
+      "name": "Helbakad blomkål med quinoa, chilirostad morot, 65 gradigt ägg, chimichurri, frissesallad och solrosfrön",
+      "en": "Whole baked cauliflower with quinoa, chili roasted carrot, 65-degree egg, chimichurri, frisée salad and sunflower seeds",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg"
+      ],
+      "price": 149
+     }
+    ],
+    "2026-12-10": [
+     {
+      "name": "Kolja med gurka, räkor och pepparrot, vitvinssås, gräslök och dill",
+      "en": "Haddock with cucumber, prawns, horseradish, white wine sauce, chives and dill",
+      "label": "Fisk",
+      "tags": [
+       "fish"
+      ],
+      "price": 169
+     },
+     {
+      "name": "Kokt kalv i syrlig dillsås med morot och lök, dill och silverlökssallad",
+      "en": "Boiled veal in tangy dill sauce with carrot, onion, dill and silver onion salad",
+      "label": "Kött",
+      "tags": [
+       "meat",
+       "beef"
+      ],
+      "price": 159
+     },
+     {
+      "name": "Canneloni fyllda med ricotta, spenat & citron med tomat och mozzarellasallad",
+      "en": "Cannelloni stuffed with ricotta, spinach & lemon with tomato and mozzarella salad",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg",
+       "pasta"
+      ],
+      "price": 149
+     }
+    ],
+    "2026-12-11": [
+     {
+      "name": "Kolja med gurka, räkor och pepparrot, vitvinssås, gräslök och dill",
+      "en": "Haddock with cucumber, prawns, horseradish, white wine sauce, chives and dill",
+      "label": "Fisk",
+      "tags": [
+       "fish"
+      ],
+      "price": 169
+     },
+     {
+      "name": "Kokt kalv i syrlig dillsås med morot och lök, dill och silverlökssallad",
+      "en": "Boiled veal in tangy dill sauce with carrot, onion, dill and silver onion salad",
+      "label": "Kött",
+      "tags": [
+       "meat",
+       "beef"
+      ],
+      "price": 159
+     },
+     {
+      "name": "Canneloni fyllda med ricotta, spenat & citron med tomat och mozzarellasallad",
+      "en": "Cannelloni stuffed with ricotta, spinach & lemon with tomato and mozzarella salad",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg",
+       "pasta"
+      ],
+      "price": 149
+     }
+    ]
+   },
+   "note": "Sallad, vatten, kaffe och eget surdegsbröd ingår varje dag.",
+   "src": "smak",
+   "url": "https://smak.info/lunch/",
+   "hash": "4482ab836b97c24ae4846c44c82f7329",
+   "v": 3
+  },
+  {
+   "name": "P2",
+   "days": {
+    "2026-12-07": [
+     {
+      "name": "Vegetarisk moussaka på sojafärs med ostsås, aubergine & kardemummayoghurt",
+      "en": "Vegetarian moussaka with soy mince, cheese sauce, eggplant & cardamom yogurt",
+      "label": "Green",
+      "tags": [
+       "veg"
+      ],
+      "price": 132
+     },
+     {
+      "name": "Wallenbergare med gröna ärtor, rårörda lingon, skirat smör & potatismos",
+      "en": "Wallenbergare veal patties with green peas, raw lingonberries, melted butter & mashed potatoes",
+      "label": "Local",
+      "tags": [
+       "meat",
+       "beef"
+      ],
+      "price": 132
+     },
+     {
+      "name": "Vindaloo på skånskt fläsk med linser, spenat, chili, ananaschutney & naan",
+      "en": "Skåne pork vindaloo with lentils, spinach, chili, pineapple chutney & naan",
+      "label": "World wide",
+      "tags": [
+       "meat",
+       "pork"
+      ],
+      "price": 132
+     }
+    ],
+    "2026-12-08": [
+     {
+      "name": "Spenat- & halloumigryta med ingefära, tomat, kokosmjölk, ananaschutney & naan",
+      "en": "Spinach & halloumi stew with ginger, tomato, coconut milk, pineapple chutney & naan",
+      "label": "Green",
+      "tags": [
+       "veg"
+      ],
+      "price": 132
+     },
+     {
+      "name": "P2’s fisksoppa med apelsin, tomat, hummerfond, sej, räkor, surdegskrutonger & saffransaioli",
+      "en": "P2's fish soup with orange, tomato, lobster stock, saithe, shrimp, sourdough croutons & saffron aioli",
+      "label": "Local",
+      "tags": [
+       "fish",
+       "soup"
+      ],
+      "price": 132
+     },
+     {
+      "name": "Hoisinmarinerad fläsksida med ponzumajjo, vårlök, picklad gurka & äggstekt ris",
+      "en": "Hoisin-marinated pork belly with ponzu mayo, spring onion, pickled cucumber & egg-fried rice",
+      "label": "World wide",
+      "tags": [
+       "meat",
+       "pork"
+      ],
+      "price": 132
+     }
+    ],
+    "2026-12-09": [
+     {
+      "name": "Indiska blomkålfritters med pickled mango mayo, chutney & koriander",
+      "en": "Indian cauliflower fritters with pickled mango mayo, chutney & coriander",
+      "label": "Green",
+      "tags": [
+       "veg"
+      ],
+      "price": 132
+     },
+     {
+      "name": "Skånsk äggakaka med rimmat stekt fläsk & sockrade lingon",
+      "en": "Skåne egg cake with cured fried pork & sugared lingonberries",
+      "label": "Local",
+      "tags": [
+       "meat",
+       "pork"
+      ],
+      "price": 132
+     },
+     {
+      "name": "Friterad kyckling med chilipickles, rökig lönnsirapmajo & klyftpotatis",
+      "en": "Fried chicken with chili pickles, smoky maple syrup mayo & potato wedges",
+      "label": "World wide",
+      "tags": [
+       "chicken",
+       "meat"
+      ],
+      "price": 132
+     }
+    ],
+    "2026-12-10": [
+     {
+      "name": "Friterade vårrullar med glasnudlar, böngroddar, kål & P2’s sweet chilisås",
+      "en": "Fried spring rolls with glass noodles, bean sprouts, cabbage & P2's sweet chili sauce",
+      "label": "Green",
+      "tags": [
+       "veg"
+      ],
+      "price": 132
+     },
+     {
+      "name": "Tuppfärslimpa (Tockafarmen) med citrongräddsås, spetskål, purjolök & gelé",
+      "en": "Rooster mince loaf with lemon cream sauce, pointed cabbage, leek & jelly",
+      "label": "Local",
+      "tags": [
+       "meat",
+       "chicken"
+      ],
+      "price": 132
+     },
+     {
+      "name": "Pankopanerad schnitzel med röd draksås, krämig kål- & jordnötssallad",
+      "en": "Panko-breaded schnitzel with red dragon sauce, creamy cabbage & peanut salad",
+      "label": "World wide",
+      "tags": [
+       "meat",
+       "pork"
+      ],
+      "price": 132
+     }
+    ],
+    "2026-12-11": [
+     {
+      "name": "Sötpotatis- & bönchili med limeblad, majschips, gräddfil, vårlök & koriander",
+      "en": "Sweet potato & bean chili with lime leaves, corn chips, sour cream, spring onion & coriander",
+      "label": "Green",
+      "tags": [
+       "veg"
+      ],
+      "price": 132
+     },
+     {
+      "name": "Friterad kotlett med 3-peppar bearnaise, purjolök & stekt potatis",
+      "en": "Fried pork chop with 3-pepper béarnaise, leek & fried potatoes",
+      "label": "Local",
+      "tags": [
+       "meat",
+       "pork"
+      ],
+      "price": 132
+     },
+     {
+      "name": "Polpetta al sugo- kalvköttbullar i kryddig tomatsås med basilika, citron, rostad vitlök & stekt potatis",
+      "en": "Polpetta al sugo - veal meatballs in spicy tomato sauce with basil, lemon, roasted garlic & fried potatoes",
+      "label": "World wide",
+      "tags": [
+       "meat",
+       "beef"
+      ],
+      "price": 132
+     }
+    ]
+   },
+   "note": "Price is 132 kr between 11:30-13:00; 122 kr at other lunch times (11:00-11:20 and 13:00-14:00).",
+   "src": "p2",
+   "url": "https://restaurangp2.se/",
+   "hash": "da967c6ceb24b3216564ffcc3b9ac16e",
+   "v": 3
+  },
+  {
+   "name": "Spill Dockan",
+   "days": {
+    "2026-12-08": [
+     {
+      "name": "Gryta med inspiration av gulasch: högrev & karré med paprika, tomat, lök, crème fraîche och potatismos",
+      "en": "Goulash-inspired stew with beef chuck and pork collar, served with bell pepper, tomato, onion, crème fraîche, and mashed potatoes",
+      "label": "Veckans",
+      "tags": [
+       "meat",
+       "beef",
+       "pork"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Gryta på morot, sötpotatis och linser med paprika, tomat, lök, crème fraîche och potatismos",
+      "en": "Carrot, sweet potato, and lentil stew with bell pepper, tomato, onion, crème fraîche, and mashed potatoes",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg"
+      ],
+      "price": 135
+     }
+    ]
+   },
+   "note": null,
+   "src": "spill",
+   "url": "https://www.restaurangspill.se/",
+   "hash": "b7921f54f326ab886fcd73b82f5b85b8",
+   "v": 3
+  },
+  {
+   "name": "Lokal 12",
+   "days": {
+    "2026-12-07": [
+     {
+      "name": "Köttbullar, potatismos, lingon, gurka och gräddsås",
+      "en": "Meatballs with mashed potatoes, lingonberries, cucumber and cream gravy",
+      "label": "KÖTTBULLERIA",
+      "tags": [
+       "meat"
+      ],
+      "price": 145
+     },
+     {
+      "name": "Kikärts bourgogne med kokt potatis",
+      "en": "Chickpea bourguignon with boiled potato",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg",
+       "vegan"
+      ],
+      "price": 145
+     }
+    ],
+    "2026-12-08": [
+     {
+      "name": "Kalkon, rödkål, sockerstekt potatis, brysselkål och gräddsås",
+      "en": "Turkey with red cabbage, sugar-roasted potatoes, Brussels sprouts and cream sauce",
+      "label": "VÄRLDENS MAT",
+      "tags": [
+       "meat"
+      ],
+      "price": 145
+     },
+     {
+      "name": "Kikärts bourgogne med kokt potatis",
+      "en": "Chickpea bourguignon with boiled potato",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg",
+       "vegan"
+      ],
+      "price": 145
+     }
+    ],
+    "2026-12-09": [
+     {
+      "name": "Pannbiff med confiterad lök, kokt potatis och skysås",
+      "en": "Pan beef patty with confit onion, boiled potato and gravy",
+      "label": "HUSMANSKOST",
+      "tags": [
+       "meat"
+      ],
+      "price": 145
+     },
+     {
+      "name": "Kikärts bourgogne med kokt potatis",
+      "en": "Chickpea bourguignon with boiled potato",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg",
+       "vegan"
+      ],
+      "price": 145
+     }
+    ],
+    "2026-12-10": [
+     {
+      "name": "Schnitzel med senapspotatis, bönor, kaprissmör och grillad citron",
+      "en": "Schnitzel with mustard potatoes, beans, caper butter and grilled lemon",
+      "label": "SCHNITZEL",
+      "tags": [
+       "meat"
+      ],
+      "price": 145
+     },
+     {
+      "name": "Kikärts bourgogne med kokt potatis",
+      "en": "Chickpea bourguignon with boiled potato",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg",
+       "vegan"
+      ],
+      "price": 145
+     }
+    ],
+    "2026-12-11": []
+   },
+   "note": "Fredagen är abonnerad för dagen (booked for the day).",
+   "src": "lokal12",
+   "url": "https://lokal12.se/",
+   "hash": "3faf6ce5e6e10e56020ca6e9abba104e",
+   "v": 3
+  },
+  {
+   "name": "Niagara",
+   "days": {
+    "2026-12-07": [
+     {
+      "name": "Saffransrisotto med gröna ärtor, rostad mandel ruccola och grana padano",
+      "en": "Saffron risotto with green peas, roasted almond, arugula and grana padano",
+      "label": "Green",
+      "tags": [
+       "veg"
+      ],
+      "price": 115
+     },
+     {
+      "name": "Kotlett med svampsås, haricots vert, gelé, rostad potatis och persilja",
+      "en": "Pork chop with mushroom sauce, haricots verts, gelé, roasted potato and parsley",
+      "label": "Local",
+      "tags": [
+       "pork",
+       "meat"
+      ],
+      "price": 115
+     },
+     {
+      "name": "Fish taco med mango- & tomatsalsa, ris, tortilla och chilimajo",
+      "en": "Fish taco with mango and tomato salsa, rice, tortilla and chili mayo",
+      "label": "World wide",
+      "tags": [
+       "fish"
+      ],
+      "price": 115
+     },
+     {
+      "name": "Larb gai på kalkonfärs med morot, lime, ris och koriandersallad",
+      "en": "Larb gai on minced turkey with crisp salad, carrot, lime, rice and coriander salad",
+      "label": "Asia",
+      "tags": [
+       "chicken"
+      ],
+      "price": 115
+     }
+    ],
+    "2026-12-08": [
+     {
+      "name": "Grönkålspaj med senapskräm och matvetesallad",
+      "en": "Green kale pie with mustard cream and whole wheat salad",
+      "label": "Green",
+      "tags": [
+       "veg"
+      ],
+      "price": 115
+     },
+     {
+      "name": "Rimmad kummel med dillslungad potatis, vitvinssås, rostad broccoli, hasselnötter och dill",
+      "en": "Salted hake with dill potato, white wine sauce, roasted broccoli, hazelnuts and dill",
+      "label": "Local",
+      "tags": [
+       "fish"
+      ],
+      "price": 115
+     },
+     {
+      "name": "Fish taco med mango- & tomatsalsa, ris, tortilla och chilimajo",
+      "en": "Fish taco with mango and tomato salsa, rice, tortilla and chili mayo",
+      "label": "World wide",
+      "tags": [
+       "fish"
+      ],
+      "price": 115
+     },
+     {
+      "name": "Kycklingcurrygryta med paprika, broccoli, koriandersallad, ris och jordnötter",
+      "en": "Chicken curry stew with pepper, broccoli, coriander salad, rice and peanuts",
+      "label": "Asia",
+      "tags": [
+       "chicken"
+      ],
+      "price": 115
+     }
+    ],
+    "2026-12-09": [
+     {
+      "name": "Koriansk zucchini pannkaka med sesam rostad broccoli, koriandersallad och ssamjangsås",
+      "en": "Korean zucchini pancake with sesame roasted broccoli, coriander salad and ssamjangsås",
+      "label": "Green",
+      "tags": [
+       "veg"
+      ],
+      "price": 115
+     },
+     {
+      "name": "Biff Stroganoff med champinjoner, dijonsenap, persilja och ris",
+      "en": "Beef stew with mushrooms, dijon mustard, parsley and rice",
+      "label": "Local",
+      "tags": [
+       "beef",
+       "meat"
+      ],
+      "price": 115
+     },
+     {
+      "name": "Nöt- & lammfärsbiffar med ris, koriandersallad och sweet chili majo",
+      "en": "Beef and lamb patties with rice, coriander salad and sweet chili mayo",
+      "label": "World Wide",
+      "tags": [
+       "beef",
+       "meat"
+      ],
+      "price": 115
+     },
+     {
+      "name": "Kyckling curry gryta med paprika, broccoli, bambu, koriandersallad, ris och jordnötter",
+      "en": "Chicken curry stew with pepper, broccoli, bambu, coriander salad, rice and peanuts",
+      "label": "Asia",
+      "tags": [
+       "chicken"
+      ],
+      "price": 115
+     }
+    ],
+    "2026-12-10": [
+     {
+      "name": "Falafel med gurka, tomat, isbergssallad, picklad lök, vitlökssås, pitabröd och ris",
+      "en": "Falafel with cucumber, tomato, salad, pickled onion, garlic sauce, pita bread and rice",
+      "label": "Green",
+      "tags": [
+       "veg"
+      ],
+      "price": 115
+     },
+     {
+      "name": "Brynt kyckling klubbfilé med rostad potatis, chilimajo, saute på paprika, lök och spenat",
+      "en": "Fried chicken with roasted potato, chili mayo, saute on pepper, onion and spinach",
+      "label": "Local",
+      "tags": [
+       "chicken"
+      ],
+      "price": 115
+     },
+     {
+      "name": "Nöt- & lammfärsbiffar med ris, koriandersallad och sweet chili majo",
+      "en": "Beef and lamb patties with rice, coriander salad and sweet chili mayo",
+      "label": "World Wide",
+      "tags": [
+       "beef",
+       "meat"
+      ],
+      "price": 115
+     },
+     {
+      "name": "Gochujang bakad fläsksida med ris, limemajo, sesamrostade morötter och broccoli",
+      "en": "Gochujang baked pork loin with rice, lime mayo, sesame roasted carrots and broccoli",
+      "label": "Asia",
+      "tags": [
+       "pork",
+       "meat"
+      ],
+      "price": 115
+     }
+    ],
+    "2026-12-11": [
+     {
+      "name": "Ärt och svamp wallenbergare med potatisstomp, brynt smör, lingon och gröna ärtor",
+      "en": "Peas and mushrooms patties with mashed potato, brown butter, lingonberries and green peas",
+      "label": "Green",
+      "tags": [
+       "veg"
+      ],
+      "price": 115
+     },
+     {
+      "name": "Krispig kycklingburgare med tryffelmajo, krispsallad, tomat, picklad lök och pommes",
+      "en": "Crispy chicken burger with truffle mayo, crisp salad, tomato, pickled onion and fries",
+      "label": "Local",
+      "tags": [
+       "chicken"
+      ],
+      "price": 115
+     },
+     {
+      "name": "Gochujang bakad fläsksida med ris, limemajo, sesamrostade morötter och broccoli",
+      "en": "Gochujang baked pork loin with rice, lime mayo, sesame roasted carrots and broccoli",
+      "label": "Asia",
+      "tags": [
+       "pork",
+       "meat"
+      ],
+      "price": 115
+     }
+    ]
+   },
+   "note": "Vegan option available every day",
+   "src": "niagara",
+   "url": "https://restaurangniagara.se/lunch/",
+   "hash": "80f8b9e3b9c84ece3be5aa939847356a",
+   "v": 3
+  },
+  {
+   "name": "Taste by Nordrest",
+   "days": {
+    "2026-12-07": [
+     {
+      "name": "Chili sin carne med gräddfil och nachos, serveras med långkornigt ris",
+      "en": "Chili sin carne with sour cream, nachos, and long-grain rice",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Pocherad fisk med färsk pepparrot och skirat smör, serveras med dillslungad potatis och ärtor",
+      "en": "Poached fish with fresh horseradish, melted butter, dill potatoes, and green peas",
+      "label": "Fisk",
+      "tags": [
+       "fish"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Pannbiff med stekt lök, serveras med kokt potatis, skysås, lingon och inlagd gurka",
+      "en": "Beef patty with fried onions, boiled potatoes, gravy, lingonberries, and pickled cucumber",
+      "label": "Kött",
+      "tags": [
+       "beef",
+       "meat"
+      ],
+      "price": 135
+     }
+    ],
+    "2026-12-08": [
+     {
+      "name": "Samosa med myntyoghurt, serveras med syrlig morotssallad",
+      "en": "Samosa with mint yogurt and tangy carrot salad",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Panerad fisk med kall dillsås, serveras med dillslungad potatis, citron och ärtor",
+      "en": "Breaded fish with cold dill sauce, dill potatoes, lemon, and green peas",
+      "label": "Fisk",
+      "tags": [
+       "fish"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Kyckling i gul curry med mangochutney, serveras med basmatiris",
+      "en": "Chicken in yellow curry with mango chutney and basmati rice",
+      "label": "Kött",
+      "tags": [
+       "chicken",
+       "meat"
+      ],
+      "price": 135
+     }
+    ],
+    "2026-12-09": [
+     {
+      "name": "Champinjoncrêpes, serveras med tomat- och löksallad",
+      "en": "Mushroom crêpes served with tomato and onion salad",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Stekt fisk med örtagårdssås, serveras med dillslungad potatis, citron och ärtor",
+      "en": "Fried fish with herb sauce, dill potatoes, lemon, and green peas",
+      "label": "Fisk",
+      "tags": [
+       "fish"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Mixkorv med potatismos, serveras med gurkmajonnäs, rostad lök och senap",
+      "en": "Mixed sausages with mashed potatoes, cucumber mayonnaise, roasted onions, and mustard",
+      "label": "Kött",
+      "tags": [
+       "pork",
+       "meat"
+      ],
+      "price": 135
+     }
+    ],
+    "2026-12-10": [
+     {
+      "name": "Tomat- och fetaostpaj, serveras med ruccolasallad",
+      "en": "Tomato and feta cheese quiche served with arugula salad",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Fiskgratäng med dill och citron, serveras med dillslungad potatis och gröna ärtor",
+      "en": "Fish gratin with dill and lemon, served with dill potatoes and green peas",
+      "label": "Fisk",
+      "tags": [
+       "fish"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Taste's berömda ärtsoppa, serveras med hemmagjorda pannkakor och hemkokt sylt",
+      "en": "Taste's famous pea soup served with homemade pancakes and jam",
+      "label": "Kött",
+      "tags": [
+       "soup",
+       "pork"
+      ],
+      "price": 135
+     }
+    ],
+    "2026-12-11": [
+     {
+      "name": "Ört- och vitlöksrostad blomkål, serveras med chilikräm",
+      "en": "Herb and garlic roasted cauliflower served with chili cream",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Fisk- och skaldjurslasagne, serveras med citron och ärtor",
+      "en": "Fish and seafood lasagna served with lemon and green peas",
+      "label": "Fisk",
+      "tags": [
+       "fish",
+       "pasta"
+      ],
+      "price": 135
+     },
+     {
+      "name": "Cajunkryddade drumsticks med BBQ-sås, serveras med rostad potatis",
+      "en": "Cajun-spiced chicken drumsticks with BBQ sauce and roasted potatoes",
+      "label": "Kött",
+      "tags": [
+       "chicken",
+       "meat"
+      ],
+      "price": 135
+     }
+    ]
+   },
+   "note": null,
+   "src": "nordrest",
+   "url": "https://www.nordrest.se/restaurang/taste-by-nordrest-malmo/",
+   "hash": "6d29772111be7e8b055530b59625181a",
+   "v": 3
+  },
+  {
+   "name": "Maxi ICA Västra Hamnen",
+   "src": "maxi",
+   "url": "https://www.ica.se/butiker/maxi/malmo/maxi-ica-stormarknad-vastra-hamnen-1003569/tjanster/dagens-lunch/",
+   "days": {},
+   "note": "Couldn't read this site automatically."
+  },
+  {
+   "name": "Gustav Adolf",
+   "days": {
+    "2026-12-07": [
+     {
+      "name": "Pasta Penne med grillad Kyckling",
+      "en": "Pasta penne with grilled chicken",
+      "label": "Veckans",
+      "tags": [
+       "pasta",
+       "chicken"
+      ],
+      "price": null
+     },
+     {
+      "name": "Grillad Halloumi med & krispiga pommes",
+      "en": "Grilled halloumi with crispy french fries",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg"
+      ],
+      "price": null
+     },
+     {
+      "name": "Fish & Chips",
+      "en": "Fish and chips",
+      "label": "Veckans",
+      "tags": [
+       "fish"
+      ],
+      "price": null
+     },
+     {
+      "name": "Caesarsallad på Gustav´s Vis",
+      "en": "Caesar salad Gustav style",
+      "label": "Veckans",
+      "tags": [
+       "salad",
+       "chicken",
+       "pork"
+      ],
+      "price": null
+     },
+     {
+      "name": "Vår populära Schnitzel",
+      "en": "Our popular schnitzel",
+      "label": "Veckans",
+      "tags": [
+       "pork",
+       "meat"
+      ],
+      "price": null
+     },
+     {
+      "name": "Räksallad med handskalde räkor",
+      "en": "Shrimp salad with hand-peeled shrimps",
+      "label": "Veckans",
+      "tags": [
+       "salad",
+       "fish"
+      ],
+      "price": null
+     },
+     {
+      "name": "Kolgrillad Novillo Ryggbiff",
+      "en": "Charcoal-grilled Novillo sirloin steak",
+      "label": "Kött",
+      "tags": [
+       "beef",
+       "meat"
+      ],
+      "price": null
+     },
+     {
+      "name": "Sten Bromans Köttbullar",
+      "en": "Sten Broman's meatballs",
+      "label": "Husman",
+      "tags": [
+       "meat"
+      ],
+      "price": null
+     }
+    ],
+    "2026-12-08": [
+     {
+      "name": "Pasta Penne med grillad Kyckling",
+      "en": "Pasta penne with grilled chicken",
+      "label": "Veckans",
+      "tags": [
+       "pasta",
+       "chicken"
+      ],
+      "price": null
+     },
+     {
+      "name": "Grillad Halloumi med & krispiga pommes",
+      "en": "Grilled halloumi with crispy french fries",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg"
+      ],
+      "price": null
+     },
+     {
+      "name": "Fish & Chips",
+      "en": "Fish and chips",
+      "label": "Veckans",
+      "tags": [
+       "fish"
+      ],
+      "price": null
+     },
+     {
+      "name": "Caesarsallad på Gustav´s Vis",
+      "en": "Caesar salad Gustav style",
+      "label": "Veckans",
+      "tags": [
+       "salad",
+       "chicken",
+       "pork"
+      ],
+      "price": null
+     },
+     {
+      "name": "Vår populära Schnitzel",
+      "en": "Our popular schnitzel",
+      "label": "Veckans",
+      "tags": [
+       "pork",
+       "meat"
+      ],
+      "price": null
+     },
+     {
+      "name": "Räksallad med handskalde räkor",
+      "en": "Shrimp salad with hand-peeled shrimps",
+      "label": "Veckans",
+      "tags": [
+       "salad",
+       "fish"
+      ],
+      "price": null
+     },
+     {
+      "name": "Kolgrillad Novillo Ryggbiff",
+      "en": "Charcoal-grilled Novillo sirloin steak",
+      "label": "Kött",
+      "tags": [
+       "beef",
+       "meat"
+      ],
+      "price": null
+     },
+     {
+      "name": "Sten Bromans Köttbullar",
+      "en": "Sten Broman's meatballs",
+      "label": "Husman",
+      "tags": [
+       "meat"
+      ],
+      "price": null
+     }
+    ],
+    "2026-12-09": [
+     {
+      "name": "Pasta Penne med grillad Kyckling",
+      "en": "Pasta penne with grilled chicken",
+      "label": "Veckans",
+      "tags": [
+       "pasta",
+       "chicken"
+      ],
+      "price": null
+     },
+     {
+      "name": "Grillad Halloumi med & krispiga pommes",
+      "en": "Grilled halloumi with crispy french fries",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg"
+      ],
+      "price": null
+     },
+     {
+      "name": "Fish & Chips",
+      "en": "Fish and chips",
+      "label": "Veckans",
+      "tags": [
+       "fish"
+      ],
+      "price": null
+     },
+     {
+      "name": "Caesarsallad på Gustav´s Vis",
+      "en": "Caesar salad Gustav style",
+      "label": "Veckans",
+      "tags": [
+       "salad",
+       "chicken",
+       "pork"
+      ],
+      "price": null
+     },
+     {
+      "name": "Vår populära Schnitzel",
+      "en": "Our popular schnitzel",
+      "label": "Veckans",
+      "tags": [
+       "pork",
+       "meat"
+      ],
+      "price": null
+     },
+     {
+      "name": "Räksallad med handskalde räkor",
+      "en": "Shrimp salad with hand-peeled shrimps",
+      "label": "Veckans",
+      "tags": [
+       "salad",
+       "fish"
+      ],
+      "price": null
+     },
+     {
+      "name": "Kolgrillad Novillo Ryggbiff",
+      "en": "Charcoal-grilled Novillo sirloin steak",
+      "label": "Kött",
+      "tags": [
+       "beef",
+       "meat"
+      ],
+      "price": null
+     },
+     {
+      "name": "Sten Bromans Köttbullar",
+      "en": "Sten Broman's meatballs",
+      "label": "Husman",
+      "tags": [
+       "meat"
+      ],
+      "price": null
+     }
+    ],
+    "2026-12-10": [
+     {
+      "name": "Pasta Penne med grillad Kyckling",
+      "en": "Pasta penne with grilled chicken",
+      "label": "Veckans",
+      "tags": [
+       "pasta",
+       "chicken"
+      ],
+      "price": null
+     },
+     {
+      "name": "Grillad Halloumi med & krispiga pommes",
+      "en": "Grilled halloumi with crispy french fries",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg"
+      ],
+      "price": null
+     },
+     {
+      "name": "Fish & Chips",
+      "en": "Fish and chips",
+      "label": "Veckans",
+      "tags": [
+       "fish"
+      ],
+      "price": null
+     },
+     {
+      "name": "Caesarsallad på Gustav´s Vis",
+      "en": "Caesar salad Gustav style",
+      "label": "Veckans",
+      "tags": [
+       "salad",
+       "chicken",
+       "pork"
+      ],
+      "price": null
+     },
+     {
+      "name": "Vår populära Schnitzel",
+      "en": "Our popular schnitzel",
+      "label": "Veckans",
+      "tags": [
+       "pork",
+       "meat"
+      ],
+      "price": null
+     },
+     {
+      "name": "Räksallad med handskalde räkor",
+      "en": "Shrimp salad with hand-peeled shrimps",
+      "label": "Veckans",
+      "tags": [
+       "salad",
+       "fish"
+      ],
+      "price": null
+     },
+     {
+      "name": "Kolgrillad Novillo Ryggbiff",
+      "en": "Charcoal-grilled Novillo sirloin steak",
+      "label": "Kött",
+      "tags": [
+       "beef",
+       "meat"
+      ],
+      "price": null
+     },
+     {
+      "name": "Sten Bromans Köttbullar",
+      "en": "Sten Broman's meatballs",
+      "label": "Husman",
+      "tags": [
+       "meat"
+      ],
+      "price": null
+     }
+    ],
+    "2026-12-11": [
+     {
+      "name": "Pasta Penne med grillad Kyckling",
+      "en": "Pasta penne with grilled chicken",
+      "label": "Veckans",
+      "tags": [
+       "pasta",
+       "chicken"
+      ],
+      "price": null
+     },
+     {
+      "name": "Grillad Halloumi med & krispiga pommes",
+      "en": "Grilled halloumi with crispy french fries",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg"
+      ],
+      "price": null
+     },
+     {
+      "name": "Fish & Chips",
+      "en": "Fish and chips",
+      "label": "Veckans",
+      "tags": [
+       "fish"
+      ],
+      "price": null
+     },
+     {
+      "name": "Caesarsallad på Gustav´s Vis",
+      "en": "Caesar salad Gustav style",
+      "label": "Veckans",
+      "tags": [
+       "salad",
+       "chicken",
+       "pork"
+      ],
+      "price": null
+     },
+     {
+      "name": "Vår populära Schnitzel",
+      "en": "Our popular schnitzel",
+      "label": "Veckans",
+      "tags": [
+       "pork",
+       "meat"
+      ],
+      "price": null
+     },
+     {
+      "name": "Räksallad med handskalde räkor",
+      "en": "Shrimp salad with hand-peeled shrimps",
+      "label": "Veckans",
+      "tags": [
+       "salad",
+       "fish"
+      ],
+      "price": null
+     },
+     {
+      "name": "Kolgrillad Novillo Ryggbiff",
+      "en": "Charcoal-grilled Novillo sirloin steak",
+      "label": "Kött",
+      "tags": [
+       "beef",
+       "meat"
+      ],
+      "price": null
+     },
+     {
+      "name": "Sten Bromans Köttbullar",
+      "en": "Sten Broman's meatballs",
+      "label": "Husman",
+      "tags": [
+       "meat"
+      ],
+      "price": null
+     }
+    ]
+   },
+   "note": "Daily husmanskost is posted on their Facebook page.",
+   "src": "gustavadolf",
+   "url": "https://gustavadolf.se/",
+   "hash": "bbbc0352697d9bd7ab7a521aa861b1ed",
+   "v": 3
+  }
+ ]
+}
