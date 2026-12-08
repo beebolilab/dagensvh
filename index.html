@@ -1,45 +1,56 @@
 <!doctype html>
-<html lang="en" data-theme="blush"><head><meta charset="utf-8">
+<html lang="en" data-theme="light"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Lunch today</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
-<script>try{document.documentElement.dataset.theme=localStorage.getItem("theme")||"blush"}catch{}</script>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("theme")==="dark"?"dark":"light"}catch{}</script>
 <style>
-:root{--bg:#fde8e9;--ink:#1f2232;--mute:#596475;--line:#e3bac6;--card:rgba(255,255,255,.55);--star:#bc9ec1;--on:#596475;--en:#596475;--lab:#870058;}
-[data-theme=plum]{--bg:#3b3b58;--ink:#fde8e9;--mute:#cf9893;--line:#5d5a7c;--card:color-mix(in srgb,#7a5980 32%,#3b3b58);--star:#a96da3;--on:#e3bac6;--en:#e3bac6;--lab:#cf9893}
+:root{--bg:#f3dfa2;--ink:#0d1821;--mute:#344966;--line:rgba(52,73,102,.3);--star:#344966;--on:#bb4430;--hl:rgba(67,154,134,.24);--en:#344966;
+--veg:color-mix(in srgb,#439a86 66%,#0d1821);--fish:#344966;--meat:#bb4430;--intl:#870058;--cap:380px}
+[data-theme=dark]{--bg:#0d1821;--ink:#f3dfa2;--mute:color-mix(in srgb,#f3dfa2 68%,#0d1821);--line:#344966;--star:color-mix(in srgb,#344966 50%,#f3dfa2);--on:color-mix(in srgb,#bb4430 70%,#f3dfa2);--hl:rgba(67,154,134,.28);--en:color-mix(in srgb,#f3dfa2 68%,#0d1821);
+--veg:#439a86;--fish:color-mix(in srgb,#344966 50%,#f3dfa2);--meat:color-mix(in srgb,#bb4430 62%,#f3dfa2);--intl:color-mix(in srgb,#870058 40%,#f3dfa2)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 "Schibsted Grotesk",system-ui,sans-serif}
 main{max-width:1320px;margin:0 auto;padding:40px 24px 64px}
 h1{font-size:clamp(1.9rem,5vw,2.6rem);line-height:1.1;margin:0 0 4px;letter-spacing:-.02em}
 h2{font-size:1.05rem;margin:0}
-.sub,.none,.rest,footer{color:var(--mute)}
+.sub,.none,footer{color:var(--mute)}
 .sub{margin:0 0 28px}
-.sec{margin:0 0 12px}
-.grid{display:grid;gap:16px;grid-template-columns:repeat(4,minmax(0,1fr));align-items:start}
-@media(max-width:1100px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:780px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:520px){.grid{grid-template-columns:1fr}}
-.card{background:var(--card);border-radius:14px;padding:14px 16px 6px}
-.head{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding-bottom:8px;border-bottom:1px solid var(--line)}
-.head a,.rest,footer{font-size:.82rem}
-a{color:var(--mute)}
-.dish{display:flex;gap:8px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line)}
-.card .dish:last-of-type{border-bottom:0}
+.cols{display:grid;gap:28px 24px;grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:1100px){.cols{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:780px){.cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.cols{grid-template-columns:1fr}}
+.col{display:flex;flex-direction:column;min-width:0}
+.head{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+.head a{color:var(--mute);font-size:.8rem}
+.body{position:relative;overflow:hidden;max-height:var(--cap);flex:1}
+.col.open .body{max-height:none}
+.col.over:not(.open) .body::after{content:"";position:absolute;left:0;right:0;bottom:0;height:56px;background:linear-gradient(transparent,var(--bg))}
+.more{display:none;align-self:flex-start;margin-top:6px}
+.col.over .more{display:block}
+.dish{display:flex;gap:8px;align-items:flex-start;padding:9px 6px;margin:0 -6px;border-bottom:1px solid var(--line)}
+.dish.on{background:var(--hl);border-radius:6px}
 .dish p{margin:0;flex:1;min-width:0;font-size:.95rem}
-.lab{display:block;font-size:.72rem;font-weight:700;color:var(--lab)}
+.lab{font-size:.74rem;font-weight:700}
+.lab.veg{color:var(--veg)}.lab.fish{color:var(--fish)}.lab.meat{color:var(--meat)}.lab.intl{color:var(--intl)}
+.lab.blk{display:block}
 .en{display:block;font-style:italic;font-size:.82rem;color:var(--en)}
-.rest{display:block}
 .pr{color:var(--mute);font-size:.8rem;white-space:nowrap;padding-top:2px}
 .star{background:none;border:0;cursor:pointer;font-size:1.25rem;line-height:1;color:var(--star);padding:0 2px;border-radius:6px}
 .star[aria-pressed=true]{color:var(--on)}
 .star:focus-visible,a:focus-visible,.link:focus-visible{outline:2px solid var(--on);outline-offset:2px}
-.potsec{margin-bottom:28px}
-.pot{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
-.pot .dish{background:var(--card);border-radius:12px;padding:12px 14px;border:0}
+a{color:var(--mute)}
+.potsec{margin-bottom:32px}
+.potsec h2{margin:0 0 6px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+.pot{display:grid;gap:0 24px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.pot .dish{border-bottom:1px solid var(--line)}
+.rn{font-weight:700}
 .none{margin:0;padding:10px 0;font-size:.9rem}
+.note{margin:6px 0 0;font-size:.8rem;color:var(--mute)}
 footer{margin-top:40px;font-size:.8rem}
-.link{background:none;border:0;padding:0;font:inherit;color:var(--mute);text-decoration:underline;cursor:pointer;margin-left:8px}
+.link{background:none;border:0;padding:0;font:inherit;color:var(--mute);text-decoration:underline;cursor:pointer}
+footer .link{margin-left:8px}
 </style></head>
 <body><main>
 <h1 id="date"></h1><p class="sub" id="when"></p>
@@ -50,14 +61,15 @@ footer{margin-top:40px;font-size:.8rem}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const key=d=>d.name.toLowerCase().trim();
-let stars={},DATA=null,idx={};
+const kind=l=>{l=(l||"").toLowerCase();return /intern|world|asia/.test(l)?"intl":/gröna|veg|green/.test(l)?"veg":/fisk|fish/.test(l)?"fish":"meat"};
+let stars={},DATA=null,idx={},open=new Set();
 try{stars=JSON.parse(localStorage.getItem("stars")||"{}")}catch{}
 const save=()=>{try{localStorage.setItem("stars",JSON.stringify(stars))}catch{}};
 
 const root=document.documentElement;
-function setTheme(t){root.dataset.theme=t;try{localStorage.setItem("theme",t)}catch{}$("#theme").textContent=t==="blush"?"Plum palette":"Blush palette"}
-$("#theme").onclick=()=>setTheme(root.dataset.theme==="plum"?"blush":"plum");
-setTheme(root.dataset.theme||"blush");
+function setTheme(t){root.dataset.theme=t;try{localStorage.setItem("theme",t)}catch{}$("#theme").textContent=t==="dark"?"Light mode":"Dark mode"}
+$("#theme").onclick=()=>setTheme(root.dataset.theme==="dark"?"light":"dark");
+setTheme(root.dataset.theme||"light");
 
 const day=new Date(),dow=day.getDay();
 if(dow===6)day.setDate(day.getDate()+2);
@@ -66,30 +78,44 @@ const iso=day.toLocaleDateString("sv-SE");
 $("#date").textContent=day.toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long"});
 $("#when").textContent=(dow===0||dow===6)?"Next lunch day":"Today's lunch";
 
-function row(i,showRest){
+function row(i,inPot){
   const d=i.d,on=!!stars[key(d)];
-  return `<div class="dish"><button class="star" aria-pressed="${on}" aria-label="Star ${esc(d.name)}" data-k="${esc(key(d))}">${on?"★":"☆"}</button><p>${d.label?`<span class="lab">${esc(d.label)}</span>`:""}${esc(d.name)}${d.en?`<span class="en">${esc(d.en)}</span>`:""}${showRest?`<span class="rest">${esc(i.r)}</span>`:""}</p>${d.price?`<span class="pr">${d.price} kr</span>`:""}</div>`;
+  const lab=d.label?`<span class="lab ${kind(d.label)}${inPot?"":" blk"}">${esc(d.label)}</span>`:"";
+  const head=inPot?`<span class="rn">${esc(i.r)}</span>${d.label?" – ":""}${lab}<br>`:lab;
+  return `<div class="dish${on&&!inPot?" on":""}"><button class="star" aria-pressed="${on}" aria-label="Star ${esc(d.name)}" data-k="${esc(key(d))}">${on?"★":"☆"}</button><p>${head}${esc(d.name)}${d.en?`<span class="en">${esc(d.en)}</span>`:""}</p>${d.price?`<span class="pr">${d.price} kr</span>`:""}</div>`;
+}
+function fit(){
+  document.querySelectorAll(".col").forEach(c=>{
+    const b=c.querySelector(".body"),isOpen=c.classList.contains("open");
+    c.classList.toggle("over",isOpen||b.scrollHeight>b.clientHeight+2);
+    c.querySelector(".more").textContent=isOpen?"Show less":"Read more";
+  });
 }
 function render(data){
   const pots=[];idx={};
-  const cards=(data.restaurants||[]).map(r=>{
-    const ds=(r.days||{})[iso]||[],left=[];
-    ds.forEach(d=>{idx[key(d)]={name:d.name,tags:d.tags||[],r:r.name};(stars[key(d)]?pots:left).push({d,r:r.name})});
-    return `<article class="card"><div class="head"><h2>${esc(r.name)}</h2><a href="${esc(r.url)}" target="_blank" rel="noopener">Full menu</a></div>`+
-      (left.length?left.map(i=>row(i)).join(""):`<p class="none">${esc(ds.length?"Everything here is in Potentials.":(r.note||"No menu posted for this day."))}</p>`)+
-      (ds.length&&r.note?`<p class="rest">${esc(r.note)}</p>`:"")+`</article>`;
+  const cols=(data.restaurants||[]).map(r=>{
+    const ds=(r.days||{})[iso]||[];
+    ds.forEach(d=>{idx[key(d)]={name:d.name,tags:d.tags||[],r:r.name};if(stars[key(d)])pots.push({d,r:r.name})});
+    return `<section class="col${open.has(r.name)?" open":""}" data-r="${esc(r.name)}"><div class="head"><h2>${esc(r.name)}</h2><a href="${esc(r.url)}" target="_blank" rel="noopener">Full menu</a></div><div class="body">`+
+      (ds.length?ds.map(d=>row({d,r:r.name})).join(""):`<p class="none">${esc(r.note||"No menu posted for this day.")}</p>`)+
+      (ds.length&&r.note?`<p class="note">${esc(r.note)}</p>`:"")+`</div><button class="link more" data-r="${esc(r.name)}"></button></section>`;
   }).join("");
-  $("#pot").innerHTML=pots.length?`<section class="potsec"><h2 class="sec">Potentials</h2><div class="pot">${pots.map(i=>row(i,true)).join("")}</div></section>`
+  $("#pot").innerHTML=pots.length?`<section class="potsec"><h2>Potentials</h2><div class="pot">${pots.map(i=>row(i,true)).join("")}</div></section>`
     :(Object.keys(stars).length?"":`<p class="none">Star dishes you like and they'll collect here as Potentials.</p>`);
-  $("#list").innerHTML=cards?`<div class="grid">${cards}</div>`:`<p class="none">No menus yet. Run the "Update lunch menus" workflow once on GitHub.</p>`;
-  $("#upd").textContent=data.updated?"Menus updated "+new Date(data.updated).toLocaleString("en-GB",{weekday:"short",hour:"2-digit",minute:"2-digit"}):"";
+  $("#list").innerHTML=cols?`<div class="cols">${cols}</div>`:`<p class="none">No menus yet. Run the "Update lunch menus" workflow once on GitHub.</p>`;
+  fit();
 }
 document.addEventListener("click",e=>{
-  const b=e.target.closest(".star");if(!b||!DATA)return;
+  if(!DATA)return;
+  const m=e.target.closest(".more");
+  if(m){const r=m.dataset.r;open.has(r)?open.delete(r):open.add(r);render(DATA);return}
+  const b=e.target.closest(".star");if(!b)return;
   const k=b.dataset.k;
   if(stars[k])delete stars[k];else if(idx[k])stars[k]=idx[k];
   save();render(DATA);
 });
-fetch("lunch.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{DATA=d;render(d)})
+addEventListener("resize",()=>DATA&&fit());
+document.fonts&&document.fonts.ready.then(()=>DATA&&fit());
+fetch("lunch.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{DATA=d;$("#upd").textContent=d.updated?"Menus updated "+new Date(d.updated).toLocaleString("en-GB",{weekday:"short",hour:"2-digit",minute:"2-digit"}):"";render(d)})
   .catch(()=>{$("#list").innerHTML=`<p class="none">Couldn't load lunch.json.</p>`});
 </script></body></html>
