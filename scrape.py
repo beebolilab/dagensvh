@@ -16,7 +16,7 @@ FREDA_GUESS = [IMPRO + "vecka%20{wk}.jpeg",
                IMPRO + "vecka%20{wk}.jpg",
                IMPRO + "Vecka%20{wk}.jpeg"]
 
-SCHEMA = 3  # bump to force every page to be read again
+SCHEMA = 4  # bump to force every page to be read again
 
 SOURCES = [
     dict(id="miamarias", name="MiaMarias", url="https://miamarias.nu/lunch",
@@ -36,7 +36,7 @@ SOURCES = [
     dict(id="p2", name="P2", url="https://restaurangp2.se/",
          hint="Under 'Vår lunchmeny' each weekday has GREEN, LOCAL and WORLD WIDE dishes: use Green, Local and World wide as labels. Price is 132 kr (11:30-13:00; 122 kr at other lunch times), so use 132 and put the 122 kr time in note. Ignore the Happy Friday text."),
     dict(id="niagara", name="Niagara", url="https://restaurangniagara.se/lunch/",
-         hint="Each weekday lists four categories (Green, Local, World wide, Asia) with a price like 'Green 115:-'. Each dish has a Swedish line followed by an English line: use the English line as en. Remove allergen codes like (L), (G), (G/L) from the names. Green dishes get the veg tag. Put 'Vegan option available every day' in note. Use the category (Green, Local, World wide, Asia) as the label."),
+         hint="Each weekday lists four categories (Green, Local, World wide, Asia) with a price like 'Green 115:-'. Each dish has a Swedish line followed by an English line: use the English line for en and details_en. Remove allergen codes like (L), (G), (G/L) from the names. Green dishes get the veg tag. Put 'Vegan option available every day' in note. Use the category (Green, Local, World wide, Asia) as the label."),
     dict(id="nordrest", name="Taste by Nordrest", url="https://www.nordrest.se/restaurang/taste-by-nordrest-malmo/"),
     dict(id="maxi", name="Maxi ICA Västra Hamnen",
          url="https://www.ica.se/butiker/maxi/malmo/maxi-ica-stormarknad-vastra-hamnen-1003569/tjanster/dagens-lunch/"),
@@ -47,8 +47,8 @@ ORDER = ["freda49", "miamarias", "ubatshallen", "smak", "p2"]  # shown first, th
 SOURCES.sort(key=lambda s: ORDER.index(s["id"]) if s["id"] in ORDER else len(ORDER))
 
 SYSTEM = """Extract lunch menus from the given restaurant page, image or PDF.
-Return ONLY JSON: {"restaurants":[{"name":str,"days":{"YYYY-MM-DD":[{"name":str,"en":str,"label":str,"tags":[str],"price":int|null}]},"note":str|null}]}
-Keep dish names in Swedish, one dish per entry, with side dishes inside the name, and give a short natural English translation in en. Give each dish a short label of at most two words: the dish type the restaurant itself uses if it has one (for example Fisk, Kött, Vegetarisk, Det gröna, Husman), otherwise 'Veckans' for the regular dish and 'Vegetarisk' for a vegetarian one. Tags come from:
+Return ONLY JSON: {"restaurants":[{"name":str,"days":{"YYYY-MM-DD":[{"name":str,"en":str,"details":str|null,"details_en":str|null,"label":str,"tags":[str],"price":int|null}]},"note":str|null}]}
+Keep dish names in Swedish, one dish per entry, name is only the main dish, as short as possible (for example 'Biff Rydberg på ryggbiff'). Put the rest (ingredients, sides, sauces) in details as a short Swedish phrase, or null if there is nothing more. Give a short natural English translation of name in en and of details in details_en. Give each dish a short label of at most two words: the dish type the restaurant itself uses if it has one (for example Fisk, Kött, Vegetarisk, Det gröna, Husman), otherwise 'Veckans' for the regular dish and 'Vegetarisk' for a vegetarian one. Tags come from:
 veg, vegan, fish, meat, chicken, pork, beef, soup, pasta, salad.
 Work out each date from the week number or weekday names on the page, using today's date I give you.
 Leave days empty if the page shows no current menu, and explain briefly in note (for example a holiday break)."""

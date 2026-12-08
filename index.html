@@ -24,17 +24,16 @@ h2{font-size:1.05rem;margin:0}
 .col{display:flex;flex-direction:column;min-width:0}
 .head{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
 .head a{color:var(--mute);font-size:.8rem}
-.body{position:relative;overflow:hidden;max-height:var(--cap);flex:1}
-.col.open .body{max-height:none}
-.col.over:not(.open) .body::after{content:"";position:absolute;left:0;right:0;bottom:0;height:56px;background:linear-gradient(transparent,var(--bg))}
-.more{display:none;align-self:flex-start;margin-top:10px}
 .days{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px}
 .btn{font:inherit;font-size:.85rem;font-weight:600;color:var(--ink);background:transparent;border:1.5px solid var(--mute);border-radius:999px;padding:.35rem .95rem;cursor:pointer}
 .btn:hover{background:var(--hl)}
 .btn:focus-visible{outline:2px solid var(--on);outline-offset:2px}
 .btn[aria-pressed=true]{background:var(--bb);border-color:var(--bb);color:var(--bf)}
 .btn.today::after{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#439a86;margin-left:7px;vertical-align:middle}
-.col.over .more{display:block}
+.body{flex:1}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:12px;margin:0 0 28px}
+.bar .days{margin:0}
+.det{display:block;font-size:.85rem;color:var(--mute)}
 .dish{display:flex;gap:8px;align-items:flex-start;padding:9px 6px;margin:0 -6px;border-bottom:1px solid var(--line)}
 .dish.on{background:var(--hl);border-radius:6px}
 .dish p{margin:0;flex:1;min-width:0;font-size:.95rem}
@@ -60,7 +59,7 @@ footer .link{margin-left:8px}
 </style></head>
 <body><main>
 <h1 id="date"></h1><p class="sub" id="when"></p>
-<nav class="days" id="days" aria-label="Choose a day"></nav>
+<div class="bar"><nav class="days" id="days" aria-label="Choose a day"></nav><button class="btn" id="exp" aria-pressed="false"></button></div>
 <div id="pot"></div><div id="list"></div>
 <footer><span id="upd"></span><button class="link" id="theme"></button><a class="link" href="style.html" style="margin-left:12px">Style</a></footer>
 </main>
@@ -69,7 +68,7 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const key=d=>d.name.toLowerCase().trim();
 const kind=l=>{l=(l||"").toLowerCase();return /intern|world|asia/.test(l)?"intl":/gröna|veg|green/.test(l)?"veg":/fisk|fish/.test(l)?"fish":"meat"};
-let stars={},DATA=null,idx={},open=new Set();
+let stars={},DATA=null,idx={},full=false;
 try{stars=JSON.parse(localStorage.getItem("stars")||"{}")}catch{}
 const save=()=>{try{localStorage.setItem("stars",JSON.stringify(stars))}catch{}};
 
@@ -126,41 +125,33 @@ function row(i,inPot){
   const d=i.d,on=!!stars[key(d)];
   const lab=d.label?`<span class="lab ${kind(d.label)}${inPot?"":" blk"}">${esc(d.label)}</span>`:"";
   const head=inPot?`<span class="rn">${esc(i.r)}</span>${d.label?" – ":""}${lab}<br>`:lab;
-  return `<div class="dish${on&&!inPot?" on":""}"><button class="star" aria-pressed="${on}" aria-label="Star ${esc(d.name)}" data-k="${esc(key(d))}">${on?"★":"☆"}</button><p>${head}${esc(d.name)}${d.en?`<span class="en">${esc(d.en)}</span>`:""}</p>${d.price?`<span class="pr">${d.price} kr</span>`:""}</div>`;
-}
-function fit(){
-  document.querySelectorAll(".col").forEach(c=>{
-    const b=c.querySelector(".body"),isOpen=c.classList.contains("open");
-    c.classList.toggle("over",isOpen||b.scrollHeight>b.clientHeight+2);
-    c.querySelector(".more").textContent=isOpen?"Show less":"Read more";
-  });
+  return `<div class="dish${on&&!inPot?" on":""}"><button class="star" aria-pressed="${on}" aria-label="Star ${esc(d.name)}" data-k="${esc(key(d))}">${on?"★":"☆"}</button><p>${head}${esc(d.name)}${d.en?`<span class="en">${esc(d.en)}</span>`:""}${full&&(d.details||d.details_en)?`<span class="det">${esc(d.details||"")}</span>${d.details_en?`<span class="en">${esc(d.details_en)}</span>`:""}`:""}</p>${d.price?`<span class="pr">${d.price} kr</span>`:""}</div>`;
 }
 function render(data){
   const pots=[];idx={};
   const cols=(data.restaurants||[]).slice().sort((a,b)=>rank(a)-rank(b)).map(r=>{
     const ds=(r.days||{})[sel]||[];
     ds.forEach(d=>{idx[key(d)]={name:d.name,tags:d.tags||[],r:r.name};if(stars[key(d)])pots.push({d,r:r.name})});
-    return `<section class="col${open.has(r.name)?" open":""}" data-r="${esc(r.name)}"><div class="head"><h2>${esc(r.name)}</h2><a href="${esc(r.url)}" target="_blank" rel="noopener">Full menu</a></div><div class="body">`+
+    return `<section class="col"><div class="head"><h2>${esc(r.name)}</h2><a href="${esc(r.url)}" target="_blank" rel="noopener">Full menu</a></div><div class="body">`+
       (ds.length?ds.map(d=>row({d,r:r.name})).join(""):`<p class="none">${esc(r.note||"No menu posted for this day.")}</p>`)+
-      (ds.length&&r.note?`<p class="note">${esc(r.note)}</p>`:"")+`</div><button class="btn more" data-r="${esc(r.name)}"></button></section>`;
+      (ds.length&&r.note?`<p class="note">${esc(r.note)}</p>`:"")+`</div></section>`;
   }).join("");
   $("#pot").innerHTML=pots.length?`<section class="potsec"><h2>Potentials</h2><div class="pot">${pots.map(i=>row(i,true)).join("")}</div></section>`
     :(Object.keys(stars).length?"":`<p class="none">Star dishes you like and they'll collect here as Potentials.</p>`);
   $("#list").innerHTML=cols?`<div class="cols">${cols}</div>`:`<p class="none">No menus yet. Run the "Update lunch menus" workflow once on GitHub.</p>`;
-  fit();
 }
 document.addEventListener("click",e=>{
   const db=e.target.closest(".day");if(db){setDay(db.dataset.d);return}
   if(!DATA)return;
-  const m=e.target.closest(".more");
-  if(m){const r=m.dataset.r;open.has(r)?open.delete(r):open.add(r);render(DATA);return}
   const b=e.target.closest(".star");if(!b)return;
   const k=b.dataset.k;
   if(stars[k])delete stars[k];else if(idx[k])stars[k]=idx[k];
   save();render(DATA);
 });
-addEventListener("resize",()=>DATA&&fit());
-document.fonts&&document.fonts.ready.then(()=>DATA&&fit());
+try{full=localStorage.getItem("full")==="1"}catch{}
+function syncExp(){$("#exp").textContent=full?"Collapse all":"Expand all";$("#exp").setAttribute("aria-pressed",full)}
+$("#exp").onclick=()=>{full=!full;try{localStorage.setItem("full",full?"1":"0")}catch{}syncExp();if(DATA)render(DATA)};
+syncExp();
 setDay(sel);
 fetch("lunch.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{DATA=d;$("#upd").textContent=d.updated?"Menus updated "+new Date(d.updated).toLocaleString("en-GB",{weekday:"short",hour:"2-digit",minute:"2-digit"}):"";render(d)})
   .catch(()=>{$("#list").innerHTML=`<p class="none">Couldn't load lunch.json.</p>`});
