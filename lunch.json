@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:36:06.047419+00:00",
+ "updated": "2026-12-11T09:21:33.610720+00:00",
  "restaurants": [
   {
    "name": "FreDa49",
@@ -1293,23 +1293,23 @@
   {
    "name": "Spill Dockan",
    "days": {
-    "2026-12-10": [
+    "2026-12-11": [
      {
-      "name": "Köttfärslimpa",
-      "en": "Meatloaf",
-      "details": "svampsås, örtigt potatisstomp, rostad morot, äpple & lingonkompott",
-      "details_en": "mushroom sauce, herby potato mash, roasted carrot, apple & lingonberry compote",
+      "name": "Kyckling med röd curry",
+      "en": "Chicken with red curry",
+      "details": "Nudlar, pak choi, sesam, chilipicklad gurka, böngroddar, koriander och nötter",
+      "details_en": "Noodles, pak choi, sesame, chili pickled cucumber, bean sprouts, cilantro and nuts",
       "label": "Veckans",
       "tags": [
-       "meat"
+       "chicken"
       ],
       "price": 135
      },
      {
-      "name": "Morot & halloumibiff",
-      "en": "Carrot & halloumi patty",
-      "details": "svampsås, örtigt potatisstomp, rostad morot, äpple & lingonkompott",
-      "details_en": "mushroom sauce, herby potato mash, roasted carrot, apple & lingonberry compote",
+      "name": "Marinerad tofu med röd curry",
+      "en": "Marinated tofu with red curry",
+      "details": "Nudlar, pak choi, sesam, chilipicklad gurka, böngroddar, koriander och nötter",
+      "details_en": "Noodles, pak choi, sesame, chili pickled cucumber, bean sprouts, cilantro and nuts",
       "label": "Vegetarisk",
       "tags": [
        "veg"
@@ -1321,7 +1321,7 @@
    "note": null,
    "src": "spill",
    "url": "https://www.restaurangspill.se/",
-   "hash": "31410fd4be75477137870135f705a4f7",
+   "hash": "71a0a68b63cf5fbeb8d1f24646b4388d",
    "v": 4
   },
   {
@@ -1684,7 +1684,7 @@
       "name": "Chili sin carne",
       "en": "Chili sin carne",
       "details": "med gräddfil, nachos och långkornigt ris",
-      "details_en": "with sour cream, nachos, and long-grain rice",
+      "details_en": "with sour cream, nachos, and long grain rice",
       "label": "Vegetarisk",
       "tags": [
        "veg"
@@ -1704,7 +1704,7 @@
      },
      {
       "name": "Pannbiff med stekt lök",
-      "en": "Salisbury steak with fried onions",
+      "en": "Beef patty with fried onions",
       "details": "med kokt potatis, skysås, lingon och inlagd gurka",
       "details_en": "with boiled potatoes, gravy, lingonberries, and pickled cucumber",
       "label": "Kött",
@@ -1740,10 +1740,10 @@
      },
      {
       "name": "Kyckling i gul curry",
-      "en": "Yellow curry chicken",
+      "en": "Chicken in yellow curry",
       "details": "med mangochutney och basmatiris",
       "details_en": "with mango chutney and basmati rice",
-      "label": "Kyckling",
+      "label": "Kött",
       "tags": [
        "chicken"
       ],
@@ -1764,8 +1764,8 @@
      },
      {
       "name": "Stekt fisk",
-      "en": "Pan-fried fish",
-      "details": "med örtagårdsås, dillslungad potatis, citron och ärtor",
+      "en": "Fried fish",
+      "details": "med örtagårdssås, dillslungad potatis, citron och ärtor",
       "details_en": "with herb sauce, dill-tossed potatoes, lemon, and peas",
       "label": "Fisk",
       "tags": [
@@ -1774,10 +1774,10 @@
       "price": 135
      },
      {
-      "name": "Mixkorv med potatismos",
-      "en": "Mixed sausages with mashed potatoes",
-      "details": "med gurkmajonnäs, rostad lök och senap",
-      "details_en": "with relish mayonnaise, roasted onions, and mustard",
+      "name": "Mixkorv",
+      "en": "Mixed sausages",
+      "details": "med potatismos, gurkmajonnäs, rostad lök och senap",
+      "details_en": "with mashed potatoes, cucumber mayonnaise, roasted onions, and mustard",
       "label": "Kött",
       "tags": [
        "meat",
@@ -1799,10 +1799,10 @@
       "price": 135
      },
      {
-      "name": "Fiskgratäng med dill och citron",
-      "en": "Fish gratin with dill and lemon",
-      "details": "med dillslungad potatis och gröna ärtor",
-      "details_en": "with dill-tossed potatoes and green peas",
+      "name": "Fiskgratäng",
+      "en": "Fish casserole",
+      "details": "med dill, citron, dillslungad potatis och gröna ärtor",
+      "details_en": "with dill, lemon, dill-tossed potatoes, and green peas",
       "label": "Fisk",
       "tags": [
        "fish"
@@ -1811,10 +1811,10 @@
      },
      {
       "name": "Ärtsoppa",
-      "en": "Yellow pea soup",
+      "en": "Pea soup",
       "details": "med hemmagjorda pannkakor och hemkokt sylt",
       "details_en": "with homemade pancakes and jam",
-      "label": "Soppa",
+      "label": "Husman",
       "tags": [
        "soup",
        "pork"
@@ -1836,7 +1836,7 @@
      },
      {
       "name": "Fisk- och skaldjurslasagne",
-      "en": "Seafood lasagna",
+      "en": "Fish and seafood lasagna",
       "details": "med citron och ärtor",
       "details_en": "with lemon and peas",
       "label": "Fisk",
@@ -1848,10 +1848,10 @@
      },
      {
       "name": "Cajunkryddade drumsticks",
-      "en": "Cajun drumsticks",
+      "en": "Cajun seasoned chicken drumsticks",
       "details": "med BBQ-sås och rostad potatis",
       "details_en": "with BBQ sauce and roasted potatoes",
-      "label": "Kyckling",
+      "label": "Kött",
       "tags": [
        "chicken"
       ],
@@ -1862,7 +1862,7 @@
    "note": null,
    "src": "nordrest",
    "url": "https://www.nordrest.se/restaurang/taste-by-nordrest-malmo/",
-   "hash": "8d73d93b3516c2e98cd9cb026bc86a43",
+   "hash": "28fa45b5580cbfab32d94d30e693cf98",
    "v": 4
   },
   {
