@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:02:49.530439+00:00",
+ "updated": "2026-12-21T08:37:33.405212+00:00",
  "restaurants": [
   {
    "name": "FreDa49",
@@ -610,8 +610,8 @@
      {
       "name": "Kyckling & potatisstomp",
       "en": "Chicken & mashed potatoes",
-      "details": "med stekt svamp, lök, betor & örter",
-      "details_en": "with fried mushrooms, onion, beets & herbs",
+      "details": "Stekt svamp, lök, betor & örter",
+      "details_en": "Fried mushrooms, onions, beets & herbs",
       "label": "Veckans",
       "tags": [
        "chicken"
@@ -621,8 +621,8 @@
      {
       "name": "Gratinerad svamp & potatisstomp",
       "en": "Gratinated mushroom & mashed potatoes",
-      "details": "med stekt svamp, lök, betor & örter",
-      "details_en": "with fried mushrooms, onion, beets & herbs",
+      "details": "Stekt svamp, lök, betor & örter",
+      "details_en": "Fried mushrooms, onions, beets & herbs",
       "label": "Vegetarisk",
       "tags": [
        "veg"
@@ -634,7 +634,7 @@
    "note": null,
    "src": "spill",
    "url": "https://www.restaurangspill.se/",
-   "hash": "a1a1356f36a48ec938ed6026d5f1ebc6",
+   "hash": "ecb8b78ec4b2ccad3426acb50405e6fa",
    "v": 4
   },
   {
