@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:48:52.462853+00:00",
+ "updated": "2026-12-23T08:42:42.599626+00:00",
  "restaurants": [
   {
    "name": "FreDa49",
@@ -85,11 +85,209 @@
   },
   {
    "name": "MiaMarias",
-   "days": {},
-   "note": "Kunde inte läsa menyn då sidan blockerades av en verifieringskontroll.",
+   "days": {
+    "2026-12-21": [
+     {
+      "name": "Ugnsbakad kummel",
+      "en": "Oven-baked hake",
+      "details": "med röd currysås, rostad spetskål, lime och ris",
+      "details_en": "with red curry sauce, roasted pointed cabbage, lime and rice",
+      "label": "Fisk",
+      "tags": [
+       "fish"
+      ],
+      "price": 130
+     },
+     {
+      "name": "Färsbiffar",
+      "en": "Minced beef patties",
+      "details": "med potatismos, gräddsås med svamp och rödkålssallad med äpple",
+      "details_en": "with mashed potatoes, cream sauce with mushrooms and red cabbage salad with apple",
+      "label": "Kött",
+      "tags": [
+       "meat",
+       "beef"
+      ],
+      "price": 130
+     },
+     {
+      "name": "Chili sin carne",
+      "en": "Chili sin carne",
+      "details": "med gräddfil, nachos och koriander",
+      "details_en": "with sour cream, nachos and coriander",
+      "label": "Vegetariskt",
+      "tags": [
+       "veg"
+      ],
+      "price": 130
+     }
+    ],
+    "2026-12-22": [
+     {
+      "name": "Ugnsbakad torsk",
+      "en": "Oven-baked cod",
+      "details": "med gubbaröra, brynt smör och kokt potatis",
+      "details_en": "with gubbaröra egg and anchovy mix, browned butter and boiled potatoes",
+      "label": "Fisk",
+      "tags": [
+       "fish"
+      ],
+      "price": 130
+     },
+     {
+      "name": "Krämig kycklinggryta",
+      "en": "Creamy chicken stew",
+      "details": "med bacon, soltorkade tomater, spenat och vitlök, serverad med ris",
+      "details_en": "with bacon, sun-dried tomatoes, spinach and garlic, served with rice",
+      "label": "Kött",
+      "tags": [
+       "meat",
+       "chicken"
+      ],
+      "price": 130
+     },
+     {
+      "name": "Marockansk sötpotatisgryta",
+      "en": "Moroccan sweet potato stew",
+      "details": "med kikärtor, ris och citronyoghurt",
+      "details_en": "with chickpeas, rice and lemon yogurt",
+      "label": "Vegetariskt",
+      "tags": [
+       "veg"
+      ],
+      "price": 130
+     }
+    ],
+    "2026-12-23": [],
+    "2026-12-24": [
+     {
+      "name": "Ugnsbakad kummel",
+      "en": "Oven-baked hake",
+      "details": "med ris och sallad på råhyvlad pumpa, pak choi och sesam med chili- och limevinägrett",
+      "details_en": "with rice and salad of raw sliced pumpkin, pak choi and sesame with chili and lime vinaigrette",
+      "label": "Fisk",
+      "tags": [
+       "fish"
+      ],
+      "price": 130
+     },
+     {
+      "name": "Fläskfilégryta",
+      "en": "Pork fillet stew",
+      "details": "med äpple, dijon och timjan, serverad med ris",
+      "details_en": "with apple, dijon and thyme, served with rice",
+      "label": "Kött",
+      "tags": [
+       "meat",
+       "pork"
+      ],
+      "price": 130
+     },
+     {
+      "name": "Västerbottensrisotto",
+      "en": "Västerbotten cheese risotto",
+      "details": "med brynt smör, äpple, grönkål och rostade hasselnötter",
+      "details_en": "with browned butter, apple, kale and roasted hazelnuts",
+      "label": "Vegetariskt",
+      "tags": [
+       "veg"
+      ],
+      "price": 130
+     }
+    ],
+    "2026-12-25": [],
+    "2026-12-26": [
+     {
+      "name": "Ugnsbakad lax",
+      "en": "Oven-baked salmon",
+      "details": "med dill- och citronsås, rostad fänkål och kokt potatis",
+      "details_en": "with dill and lemon sauce, roasted fennel and boiled potatoes",
+      "label": "Fisk",
+      "tags": [
+       "fish"
+      ],
+      "price": 130
+     },
+     {
+      "name": "Högrevsgryta",
+      "en": "Chuck beef stew",
+      "details": "med rödvin, svamp och smålök, serverad med rostad potatis",
+      "details_en": "with red wine, mushrooms and pearl onions, served with roasted potatoes",
+      "label": "Kött",
+      "tags": [
+       "meat",
+       "beef"
+      ],
+      "price": 130
+     },
+     {
+      "name": "Honungs- och senapsglaserad rotselleri",
+      "en": "Honey and mustard glazed celeriac",
+      "details": "med dillpanko, rostad potatis och rödkålssallad med persimon och apelsin",
+      "details_en": "with dill panko, roasted potatoes and red cabbage salad with persimmon and orange",
+      "label": "Vegetariskt",
+      "tags": [
+       "veg"
+      ],
+      "price": 130
+     }
+    ],
+    "2026-12-27": [
+     {
+      "name": "Ärtsoppa",
+      "en": "Yellow pea soup",
+      "details": "med eller utan fläsk samt pannkaksbuffé",
+      "details_en": "with or without pork and pancake buffet",
+      "label": "Veckans",
+      "tags": [
+       "soup",
+       "pork"
+      ],
+      "price": 110
+     }
+    ],
+    "2026-12-28": [],
+    "2026-12-29": [
+     {
+      "name": "Ugnsbakad kolja",
+      "en": "Oven-baked haddock",
+      "details": "med persiljesås, potatismos och gröna ärtor",
+      "details_en": "with parsley sauce, mashed potatoes and green peas",
+      "label": "Fisk",
+      "tags": [
+       "fish"
+      ],
+      "price": 130
+     },
+     {
+      "name": "Panerad fläskschnitzel",
+      "en": "Breaded pork schnitzel",
+      "details": "med skysås, rostad potatis och fänkåls- och gurksallad med kapris och krasse",
+      "details_en": "with gravy, roasted potatoes and fennel and cucumber salad with capers and cress",
+      "label": "Kött",
+      "tags": [
+       "meat",
+       "pork"
+      ],
+      "price": 130
+     },
+     {
+      "name": "Krämig sydfransk linsgryta",
+      "en": "Creamy South French lentil stew",
+      "details": "med fänkål, potatis, rotfrukter, vitt vin och timjan",
+      "details_en": "with fennel, potatoes, root vegetables, white wine and thyme",
+      "label": "Vegetariskt",
+      "tags": [
+       "veg"
+      ],
+      "price": 130
+     }
+    ]
+   },
+   "note": null,
    "src": "miamarias",
    "url": "https://miamarias.nu/lunch",
-   "hash": "f1df8d4a755d76c88e4847c6eb9a57b3",
+   "hash": "cb7bf015c83213ca22d6fdf64b1cee50",
    "v": 4
   },
   {
@@ -294,53 +492,134 @@
   {
    "name": "P2",
    "days": {
-    "2026-12-21": [],
-    "2026-12-22": [],
-    "2026-12-23": [],
+    "2026-12-21": [
+     {
+      "name": "Pannoumiburgare",
+      "en": "Pannoumi burger",
+      "details": "Ost från Kristianstad, chipotlemajjo, saltgurka & stekt lök",
+      "details_en": "Cheese from Kristianstad, chipotle mayo, pickles & fried onions",
+      "label": "Green",
+      "tags": [
+       "veg"
+      ],
+      "price": 132
+     },
+     {
+      "name": "Pannbiff",
+      "en": "Pan beef patty",
+      "details": "Löksky, saltgurka & kryddsmör",
+      "details_en": "Onion gravy, pickles & spiced butter",
+      "label": "Local",
+      "tags": [
+       "meat",
+       "pork",
+       "beef"
+      ],
+      "price": 132
+     },
+     {
+      "name": "Chili på högrev",
+      "en": "Chuck beef chili",
+      "details": "Limeblad, paprika, kidneybönor, gräddfil & majschips",
+      "details_en": "Lime leaves, bell pepper, kidney beans, sour cream & tortilla chips",
+      "label": "World wide",
+      "tags": [
+       "meat",
+       "beef"
+      ],
+      "price": 132
+     }
+    ],
+    "2026-12-22": [
+     {
+      "name": "Grön curry med sojafärs",
+      "en": "Green curry with soy mince",
+      "details": "Bambuskott, zucchini, thaibasilika & sockerärtor",
+      "details_en": "Bamboo shoots, zucchini, Thai basil & sugar snap peas",
+      "label": "Green",
+      "tags": [
+       "veg",
+       "vegan"
+      ],
+      "price": 132
+     },
+     {
+      "name": "Dansk fläskestek",
+      "en": "Danish roast pork",
+      "details": "Rödkål, brysselkål, gräddsås & stekta äpplen",
+      "details_en": "Red cabbage, Brussels sprouts, cream sauce & fried apples",
+      "label": "Local",
+      "tags": [
+       "meat",
+       "pork"
+      ],
+      "price": 132
+     },
+     {
+      "name": "Grön curry med sej och räkor",
+      "en": "Green curry with saithe and shrimp",
+      "details": "Zucchini, bambuskott, sockerärtor & thaibasilika",
+      "details_en": "Zucchini, bamboo shoots, sugar snap peas & Thai basil",
+      "label": "World wide",
+      "tags": [
+       "fish"
+      ],
+      "price": 132
+     }
+    ],
+    "2026-12-23": [
+     {
+      "name": "Jordärtskocksoppa",
+      "en": "Jerusalem artichoke soup",
+      "details": "Lagrad prästostpaj, krasse, svamp & liten dessert",
+      "details_en": "Aged cheese pie, cress, mushrooms & small dessert",
+      "label": "Green",
+      "tags": [
+       "veg",
+       "soup"
+      ],
+      "price": 132
+     },
+     {
+      "name": "Örtbakad pluma",
+      "en": "Herb-baked pork pluma",
+      "details": "Bearnaisesås, rostade rotisotter & stekt potatis",
+      "details_en": "Béarnaise sauce, roasted root vegetables & fried potatoes",
+      "label": "Local",
+      "tags": [
+       "meat",
+       "pork"
+      ],
+      "price": 132
+     },
+     {
+      "name": "Julgott",
+      "en": "Christmas treats",
+      "details": "Idag bjuder vi på lite julgott så långt det räcker",
+      "details_en": "Today we offer some Christmas treats while they last",
+      "label": "World wide",
+      "tags": [],
+      "price": 132
+     }
+    ],
     "2026-12-24": [],
-    "2026-12-25": [],
-    "2026-12-26": [],
-    "2026-12-27": []
+    "2026-12-25": []
    },
-   "note": "No lunch menu available on the page.",
+   "note": "Lunchen serveras 11:30-13:00 för 132 kr, övriga tider 122 kr. Torsdag och fredag stängt för jul.",
    "src": "p2",
    "url": "https://restaurangp2.se/",
-   "hash": "f1df8d4a755d76c88e4847c6eb9a57b3",
+   "hash": "31856ebb0a3940f2dafc287f960ea463",
    "v": 4
   },
   {
    "name": "Spill Dockan",
    "days": {
-    "2026-12-22": [
-     {
-      "name": "Marinerad karré",
-      "en": "Marinated pork collar",
-      "details": "Ljumna nudlar, grönsaker, jalapenomajonnäs och friterade kikärtor",
-      "details_en": "Warm noodles, vegetables, jalapeño mayonnaise, and fried chickpeas",
-      "label": "Veckans",
-      "tags": [
-       "meat",
-       "pork"
-      ],
-      "price": 135
-     },
-     {
-      "name": "Tofu",
-      "en": "Tofu",
-      "details": "Ljumna nudlar, grönsaker, jalapenomajonnäs och friterade kikärtor",
-      "details_en": "Warm noodles, vegetables, jalapeño mayonnaise, and fried chickpeas",
-      "label": "Vegetarisk",
-      "tags": [
-       "veg"
-      ],
-      "price": 135
-     }
-    ]
+    "2026-12-23": []
    },
-   "note": null,
+   "note": "Vi har stängt mellan 23/12 - 7/1. Vi önskar er en riktigt god jul!",
    "src": "spill",
    "url": "https://www.restaurangspill.se/",
-   "hash": "811de8a69f581e3ffa6bd3dc37a5df34",
+   "hash": "4c9f884e3fba8dc96bf21e4449416f32",
    "v": 4
   },
   {
@@ -652,26 +931,74 @@
   },
   {
    "name": "Niagara",
-   "days": {},
-   "note": "Vegan option available every day",
-   "src": "niagara",
-   "url": "https://restaurangniagara.se/lunch/",
-   "hash": "f1df8d4a755d76c88e4847c6eb9a57b3",
-   "v": 4
-  },
-  {
-   "name": "Taste by Nordrest",
    "days": {
-    "2026-12-21": [],
-    "2026-12-22": [],
+    "2026-12-21": [
+     {
+      "name": "Coq au vin",
+      "en": "Coq au vin",
+      "details": "med potatisstomp, fläsksida, rostad lök och persilja",
+      "details_en": "with mashed potato, pork belly, roasted onion and parsley",
+      "label": "Local",
+      "tags": [
+       "chicken",
+       "pork",
+       "meat"
+      ],
+      "price": 115
+     },
+     {
+      "name": "Falafel",
+      "en": "Falafel",
+      "details": "med naanta pockets, isbergsallad, gurka, tomat och mildsås",
+      "details_en": "with naanta pockets, iceberg salad, cucumber, tomato and mild sauce",
+      "label": "Green",
+      "tags": [
+       "veg"
+      ],
+      "price": 115
+     }
+    ],
+    "2026-12-22": [
+     {
+      "name": "Panerad spätta",
+      "en": "Breaded plaice",
+      "details": "med remoulad, gröna ärtor, potatis och dill",
+      "details_en": "with remoulade, green peas, potato and dill",
+      "label": "Local",
+      "tags": [
+       "fish"
+      ],
+      "price": 115
+     },
+     {
+      "name": "Krispiga kikärtsbiffar",
+      "en": "Crispy chickpea patties",
+      "details": "med ris, tzatziki, paprika och tomatsallad",
+      "details_en": "with rice, tzatziki, pepper and tomato salad",
+      "label": "Green",
+      "tags": [
+       "veg"
+      ],
+      "price": 115
+     }
+    ],
     "2026-12-23": [],
     "2026-12-24": [],
     "2026-12-25": []
    },
-   "note": "Julstängt mellan 18/12-7/1",
+   "note": "Vegan option available every day",
+   "src": "niagara",
+   "url": "https://restaurangniagara.se/lunch/",
+   "hash": "cc5147ceabd76ae42bdaea1b343eb18f",
+   "v": 4
+  },
+  {
+   "name": "Taste by Nordrest",
+   "days": {},
+   "note": "Julstängt mellan 18/12 och 7/1.",
    "src": "nordrest",
    "url": "https://www.nordrest.se/restaurang/taste-by-nordrest-malmo/",
-   "hash": "fae609903121192313422636646c8bbd",
+   "hash": "b76ff3f5bfb62de6a1e23a255c02777e",
    "v": 4
   },
   {
@@ -684,16 +1011,481 @@
   {
    "name": "Gustav Adolf",
    "days": {
-    "2026-12-21": [],
-    "2026-12-22": [],
-    "2026-12-23": [],
-    "2026-12-24": [],
-    "2026-12-25": []
+    "2026-12-21": [
+     {
+      "name": "Pasta Penne",
+      "en": "Pasta Penne",
+      "details": "med grillad kyckling",
+      "details_en": "with grilled chicken",
+      "label": "Pasta",
+      "tags": [
+       "pasta",
+       "chicken"
+      ],
+      "price": null
+     },
+     {
+      "name": "Grillad Halloumi",
+      "en": "Grilled Halloumi",
+      "details": "med krispiga pommes",
+      "details_en": "with crispy fries",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg"
+      ],
+      "price": null
+     },
+     {
+      "name": "Fish & Chips",
+      "en": "Fish & Chips",
+      "details": null,
+      "details_en": null,
+      "label": "Fisk",
+      "tags": [
+       "fish"
+      ],
+      "price": null
+     },
+     {
+      "name": "Caesarsallad",
+      "en": "Caesar salad",
+      "details": "på Gustavs vis",
+      "details_en": "Gustav's style",
+      "label": "Sallad",
+      "tags": [
+       "salad",
+       "chicken"
+      ],
+      "price": null
+     },
+     {
+      "name": "Schnitzel",
+      "en": "Schnitzel",
+      "details": null,
+      "details_en": null,
+      "label": "Husman",
+      "tags": [
+       "pork",
+       "meat"
+      ],
+      "price": null
+     },
+     {
+      "name": "Räksallad",
+      "en": "Shrimp salad",
+      "details": "med handskalade räkor",
+      "details_en": "with hand-peeled prawns",
+      "label": "Sallad",
+      "tags": [
+       "salad"
+      ],
+      "price": null
+     },
+     {
+      "name": "Ryggbiff",
+      "en": "Sirloin steak",
+      "details": "kolgrillad Novillo",
+      "details_en": "charcoal grilled Novillo",
+      "label": "Kött",
+      "tags": [
+       "meat",
+       "beef"
+      ],
+      "price": null
+     },
+     {
+      "name": "Köttbullar",
+      "en": "Meatballs",
+      "details": "Sten Bromans",
+      "details_en": "Sten Broman's",
+      "label": "Husman",
+      "tags": [
+       "meat"
+      ],
+      "price": null
+     }
+    ],
+    "2026-12-22": [
+     {
+      "name": "Pasta Penne",
+      "en": "Pasta Penne",
+      "details": "med grillad kyckling",
+      "details_en": "with grilled chicken",
+      "label": "Pasta",
+      "tags": [
+       "pasta",
+       "chicken"
+      ],
+      "price": null
+     },
+     {
+      "name": "Grillad Halloumi",
+      "en": "Grilled Halloumi",
+      "details": "med krispiga pommes",
+      "details_en": "with crispy fries",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg"
+      ],
+      "price": null
+     },
+     {
+      "name": "Fish & Chips",
+      "en": "Fish & Chips",
+      "details": null,
+      "details_en": null,
+      "label": "Fisk",
+      "tags": [
+       "fish"
+      ],
+      "price": null
+     },
+     {
+      "name": "Caesarsallad",
+      "en": "Caesar salad",
+      "details": "på Gustavs vis",
+      "details_en": "Gustav's style",
+      "label": "Sallad",
+      "tags": [
+       "salad",
+       "chicken"
+      ],
+      "price": null
+     },
+     {
+      "name": "Schnitzel",
+      "en": "Schnitzel",
+      "details": null,
+      "details_en": null,
+      "label": "Husman",
+      "tags": [
+       "pork",
+       "meat"
+      ],
+      "price": null
+     },
+     {
+      "name": "Räksallad",
+      "en": "Shrimp salad",
+      "details": "med handskalade räkor",
+      "details_en": "with hand-peeled prawns",
+      "label": "Sallad",
+      "tags": [
+       "salad"
+      ],
+      "price": null
+     },
+     {
+      "name": "Ryggbiff",
+      "en": "Sirloin steak",
+      "details": "kolgrillad Novillo",
+      "details_en": "charcoal grilled Novillo",
+      "label": "Kött",
+      "tags": [
+       "meat",
+       "beef"
+      ],
+      "price": null
+     },
+     {
+      "name": "Köttbullar",
+      "en": "Meatballs",
+      "details": "Sten Bromans",
+      "details_en": "Sten Broman's",
+      "label": "Husman",
+      "tags": [
+       "meat"
+      ],
+      "price": null
+     }
+    ],
+    "2026-12-23": [
+     {
+      "name": "Pasta Penne",
+      "en": "Pasta Penne",
+      "details": "med grillad kyckling",
+      "details_en": "with grilled chicken",
+      "label": "Pasta",
+      "tags": [
+       "pasta",
+       "chicken"
+      ],
+      "price": null
+     },
+     {
+      "name": "Grillad Halloumi",
+      "en": "Grilled Halloumi",
+      "details": "med krispiga pommes",
+      "details_en": "with crispy fries",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg"
+      ],
+      "price": null
+     },
+     {
+      "name": "Fish & Chips",
+      "en": "Fish & Chips",
+      "details": null,
+      "details_en": null,
+      "label": "Fisk",
+      "tags": [
+       "fish"
+      ],
+      "price": null
+     },
+     {
+      "name": "Caesarsallad",
+      "en": "Caesar salad",
+      "details": "på Gustavs vis",
+      "details_en": "Gustav's style",
+      "label": "Sallad",
+      "tags": [
+       "salad",
+       "chicken"
+      ],
+      "price": null
+     },
+     {
+      "name": "Schnitzel",
+      "en": "Schnitzel",
+      "details": null,
+      "details_en": null,
+      "label": "Husman",
+      "tags": [
+       "pork",
+       "meat"
+      ],
+      "price": null
+     },
+     {
+      "name": "Räksallad",
+      "en": "Shrimp salad",
+      "details": "med handskalade räkor",
+      "details_en": "with hand-peeled prawns",
+      "label": "Sallad",
+      "tags": [
+       "salad"
+      ],
+      "price": null
+     },
+     {
+      "name": "Ryggbiff",
+      "en": "Sirloin steak",
+      "details": "kolgrillad Novillo",
+      "details_en": "charcoal grilled Novillo",
+      "label": "Kött",
+      "tags": [
+       "meat",
+       "beef"
+      ],
+      "price": null
+     },
+     {
+      "name": "Köttbullar",
+      "en": "Meatballs",
+      "details": "Sten Bromans",
+      "details_en": "Sten Broman's",
+      "label": "Husman",
+      "tags": [
+       "meat"
+      ],
+      "price": null
+     }
+    ],
+    "2026-12-24": [
+     {
+      "name": "Pasta Penne",
+      "en": "Pasta Penne",
+      "details": "med grillad kyckling",
+      "details_en": "with grilled chicken",
+      "label": "Pasta",
+      "tags": [
+       "pasta",
+       "chicken"
+      ],
+      "price": null
+     },
+     {
+      "name": "Grillad Halloumi",
+      "en": "Grilled Halloumi",
+      "details": "med krispiga pommes",
+      "details_en": "with crispy fries",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg"
+      ],
+      "price": null
+     },
+     {
+      "name": "Fish & Chips",
+      "en": "Fish & Chips",
+      "details": null,
+      "details_en": null,
+      "label": "Fisk",
+      "tags": [
+       "fish"
+      ],
+      "price": null
+     },
+     {
+      "name": "Caesarsallad",
+      "en": "Caesar salad",
+      "details": "på Gustavs vis",
+      "details_en": "Gustav's style",
+      "label": "Sallad",
+      "tags": [
+       "salad",
+       "chicken"
+      ],
+      "price": null
+     },
+     {
+      "name": "Schnitzel",
+      "en": "Schnitzel",
+      "details": null,
+      "details_en": null,
+      "label": "Husman",
+      "tags": [
+       "pork",
+       "meat"
+      ],
+      "price": null
+     },
+     {
+      "name": "Räksallad",
+      "en": "Shrimp salad",
+      "details": "med handskalade räkor",
+      "details_en": "with hand-peeled prawns",
+      "label": "Sallad",
+      "tags": [
+       "salad"
+      ],
+      "price": null
+     },
+     {
+      "name": "Ryggbiff",
+      "en": "Sirloin steak",
+      "details": "kolgrillad Novillo",
+      "details_en": "charcoal grilled Novillo",
+      "label": "Kött",
+      "tags": [
+       "meat",
+       "beef"
+      ],
+      "price": null
+     },
+     {
+      "name": "Köttbullar",
+      "en": "Meatballs",
+      "details": "Sten Bromans",
+      "details_en": "Sten Broman's",
+      "label": "Husman",
+      "tags": [
+       "meat"
+      ],
+      "price": null
+     }
+    ],
+    "2026-12-25": [
+     {
+      "name": "Pasta Penne",
+      "en": "Pasta Penne",
+      "details": "med grillad kyckling",
+      "details_en": "with grilled chicken",
+      "label": "Pasta",
+      "tags": [
+       "pasta",
+       "chicken"
+      ],
+      "price": null
+     },
+     {
+      "name": "Grillad Halloumi",
+      "en": "Grilled Halloumi",
+      "details": "med krispiga pommes",
+      "details_en": "with crispy fries",
+      "label": "Vegetarisk",
+      "tags": [
+       "veg"
+      ],
+      "price": null
+     },
+     {
+      "name": "Fish & Chips",
+      "en": "Fish & Chips",
+      "details": null,
+      "details_en": null,
+      "label": "Fisk",
+      "tags": [
+       "fish"
+      ],
+      "price": null
+     },
+     {
+      "name": "Caesarsallad",
+      "en": "Caesar salad",
+      "details": "på Gustavs vis",
+      "details_en": "Gustav's style",
+      "label": "Sallad",
+      "tags": [
+       "salad",
+       "chicken"
+      ],
+      "price": null
+     },
+     {
+      "name": "Schnitzel",
+      "en": "Schnitzel",
+      "details": null,
+      "details_en": null,
+      "label": "Husman",
+      "tags": [
+       "pork",
+       "meat"
+      ],
+      "price": null
+     },
+     {
+      "name": "Räksallad",
+      "en": "Shrimp salad",
+      "details": "med handskalade räkor",
+      "details_en": "with hand-peeled prawns",
+      "label": "Sallad",
+      "tags": [
+       "salad"
+      ],
+      "price": null
+     },
+     {
+      "name": "Ryggbiff",
+      "en": "Sirloin steak",
+      "details": "kolgrillad Novillo",
+      "details_en": "charcoal grilled Novillo",
+      "label": "Kött",
+      "tags": [
+       "meat",
+       "beef"
+      ],
+      "price": null
+     },
+     {
+      "name": "Köttbullar",
+      "en": "Meatballs",
+      "details": "Sten Bromans",
+      "details_en": "Sten Broman's",
+      "label": "Husman",
+      "tags": [
+       "meat"
+      ],
+      "price": null
+     }
+    ]
    },
    "note": "Daily husmanskost is posted on their Facebook page.",
    "src": "gustavadolf",
    "url": "https://gustavadolf.se/",
-   "hash": "d41d8cd98f00b204e9800998ecf8427e",
+   "hash": "bbbc0352697d9bd7ab7a521aa861b1ed",
    "v": 4
   }
  ]
