@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T08:28:43.838707+00:00",
+ "updated": "2026-12-31T08:29:09.826054+00:00",
  "restaurants": [
   {
    "name": "FreDa49",
@@ -876,10 +876,10 @@
   {
    "name": "Taste by Nordrest",
    "days": {},
-   "note": "Julstängt mellan 18/12-7/1.",
+   "note": "Julstängt mellan 18/12 och 7/1",
    "src": "nordrest",
    "url": "https://www.nordrest.se/restaurang/taste-by-nordrest-malmo/",
-   "hash": "88cf088a8273a5b0a98f08ce3c1c1cf7",
+   "hash": "1f1194d01383709025ac2478a81011e9",
    "v": 4
   },
   {
@@ -892,13 +892,13 @@
   {
    "name": "Gustav Adolf",
    "days": {
-    "2026-12-21": [
+    "2026-12-28": [
      {
-      "name": "Pasta Penne",
-      "en": "Pasta Penne",
-      "details": "med grillad kyckling",
-      "details_en": "with grilled chicken",
-      "label": "Pasta",
+      "name": "Pasta penne",
+      "en": "Pasta penne",
+      "details": "Med grillad kyckling",
+      "details_en": "With grilled chicken",
+      "label": "Veckans",
       "tags": [
        "pasta",
        "chicken"
@@ -908,8 +908,8 @@
      {
       "name": "Grillad halloumi",
       "en": "Grilled halloumi",
-      "details": "med krispiga pommes frites",
-      "details_en": "with crispy french fries",
+      "details": "Med krispiga pommes",
+      "details_en": "With crispy French fries",
       "label": "Vegetarisk",
       "tags": [
        "veg"
@@ -917,11 +917,11 @@
       "price": null
      },
      {
-      "name": "Fish & Chips",
-      "en": "Fish & Chips",
+      "name": "Fish & chips",
+      "en": "Fish & chips",
       "details": null,
       "details_en": null,
-      "label": "Fisk",
+      "label": "Veckans",
       "tags": [
        "fish"
       ],
@@ -930,9 +930,9 @@
      {
       "name": "Caesarsallad",
       "en": "Caesar salad",
-      "details": "på Gustavs vis",
+      "details": "På Gustavs vis",
       "details_en": "Gustav's style",
-      "label": "Sallad",
+      "label": "Veckans",
       "tags": [
        "salad"
       ],
@@ -943,30 +943,29 @@
       "en": "Schnitzel",
       "details": null,
       "details_en": null,
-      "label": "Kött",
+      "label": "Veckans",
       "tags": [
-       "meat",
-       "pork"
+       "meat"
       ],
       "price": null
      },
      {
       "name": "Räksallad",
       "en": "Shrimp salad",
-      "details": "med handskalade räkor",
-      "details_en": "with hand-peeled shrimp",
-      "label": "Sallad",
+      "details": "Med handskalade räkor",
+      "details_en": "With hand-peeled prawns",
+      "label": "Veckans",
       "tags": [
        "salad"
       ],
       "price": null
      },
      {
-      "name": "Ryggbiff",
-      "en": "Sirloin steak",
-      "details": "kolgrillad Novillo",
-      "details_en": "charcoal grilled Novillo",
-      "label": "Kött",
+      "name": "Kolgrillad Novillo ryggbiff",
+      "en": "Charcoal grilled Novillo sirloin steak",
+      "details": null,
+      "details_en": null,
+      "label": "Veckans",
       "tags": [
        "beef",
        "meat"
@@ -974,24 +973,24 @@
       "price": null
      },
      {
-      "name": "Köttbullar",
-      "en": "Meatballs",
-      "details": "Sten Bromans köttbullar",
-      "details_en": "Sten Broman's meatballs",
-      "label": "Husman",
+      "name": "Sten Bromans köttbullar",
+      "en": "Sten Broman's meatballs",
+      "details": null,
+      "details_en": null,
+      "label": "Veckans",
       "tags": [
        "meat"
       ],
       "price": null
      }
     ],
-    "2026-12-22": [
+    "2026-12-29": [
      {
-      "name": "Pasta Penne",
-      "en": "Pasta Penne",
-      "details": "med grillad kyckling",
-      "details_en": "with grilled chicken",
-      "label": "Pasta",
+      "name": "Pasta penne",
+      "en": "Pasta penne",
+      "details": "Med grillad kyckling",
+      "details_en": "With grilled chicken",
+      "label": "Veckans",
       "tags": [
        "pasta",
        "chicken"
@@ -1001,8 +1000,8 @@
      {
       "name": "Grillad halloumi",
       "en": "Grilled halloumi",
-      "details": "med krispiga pommes frites",
-      "details_en": "with crispy french fries",
+      "details": "Med krispiga pommes",
+      "details_en": "With crispy French fries",
       "label": "Vegetarisk",
       "tags": [
        "veg"
@@ -1010,11 +1009,11 @@
       "price": null
      },
      {
-      "name": "Fish & Chips",
-      "en": "Fish & Chips",
+      "name": "Fish & chips",
+      "en": "Fish & chips",
       "details": null,
       "details_en": null,
-      "label": "Fisk",
+      "label": "Veckans",
       "tags": [
        "fish"
       ],
@@ -1023,9 +1022,9 @@
      {
       "name": "Caesarsallad",
       "en": "Caesar salad",
-      "details": "på Gustavs vis",
+      "details": "På Gustavs vis",
       "details_en": "Gustav's style",
-      "label": "Sallad",
+      "label": "Veckans",
       "tags": [
        "salad"
       ],
@@ -1036,30 +1035,29 @@
       "en": "Schnitzel",
       "details": null,
       "details_en": null,
-      "label": "Kött",
+      "label": "Veckans",
       "tags": [
-       "meat",
-       "pork"
+       "meat"
       ],
       "price": null
      },
      {
       "name": "Räksallad",
       "en": "Shrimp salad",
-      "details": "med handskalade räkor",
-      "details_en": "with hand-peeled shrimp",
-      "label": "Sallad",
+      "details": "Med handskalade räkor",
+      "details_en": "With hand-peeled prawns",
+      "label": "Veckans",
       "tags": [
        "salad"
       ],
       "price": null
      },
      {
-      "name": "Ryggbiff",
-      "en": "Sirloin steak",
-      "details": "kolgrillad Novillo",
-      "details_en": "charcoal grilled Novillo",
-      "label": "Kött",
+      "name": "Kolgrillad Novillo ryggbiff",
+      "en": "Charcoal grilled Novillo sirloin steak",
+      "details": null,
+      "details_en": null,
+      "label": "Veckans",
       "tags": [
        "beef",
        "meat"
@@ -1067,24 +1065,24 @@
       "price": null
      },
      {
-      "name": "Köttbullar",
-      "en": "Meatballs",
-      "details": "Sten Bromans köttbullar",
-      "details_en": "Sten Broman's meatballs",
-      "label": "Husman",
+      "name": "Sten Bromans köttbullar",
+      "en": "Sten Broman's meatballs",
+      "details": null,
+      "details_en": null,
+      "label": "Veckans",
       "tags": [
        "meat"
       ],
       "price": null
      }
     ],
-    "2026-12-23": [
+    "2026-12-30": [
      {
-      "name": "Pasta Penne",
-      "en": "Pasta Penne",
-      "details": "med grillad kyckling",
-      "details_en": "with grilled chicken",
-      "label": "Pasta",
+      "name": "Pasta penne",
+      "en": "Pasta penne",
+      "details": "Med grillad kyckling",
+      "details_en": "With grilled chicken",
+      "label": "Veckans",
       "tags": [
        "pasta",
        "chicken"
@@ -1094,8 +1092,8 @@
      {
       "name": "Grillad halloumi",
       "en": "Grilled halloumi",
-      "details": "med krispiga pommes frites",
-      "details_en": "with crispy french fries",
+      "details": "Med krispiga pommes",
+      "details_en": "With crispy French fries",
       "label": "Vegetarisk",
       "tags": [
        "veg"
@@ -1103,11 +1101,11 @@
       "price": null
      },
      {
-      "name": "Fish & Chips",
-      "en": "Fish & Chips",
+      "name": "Fish & chips",
+      "en": "Fish & chips",
       "details": null,
       "details_en": null,
-      "label": "Fisk",
+      "label": "Veckans",
       "tags": [
        "fish"
       ],
@@ -1116,9 +1114,9 @@
      {
       "name": "Caesarsallad",
       "en": "Caesar salad",
-      "details": "på Gustavs vis",
+      "details": "På Gustavs vis",
       "details_en": "Gustav's style",
-      "label": "Sallad",
+      "label": "Veckans",
       "tags": [
        "salad"
       ],
@@ -1129,30 +1127,29 @@
       "en": "Schnitzel",
       "details": null,
       "details_en": null,
-      "label": "Kött",
+      "label": "Veckans",
       "tags": [
-       "meat",
-       "pork"
+       "meat"
       ],
       "price": null
      },
      {
       "name": "Räksallad",
       "en": "Shrimp salad",
-      "details": "med handskalade räkor",
-      "details_en": "with hand-peeled shrimp",
-      "label": "Sallad",
+      "details": "Med handskalade räkor",
+      "details_en": "With hand-peeled prawns",
+      "label": "Veckans",
       "tags": [
        "salad"
       ],
       "price": null
      },
      {
-      "name": "Ryggbiff",
-      "en": "Sirloin steak",
-      "details": "kolgrillad Novillo",
-      "details_en": "charcoal grilled Novillo",
-      "label": "Kött",
+      "name": "Kolgrillad Novillo ryggbiff",
+      "en": "Charcoal grilled Novillo sirloin steak",
+      "details": null,
+      "details_en": null,
+      "label": "Veckans",
       "tags": [
        "beef",
        "meat"
@@ -1160,24 +1157,24 @@
       "price": null
      },
      {
-      "name": "Köttbullar",
-      "en": "Meatballs",
-      "details": "Sten Bromans köttbullar",
-      "details_en": "Sten Broman's meatballs",
-      "label": "Husman",
+      "name": "Sten Bromans köttbullar",
+      "en": "Sten Broman's meatballs",
+      "details": null,
+      "details_en": null,
+      "label": "Veckans",
       "tags": [
        "meat"
       ],
       "price": null
      }
     ],
-    "2026-12-24": [
+    "2026-12-31": [
      {
-      "name": "Pasta Penne",
-      "en": "Pasta Penne",
-      "details": "med grillad kyckling",
-      "details_en": "with grilled chicken",
-      "label": "Pasta",
+      "name": "Pasta penne",
+      "en": "Pasta penne",
+      "details": "Med grillad kyckling",
+      "details_en": "With grilled chicken",
+      "label": "Veckans",
       "tags": [
        "pasta",
        "chicken"
@@ -1187,8 +1184,8 @@
      {
       "name": "Grillad halloumi",
       "en": "Grilled halloumi",
-      "details": "med krispiga pommes frites",
-      "details_en": "with crispy french fries",
+      "details": "Med krispiga pommes",
+      "details_en": "With crispy French fries",
       "label": "Vegetarisk",
       "tags": [
        "veg"
@@ -1196,11 +1193,11 @@
       "price": null
      },
      {
-      "name": "Fish & Chips",
-      "en": "Fish & Chips",
+      "name": "Fish & chips",
+      "en": "Fish & chips",
       "details": null,
       "details_en": null,
-      "label": "Fisk",
+      "label": "Veckans",
       "tags": [
        "fish"
       ],
@@ -1209,9 +1206,9 @@
      {
       "name": "Caesarsallad",
       "en": "Caesar salad",
-      "details": "på Gustavs vis",
+      "details": "På Gustavs vis",
       "details_en": "Gustav's style",
-      "label": "Sallad",
+      "label": "Veckans",
       "tags": [
        "salad"
       ],
@@ -1222,30 +1219,29 @@
       "en": "Schnitzel",
       "details": null,
       "details_en": null,
-      "label": "Kött",
+      "label": "Veckans",
       "tags": [
-       "meat",
-       "pork"
+       "meat"
       ],
       "price": null
      },
      {
       "name": "Räksallad",
       "en": "Shrimp salad",
-      "details": "med handskalade räkor",
-      "details_en": "with hand-peeled shrimp",
-      "label": "Sallad",
+      "details": "Med handskalade räkor",
+      "details_en": "With hand-peeled prawns",
+      "label": "Veckans",
       "tags": [
        "salad"
       ],
       "price": null
      },
      {
-      "name": "Ryggbiff",
-      "en": "Sirloin steak",
-      "details": "kolgrillad Novillo",
-      "details_en": "charcoal grilled Novillo",
-      "label": "Kött",
+      "name": "Kolgrillad Novillo ryggbiff",
+      "en": "Charcoal grilled Novillo sirloin steak",
+      "details": null,
+      "details_en": null,
+      "label": "Veckans",
       "tags": [
        "beef",
        "meat"
@@ -1253,24 +1249,24 @@
       "price": null
      },
      {
-      "name": "Köttbullar",
-      "en": "Meatballs",
-      "details": "Sten Bromans köttbullar",
-      "details_en": "Sten Broman's meatballs",
-      "label": "Husman",
+      "name": "Sten Bromans köttbullar",
+      "en": "Sten Broman's meatballs",
+      "details": null,
+      "details_en": null,
+      "label": "Veckans",
       "tags": [
        "meat"
       ],
       "price": null
      }
     ],
-    "2026-12-25": [
+    "2027-01-01": [
      {
-      "name": "Pasta Penne",
-      "en": "Pasta Penne",
-      "details": "med grillad kyckling",
-      "details_en": "with grilled chicken",
-      "label": "Pasta",
+      "name": "Pasta penne",
+      "en": "Pasta penne",
+      "details": "Med grillad kyckling",
+      "details_en": "With grilled chicken",
+      "label": "Veckans",
       "tags": [
        "pasta",
        "chicken"
@@ -1280,8 +1276,8 @@
      {
       "name": "Grillad halloumi",
       "en": "Grilled halloumi",
-      "details": "med krispiga pommes frites",
-      "details_en": "with crispy french fries",
+      "details": "Med krispiga pommes",
+      "details_en": "With crispy French fries",
       "label": "Vegetarisk",
       "tags": [
        "veg"
@@ -1289,11 +1285,11 @@
       "price": null
      },
      {
-      "name": "Fish & Chips",
-      "en": "Fish & Chips",
+      "name": "Fish & chips",
+      "en": "Fish & chips",
       "details": null,
       "details_en": null,
-      "label": "Fisk",
+      "label": "Veckans",
       "tags": [
        "fish"
       ],
@@ -1302,9 +1298,9 @@
      {
       "name": "Caesarsallad",
       "en": "Caesar salad",
-      "details": "på Gustavs vis",
+      "details": "På Gustavs vis",
       "details_en": "Gustav's style",
-      "label": "Sallad",
+      "label": "Veckans",
       "tags": [
        "salad"
       ],
@@ -1315,30 +1311,29 @@
       "en": "Schnitzel",
       "details": null,
       "details_en": null,
-      "label": "Kött",
+      "label": "Veckans",
       "tags": [
-       "meat",
-       "pork"
+       "meat"
       ],
       "price": null
      },
      {
       "name": "Räksallad",
       "en": "Shrimp salad",
-      "details": "med handskalade räkor",
-      "details_en": "with hand-peeled shrimp",
-      "label": "Sallad",
+      "details": "Med handskalade räkor",
+      "details_en": "With hand-peeled prawns",
+      "label": "Veckans",
       "tags": [
        "salad"
       ],
       "price": null
      },
      {
-      "name": "Ryggbiff",
-      "en": "Sirloin steak",
-      "details": "kolgrillad Novillo",
-      "details_en": "charcoal grilled Novillo",
-      "label": "Kött",
+      "name": "Kolgrillad Novillo ryggbiff",
+      "en": "Charcoal grilled Novillo sirloin steak",
+      "details": null,
+      "details_en": null,
+      "label": "Veckans",
       "tags": [
        "beef",
        "meat"
@@ -1346,11 +1341,11 @@
       "price": null
      },
      {
-      "name": "Köttbullar",
-      "en": "Meatballs",
-      "details": "Sten Bromans köttbullar",
-      "details_en": "Sten Broman's meatballs",
-      "label": "Husman",
+      "name": "Sten Bromans köttbullar",
+      "en": "Sten Broman's meatballs",
+      "details": null,
+      "details_en": null,
+      "label": "Veckans",
       "tags": [
        "meat"
       ],
@@ -1361,7 +1356,7 @@
    "note": "Daily husmanskost is posted on their Facebook page.",
    "src": "gustavadolf",
    "url": "https://gustavadolf.se/",
-   "hash": "bbbc0352697d9bd7ab7a521aa861b1ed",
+   "hash": "b413dc75b58c84f10f456320c8cf755b",
    "v": 4
   }
  ]
