@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:29:09.826054+00:00",
+ "updated": "2027-01-01T08:26:30.637106+00:00",
  "restaurants": [
   {
    "name": "FreDa49",
@@ -876,10 +876,10 @@
   {
    "name": "Taste by Nordrest",
    "days": {},
-   "note": "Julstängt mellan 18/12 och 7/1",
+   "note": "Julstängt mellan 18/12-7/1.",
    "src": "nordrest",
    "url": "https://www.nordrest.se/restaurang/taste-by-nordrest-malmo/",
-   "hash": "1f1194d01383709025ac2478a81011e9",
+   "hash": "e4108a5c7c64897f8ee17cec77f99a31",
    "v": 4
   },
   {
